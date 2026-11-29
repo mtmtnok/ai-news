@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "中国企業2社が、上海のデータセンターにNVIDIAの「Blackwell」世代のAIサーバーを設置していたとBloombergが11月27日に報じた。中国への輸出が原則禁止されている製品で、GB300 NVL72ラック1台は9600万元(約1400万ドル)の融資の担保として登録されていた。施設はシンガポールのMegaspeedや、同社幹部のAlice Huang氏との関係が指摘されている。",
   points: ["上海碩耀(Shanghai Shuoyao)がGB300 NVL72ラック1台を上海の銀行からの9600万元(約1400万ドル)の融資の担保に登録。別の1社もGB200サーバーの設置を開示", "Bloombergは公開の保証データベースでラックのシリアル番号を照合し、台湾Gigabyte製と特定。どの経路で中国に入ったか、輸出許可があったかは不明", "施設はMegaspeedとAlice Huang氏との関係が指摘される。Megaspeedは不正を否定し、NVIDIAはコメントしていない"],
   url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-  image: null,
+  image: "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-2560-80.jpg",
   content: `## 概要
 中国への輸出が原則禁止されているNVIDIAの「Blackwell」世代のAIサーバーが、上海のデータセンターに設置されていたとBloombergが11月27日に報じた。中国企業2社が融資や規制当局向けの書類で設置を開示していた。施設は、NVIDIA製品の横流しへの関与が疑われてきたシンガポールのMegaspeedとの関係が指摘されている。
 
@@ -60,7 +60,7 @@ Megaspeedを巡っては、幹部のAlice Huang氏が中国の情報機関に勧
   summary: "OpenAIが、企業秘密の侵害でAppleに訴えられた裁判で、Appleを反訴したと複数のメディアが報じた。Appleに戻った元社員がOpenAIのハードウェア計画をApple幹部に伝えたことや、Appleが両社と取引する部品メーカーにOpenAIの案件を探るよう求めたことを主張している。Appleは主張を否定している。",
   points: ["反訴はカリフォルニア州サンノゼの連邦地裁。7月にAppleが起こした企業秘密の訴訟に対するもの", "OpenAIの運用チームにいた元社員がAppleに戻り、7月にApple幹部へ未発表製品の計画を説明したと主張。Appleが共通の部品メーカーにOpenAIの案件と担当者を明かすよう求めたとも", "Appleは機密情報へのアクセスを否定し「自社の訴訟から目をそらすもの」と反論"],
   url: "https://interestingengineering.com/culture/openai-sues-apple-trade-secrets-supplier-dispute",
-  image: null,
+  image: "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-40.jpg",
   content: `## 概要
 OpenAIが、Appleから企業秘密の侵害で訴えられている裁判で、Appleを反訴したと複数のメディアが11月28〜29日に報じた。Appleに戻った元社員を通じてハードウェアの計画が漏れたことや、Appleが部品メーカーに圧力をかけたことを主張している。Appleは主張を否定している。
 
@@ -97,7 +97,7 @@ OpenAIはApple出身の技術者を多く採用し、Appleと同じアジアの�
   summary: "キオクシアは11月26日、NVIDIAと組み、自社のSSDをAIの計算に使うメモリーとして活用する実証を始めたと発表した。NVIDIAのGB200 NVL72に「KIOXIA XD8」シリーズのSSDを144台つなぎ、合計約1.1PBの容量で約2兆個のベクトルデータを扱えるか検証する。韓国勢が強いHBMの一部を補う狙いで、翌27日にキオクシア株は大幅に続伸した。",
   points: ["GB200 NVL72にKIOXIA XD8シリーズのSSDを144台つなぎ、合計約1.1PBで約2兆個のベクトルデータの処理を検証", "NVIDIAのストレージ構想「Storage-Next」に沿った取り組みで、ソフトウェアライブラリ「NVIDIA SCADA」を使う", "HBMの容量不足をSSDで補う狙い。翌27日に株価は大幅続伸したが、商用化の時期は未定"],
   url: "https://www.nikkei.com/article/DGXZQOUC2544K0V21C26A1000000/",
-  image: null,
+  image: "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3936687026112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=3930441d77a634c1582c95bd40527e5b",
   content: `## 概要
 キオクシアは11月26日、米NVIDIAと組んで、自社のSSDをAIの計算に使うメモリーとして活用する実証(PoC)を始めたと発表した。AIで扱うデータが増えるなか、GPUのそばに置くメモリーの容量が足りなくなる問題に対応する。韓国のSK hynixやSamsungが強いHBMの一部を、SSDで補う市場を開けるかが注目される。
 
@@ -132,7 +132,7 @@ NVIDIAにとっても、HBMの供給不足と価格高騰への対策になる�
   summary: "AI開発のLaboro.AIは、半導体設計を支援するAIソリューションを提供すると発表した。各工程に散らばった過去の設計資産と判断の根拠をAIが扱える形に整理し、技術者の判断を支援する。既存の設計ツールは置き換えず、AIが候補と根拠を示して最終判断は設計者が行う。",
   points: ["過去の設計資産と判断の根拠をAIで構造化し、設計の各工程で技術者の判断を支援", "既存の設計フローやEDAツールは置き換えない。AIが候補と根拠を示し、採否は設計者が決める", "設計者の判断と修正の理由も記録して次の設計に生かす。12月9〜11日のSEMICON Japan 2026に出展"],
   url: "https://prtimes.jp/main/html/rd/p/000000078.000027192.html",
-  image: null,
+  image: "https://prcdn.freetls.fastly.net/release_image/27192/78/27192-78-1fce00edc854234323bd66425183e1b6-1250x409.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   content: `## 概要
 AI開発のLaboro.AIは、半導体の設計を支援するAIソリューションを提供すると発表した。過去の設計資産や、技術者がどう判断したかという根拠をAIで整理し、設計の各工程で技術者を支援する。経験に頼る部分が大きい半導体設計のノウハウを、社内で引き継ぎやすくする狙いだ。
 
@@ -167,7 +167,7 @@ AIは設計の候補とその根拠を示し、採用するかどうかは設計
   summary: "SNSで話題:Claude.aiで、会話をAIの学習に使わせない設定のスイッチが表示されないという報告が、11月28日ごろからHacker Newsなどで広がっている。一方で、Anthropicのプライバシーセンターには設定をオフにする手順が今も掲載されている。設定を廃止したという公式発表は未確認だ。",
   points: ["Hacker Newsで、設定画面に学習へのデータ利用をオフにするスイッチが表示されないとの報告。macOSのFirefoxとChromeの両方で起きたとする", "Anthropicのプライバシーセンターは、Free・Pro・Maxの利用者向けに「AIモデルの改善に協力」をオフにする手順を今も案内", "一部のサイトは設定が廃止されたと伝えたが根拠は乏しく、公式発表は未確認"],
   url: "https://news.ycombinator.com/item?id=50673729",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Claude.aiで、会話をAIの学習に使わせないための設定のスイッチが表示されない、という報告が11月28日ごろからHacker Newsなどで広がっている。一方で、Anthropicのプライバシーセンターには設定をオフにする手順が今も掲載されている。設定を廃止したという公式発表は確認されていない。
 
@@ -199,7 +199,7 @@ Googleも最近、Geminiで履歴の保存と学習への利用を別々に設�
   summary: "入院中のがん患者が抗菌薬を使っても熱が下がらない状態が続くかを予測するAIの研究が、11月26日にNature Communicationsに掲載された。カルテや検査値など複数の種類のデータを組み合わせて予測するモデルで、医師と比べる試験では2回とも医師より高い精度を示した。",
   points: ["抗菌薬の治療中に熱が下がらない状態が続くかを、複数の種類の臨床データから予測するAIを開発", "医師と比べる試験で、バランス精度はAIが0.77と0.79、医師は0.60と0.57", "治療の見直しや追加の検査を早める判断の支援に使える可能性"],
   url: "https://www.nature.com/articles/s41467-026-79499-1",
-  image: null,
+  image: "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79499-1/MediaObjects/41467_2026_79499_Fig1_HTML.png",
   content: `## 概要
 抗がん剤の治療で免疫が落ちた患者は感染症にかかりやすく、抗菌薬を使っても熱が下がらないことがある。この「長引く発熱」を事前に予測するAIの研究が、11月26日に英科学誌Nature Communicationsに掲載された。カルテや検査値など複数の種類のデータを組み合わせるモデルで、医師と比べる試験で医師より高い精度を示した。
 
