@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "NVIDIAのジェンスン・フアンCEOは12月1日、米下院の外交委員会と中国特別委員会による非公開の聴取に宣誓のうえで応じ、輸出規制と安全保障の法律を全て守ってきたと主張した。前日にはAnthropicのアモデイCEOが、BlackwellのGPUの対中販売を18カ月禁じる案を含む3法案への支持を表明し、OpenAIも支持に回った。",
   points: ["下院の外交委員会と中国特別委員会が非公開・記録付きで聴取。フアン氏は「中国に流すと分かっている顧客には規制品を売っていない」と説明", "スパイ疑惑のあるMegaspeed幹部のアリス・ホアン氏に機密情報は渡していないとし、政府から警告も受けていないと述べた", "アモデイ氏はMatch Act・AI Overwatch Act・Chips Security Actの3法案を支持。海外に出荷したチップの追跡強化、中国が買える製造装置の制限、Blackwellの対中販売の18カ月禁止が柱で、OpenAIも支持", "フアン氏は今週、上院銀行委員会でも証言する予定"],
   url: "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
-  image: null,
+  image: "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/2192d368-464d-418e-b328-4d8eac3c3f13/thumbnail/1200x630g2/60b21af4ff82b9ff995010ca21735cd4/ap26335491178810.jpg",
   content: `## 概要
 NVIDIAのジェンスン・フアンCEOは12月1日(米国時間)、米下院の外交委員会と中国特別委員会による非公開の聴取に、宣誓のうえで応じた。NVIDIAは輸出規制と国家安全保障の法律を全て守ってきたと主張する一方、議員側には疑問が残った。前日にはAnthropicのダリオ・アモデイCEOが輸出規制を強める3つの法案への支持を表明し、OpenAIも支持に回っており、AIチップの対中規制をめぐる議論が議会で一気に動いている。
 
@@ -61,7 +61,7 @@ AIの開発企業であるAnthropicとOpenAIがそろって輸出規制の強化
   summary: "Amazonは12月1日、ラスベガスで開いたAWS re:Inventで、コーディングや複数手順の業務向けのオープンウェイトモデル「Ergo」を公開した。総パラメーター1.1兆のMoE(専門家混合)型で、Hugging Faceで重みを配布し、商用利用もできる。米政権が中国製AIモデルの利用制限を検討するなか、米国製の代替として打ち出した。",
   points: ["総パラメーター1.1兆のうち、1トークンの処理で使うのは550億。コンテキストは100万トークン", "Hugging Faceで重みを配布し、改変・再配布・商用利用が可能。Bedrockでは入力100万トークンあたり1ドル、出力3ドル", "AWSは「報告した7つのコーディング指標の全てで米国製オープンウェイトの首位」と主張。ただし多くの指標では中国Moonshotの「Kimi K3.1 Pro」が上回る", "AWSの新しい推論システム「Trainium3SR」を使って開発し、Bedrockでは毎秒400トークン超で動く"],
   url: "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/108561109-1796150909036-108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796150931&w=1920&h=1080",
   content: `## 概要
 Amazonは12月1日、米ラスベガスで開催中の年次イベント「AWS re:Invent」で、オープンウェイトのAIモデル「Ergo(エルゴ)」を公開した。コーディングや、複数の手順を踏む専門的な業務をこなすAIエージェント向けのモデルで、Amazonが自社で作ったモデルの重みを公開するのは初めて。米政権が中国製AIモデルの利用制限を検討するなか、企業が安心して使える米国製の選択肢として打ち出した。
 
@@ -97,7 +97,7 @@ Ergoは、同じre:Inventで発表した推論システム「Trainium3SR」を�
   summary: "AWSはre:Inventの基調講演で、推論を速くする新システム「Trainium3SR」を限定プレビューで発表した。プロンプトの読み込みはTrainium3、回答の生成はチップ上のSRAMを中心にした新チップと役割を分け、HBMの帯域の制約を避ける。2027年後半の出荷を予定する「Trainium4」は、計算性能の目標をTrainium3の6倍から10倍に引き上げた。",
   points: ["Trainium3SRは、プロンプトを読む「プリフィル」をTrainium3、回答を作る「デコード」をSRAM中心の新チップが担う分業型", "Ergoモデルで毎秒最大2200トークン(Turboモード)とAmazonは説明。数値は自社発表のみ", "Trainium4はTrainium3比で計算性能10倍・帯域5倍・メモリー容量2倍、2027年後半に出荷予定", "自社チップ事業は2026年4〜6月期に年換算売上高250億ドルを超えた。基調講演にはOpenAIのアルトマンCEOも登壇"],
   url: "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.2f59ab04315a4c338127f675b8ec9db1_P1.jpg",
   content: `## 概要
 AWSは12月1日、re:Inventでマット・ガーマンCEOが行った基調講演で、AIの推論(学習済みモデルで答えを出す処理)を速くする新システム「Trainium3SR」を限定プレビューとして発表した。あわせて、次世代チップ「Trainium4」の性能目標を大きく引き上げたことも明らかにした。
 
@@ -133,7 +133,7 @@ HBMの価格高騰と供給不足が続くなか、HBMへの依存を減らす�
   summary: "NVIDIAは11月30日、テルアビブで開いたイベントで、Crusoe、Highrise AI、Nebius、SDS AIの4社と組み、2030年までにイスラエルでBlackwellとRubinのGPUを20万個以上稼働させる計画を明らかにした。Nebiusは現地で200MW超の電力枠を契約済みという。投資額と立地は公表していない。",
   points: ["パートナーはCrusoe・Highrise AI・Nebius・SDS AIの4社。2030年までに段階的に稼働", "SDS AIは2027年にRubinを3万240個追加し、2029年に10万個に達する計画", "Nebiusはイスラエルで200MW超の電力枠を契約し、数万個のGPUを導入中", "金額や立地は非公表。許認可・電力・建設次第との指摘や、NVIDIAが出資先に売る「循環取引」への懸念も"],
   url: "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds",
-  image: null,
+  image: "https://media.thenextweb.com/2026/10/nvidia-logo-sign-building-exterior-trees.jpg",
   content: `## 概要
 NVIDIAは11月30日、イスラエルのテルアビブで開いたAIエコシステムのイベントで、4社のネオクラウド(GPUの計算資源を貸し出す新興クラウド)と組み、2030年までにイスラエル国内でGPUを20万個以上稼働させる計画を明らかにした。BlackwellとRubinの両世代を段階的に導入する。
 
@@ -169,7 +169,7 @@ NVIDIAは11月30日、イスラエルのテルアビブで開いたAIエコシ�
   summary: "防衛省は11月27日、AI活用の新たな指針「Defense AI Vision」を公表した。2024年7月の基本方針を2年余りで刷新し、業務効率化から防衛力の発揮の仕方そのものを変える段階に進むとした。最終判断と法的責任は人間が担い、完全自律型の致死性兵器は開発しないと明記した。",
   points: ["「情報を迅速に判断と行動につなぐ」「人間が指揮し、責任を持つ」「AIを自ら選び、改善し続ける」の3つの転換を掲げる", "AIに任せる範囲を人間が事前に定め、必要に応じて介入できる仕組みを設ける", "特定の技術や事業者への過度な依存を避ける「AI主権」の考え方を盛り込んだ", "省全体のデータを管理する新チームをデジタル統括責任者の下に設置。具体的な実行計画は年明け以降に策定"],
   url: "https://www.sbbit.jp/article/cont1/188833",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 防衛省は11月27日、AIの活用に関する新たな指針「Defense AI Vision(防衛AIビジョン)」を公表した。2024年7月に定めた「防衛省AI活用推進基本方針」を2年余りで刷新したもので、個別の業務の効率化から、AIとデータで防衛力の発揮の仕方そのものを変える段階に踏み出すと位置づけた。小泉進次郎防衛相が同日の閣議後の記者会見で説明した。
 
@@ -205,7 +205,7 @@ NVIDIAは11月30日、イスラエルのテルアビブで開いたAIエコシ�
   summary: "米半導体大手クアルコムは12月1日、日本で主導するロボット産業の研究拠点「Qualcomm Japan Robotics Center」が本格的に始動したと発表したと日本経済新聞が報じた。8月に表明した日本のロボット産業への長期投資の中核で、トヨタ自動車やソニー、ファナック、Preferred Networksなどが参画する。",
   points: ["8月に発表した日本のロボット・フィジカルAIへの長期投資イニシアチブの中核拠点", "トヨタ・ソニー・ファナック・富士通・NEC・Preferred Networks・NTTドコモ・KDDIなどが参画", "企業への技術支援や学術機関との共同研究を進める", "投資額は非公表。拠点の所在地は都内で検討中との報道もある"],
   url: "https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/",
-  image: null,
+  image: "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3963960001122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.55&fp-y=0.31&h=630&upscale=false&w=1200&s=54c142e2ac624e819ec4e99f22ee6587",
   content: `## 概要
 米半導体大手のクアルコムは12月1日、日本で主導するロボット産業の研究拠点「Qualcomm Japan Robotics Center(QJRC)」が本格的に始動したと発表した。日本経済新聞が報じた。ロボットなど現実の世界で動くAI(フィジカルAI)の開発を、技術支援や大学との研究を通じて後押しする。
 
@@ -239,7 +239,7 @@ QJRCは、クアルコムが2026年8月に発表した、日本のロボティ�
   summary: "スイス連邦工科大学ローザンヌ校(EPFL)のフィリップ・シュヴァラー氏らは、結晶構造を生成する拡散モデルを強化学習で鍛える手法「MatInvent」を発表した。同じ計算量で、バンドギャップ約3eVの安定した新しい結晶候補を43個見つけ、Microsoftの材料生成AI「MatterGen」の11個の約4倍だった。",
   points: ["拡散モデル自体を強化学習の「エージェント」とし、生成した結晶の性質を評価して報酬で学習させる", "同じ計算予算で、バンドギャップ約3eVの安定・独自・新規な候補を43個提案。MatterGenは11個", "物性計算の必要量を最大378分の1に減らしたと報告。磁石や高誘電率材料など複数の性質を同時に満たす設計も可能", "成果はNature Machine Intelligenceに掲載。実験による検証はこれから"],
   url: "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
-  image: null,
+  image: "https://images.pexels.com/photos/8533136/pexels-photo-8533136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 スイス連邦工科大学ローザンヌ校(EPFL)のフィリップ・シュヴァラー氏らの研究チームは、結晶構造を生み出す生成AIを強化学習で鍛える手法「MatInvent」を開発した。電子材料に向く結晶の候補を、同じ計算量で従来の約4倍見つけられたという。成果は学術誌Nature Machine Intelligenceに掲載された。
 
