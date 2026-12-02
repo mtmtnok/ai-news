@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "NVIDIAは12月1日、ワシントンで開いたGTCで、SpaceXと共同設計した宇宙データセンター向けのAIサーバー「Kyber Galaxy」を発表した。Rubin GPU72個とVera CPU36個を1台の計算機としてつなぐ「Vera Rubin NVL72」を軌道上で動くように作り直したもので、2027年から打ち上げを始めるという。発表されたのは設計で、まだ稼働しているわけではない。",
   points: ["Rubin GPU72個とVera CPU36個をNVLinkでつなぐVera Rubin NVL72を宇宙向けに改良。ケーブルを使わない箱型で、地上のラックの約3分の1の大きさとされる", "太陽光発電と、熱を宇宙空間に放射する冷却を前提にした設計。マスク氏は2027年10〜12月に打ち上げ、2028年に規模を拡大すると説明していた", "米FCCは先週、SpaceXの衛星を最大100万基まで条件付きで承認。宇宙で採算が合うかは未知数との見方も"],
   url: "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html",
-  image: null,
+  image: "https://s.yimg.com/lo/mysterio/api/7a11a7e297d51576199cdc5ecfc91bd6cd6c2cfb5571dfed79ecca6fad6151eb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa14e141f-050c-4445-8ea2-cf0c9b91a918",
   content: `## 概要
 NVIDIAは12月1日(米国時間)、米ワシントンで開いた開発者会議「GTC Washington, D.C.」で、SpaceXと共同設計した宇宙データセンター向けのAIサーバー「Kyber Galaxy」を発表した。地上向けの最新ラック「Vera Rubin NVL72」を軌道上で動くように作り直したもので、2027年から打ち上げを始める計画だ。今回示されたのは設計で、実際に宇宙で動いているシステムではない。
 
@@ -61,7 +61,7 @@ AI向けのデータセンターは、電力と用地の確保が成長の一番
   summary: "台湾の調査会社Digitimesは12月1〜2日に台北で開いたフォーラムで、2027年に高性能AIサーバーの出荷台数でGoogleがNVIDIAを上回るとの予測を示した。報道によると、TPUサーバーは約178.5万台、NVIDIAは約174.3万台。GoogleがTPUを自社のデータセンターの外にも売り始めたことが追い風で、伸びを抑えるのはHBM3eの供給だという。",
   points: ["2027年の高性能AIサーバー出荷はGoogleのTPUが約178.5万台、NVIDIAが約174.3万台との予測(数値は二次報道による)", "2027年のTPUサーバーの約4分の1はGoogle以外の顧客向け。OpenAIやAnthropicなど外部への販売が広がる", "Googleの出荷を制約するのは需要ではなくHBM3eの供給だとDigitimesは指摘"],
   url: "https://www.digitimes.com/news/a20261202VL234/google-tpu-nvidia-shipments-2027.html",
-  image: null,
+  image: "https://img.digitimes.com/newsshow/20261202vl234_files/4_2b.jpg",
   content: `## 概要
 台湾の調査会社Digitimesは、12月1〜2日に台北で開いた「Tech Forum 2027」で、2027年に高性能AIサーバーの出荷台数でGoogleがNVIDIAを上回るとの予測を示した。Googleが自社開発のAIチップ「TPU」を自社のデータセンターの外にも売り始めたことが大きい。ただし、伸びを抑える要因として、HBM(広帯域メモリー)の供給不足を挙げている。
 
@@ -97,7 +97,7 @@ NVIDIAのGPUが独占してきたAIサーバー市場で、台数ベースとは
   summary: "NVIDIAは11月30日、米国外でGPUを貸し出す「ネオクラウド」に対し、管理ツール「Fleet Intelligence」でGPUの個体と設置場所を確認できるようにすることを求めると発表した。米商務省産業安全保障局(BIS)の監査に備えるためで、輸出規制を守るための取り組みを広げる。すでに10万個を超えるデータセンター向けGPUが対象になっているという。",
   points: ["対象は米国外のネオクラウド(GPUの計算能力を貸し出す事業者)で、全顧客ではない", "各サーバーのソフトがGPUの情報をNVIDIAのクラウドに送る仕組み。GPSではなく、機器ごとの識別子と証明書による暗号的な認証を使う", "期限や、位置データを誰が見られるかは未公表。出荷後の現地確認や遠隔アクセス規制への対応も続ける"],
   url: "https://techwireasia.com/2026/12/nvidia-gpu-location-checks-neocloud-providers/",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 NVIDIAは11月30日(米国時間)、米国外でGPUの計算能力を貸し出す「ネオクラウド」に対し、同社の管理ツール「Fleet Intelligence」を使ってGPUの個体と設置場所を確認できるようにすることを義務づけると発表した。米商務省産業安全保障局(BIS)による監査に備え、輸出規制を守るための取り組みを広げる。禁輸のBlackwell搭載サーバーが中国で見つかった問題で、NVIDIAへの批判が強まるなかでの対応だ。
 
@@ -133,7 +133,7 @@ NVIDIAは、出荷後に設置場所を訪れて確認する取り組みも続�
   summary: "世界半導体市場統計(WSTS)は12月1日に秋季予測を発表し、2027年の世界半導体市場を前年比44.1%増の約2.6兆ドルと見込んだ。春の予測(約1.9兆ドル)から大幅に引き上げた。AIインフラ向けの高性能・大容量メモリーの需要と価格の上昇が主な要因で、メモリーは50%増の1兆5350億ドルに達する見通し。",
   points: ["2026年は約1.8兆ドル、2027年は前年比44.1%増の約2.6兆ドルと予測", "2027年はメモリーが50%増の1兆5350億ドル、ロジックが49%増の6910億ドル", "地域別の伸びはアメリカ大陸48.7%、アジア太平洋42.2%、日本39.5%、欧州35.2%"],
   url: "https://www.inelectronics.co.uk/semiconductor-market-forecast-to-reach-2-6tn-in-2027/",
-  image: null,
+  image: "https://i0.wp.com/www.inelectronics.co.uk/wp-content/uploads/2026/11/pexels-photo-36169772-scaled.jpeg?fit=2560%2C1707&ssl=1",
   content: `## 概要
 半導体の業界団体が集計する世界半導体市場統計(WSTS)は12月1日、秋季の市場予測を発表した。2027年の世界の半導体市場は前年比44.1%増の約2.6兆ドルになる見通しで、春の予測で示した約1.9兆ドルから大きく引き上げた。AIデータセンター向けのメモリー需要と、その価格の上昇が成長をけん引する。
 
@@ -169,7 +169,7 @@ WSTSによると、2026年の世界半導体市場は約1.8兆ドルとなる見
   summary: "SpaceXは11月30日、8月に買収したAIコーディングツール「Cursor」を、xAIのAIブランド「Grok」の製品群に統合し「Grok Build」に名称変更すると発表した。Cursorのデスクトップアプリがそのまま「Grok Build」になり、AnthropicやGoogleなど他社のモデルも引き続き使える。12月7日からはSlackやGitHubでの呼び出し名も「@Build」に変わる。",
   points: ["Cursorのデスクトップアプリが「Grok Build」に。xAIが5月に出したターミナル版のGrok Buildは関連製品として残る", "エージェント機能や他社モデルへの対応は継続。ターミナル版もAnthropic・Googleのモデルや一部のオープンウェイトに対応", "既存の契約者は今の料金を維持できるが、Grokの新プランに移ると元に戻せず、他社モデルの利用枠もなくなる"],
   url: "https://thenewstack.io/spacex-cursor-grok-build/",
-  image: null,
+  image: "https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 SpaceXは11月30日、AIコーディングツール「Cursor」を、傘下のxAIが展開するAIブランド「Grok」に統合し、名称を「Grok Build」に変えると発表した。SpaceXは8月にCursorを買収しており、人気の開発ツールを自社のAIブランドの中心に据える。他社のAIモデルを選べる機能は残す。
 
@@ -204,7 +204,7 @@ AIコーディングは、AnthropicのClaude Code、OpenAIのCodexなど、モ�
   summary: "AWSは年次イベント「re:Invent 2026」で、業務用AIサービス「AWS Quick」に、文書作成の「Quick Docs」、表計算の「Quick Sheets」、プレゼン資料の「Quick Slides」を加えると発表した。AIエージェントが人と一緒にファイルを編集でき、Word・Excel・PowerPointの形式で読み書きできる。Quick Docsは12月に、残る2つは2027年1月にプレビューを始める。",
   points: ["Quick Docsは2026年12月、Quick SheetsとQuick Slidesは2027年1月に顧客向けプレビュー開始。正式提供の時期は未定", "AIエージェントが人と同時に編集し、その動きは専用のカーソルで表示。表計算はピボットテーブルと500以上の関数に対応", "HPと提携し、2027年から一部のAI PCにQuickをあらかじめ搭載"],
   url: "https://en.sedaily.com/business/2026/12/01/aws-expands-quick-with-ai-tools-for-docs-spreadsheets-and",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.b1a91cd432954e30adc196aa8eda9710_P1.jpeg",
   content: `## 概要
 AWSは米ラスベガスで開催中の年次イベント「re:Invent 2026」で、業務用AIサービス「AWS Quick」に、文書作成アプリ「Quick Docs」、表計算アプリ「Quick Sheets」、プレゼン資料作成アプリ「Quick Slides」を加えると発表した。AIエージェントが人と一緒にファイルを編集することを前提にした「AIネイティブ」のオフィスアプリで、MicrosoftやGoogleのオフィスソフトに真正面から対抗する。
 
@@ -239,7 +239,7 @@ AWSはあわせて、HPと提携し、2027年から一部のHP製AI PCにQuick�
   summary: "Google DeepMindは12月1日、薬や遺伝子操作などに人の細胞がどう反応するかを予測するオープンモデル「CellGemma」を公開した。Gemma 4 E4Bをもとに5億6400万を超える細胞の状態で追加学習したもので、1枚のGPUを積んだワークステーションで動く。大学との共同研究では100万回を超える仮想実験から、治療の効きにくい甲状腺がん細胞をCAR-T療法に効きやすくする化合物の発見につながった。",
   points: ["Gemma 4 E4Bをもとに5億6400万超の細胞状態で学習。実効パラメーターは約45億で、1枚のGPUで動く", "低分子の薬、サイトカイン、CRISPRによる遺伝子編集、患者の腫瘍データにある治療などへの反応を予測。32の評価全てで基準手法を上回る", "研究用途のみで、診断や治療の判断には使えない。候補の薬は実験での確認が必要"],
   url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
   content: `## 概要
 Google DeepMindは12月1日、人の細胞が薬や遺伝子操作などの「介入」にどう反応するかを予測するオープンモデル「CellGemma」を公開した。実験室で時間と費用をかけて試す代わりに、数千通りの仮想実験を一度に行えるようにし、がんなどの研究を速める狙いだ。Hugging Faceでモデルを配布している。
 
@@ -276,7 +276,7 @@ CellGemmaは、Googleのオープンモデル「Gemma 4 E4B」をもとに、細
   summary: "Anthropicは、未公開のClaudeモデルを使って格子暗号に関する理論論文を作成し、量子コンピューター向けの新しい攻撃手法を示した。耐量子暗号の標準「ML-KEM」「ML-DSA」の土台となる数学の問題を理論上は速く解けるが、非常に大きな鍵の場合に限られる。英国家サイバーセキュリティセンター(NCSC)や暗号の専門家は、実際に使われている暗号への脅威ではないと評価した。",
   points: ["未公開のClaudeが論文作成に関わり、ML-KEM・ML-DSAの土台の問題を量子計算で理論上速く解くアルゴリズムを提示。ただし非常に大きな鍵の場合のみ", "Trail of BitsやIBMの研究者、英NCSCは「現実の脅威ではなく、すぐに対応する必要はない」と評価", "攻撃が改良される可能性はあり、Anthropicは従来の暗号と組み合わせる「ハイブリッド方式」を推奨"],
   url: "https://www.itpro.com/cybersecurity/encryption/anthropic-research-does-not-threaten-post-quantum-cryptography-says-ncsc",
-  image: null,
+  image: "https://cdn.mos.cms.futurecdn.net/YLuvjPah4So7sw69Ms6dLG-1920-80.jpg",
   content: `## 概要
 Anthropicは、未公開のClaudeモデルを使って作成した、格子暗号に関する一連の理論論文を公開した。量子コンピューターを使えば、耐量子暗号の標準となった「ML-KEM」「ML-DSA」の土台にある数学の問題の一部を、理論上はこれまでより速く解けるとする内容だ。「AIが暗号を破った」との臆測が広がったが、英国家サイバーセキュリティセンター(NCSC)や暗号の専門家は、実際に使われている暗号への脅威ではないと評価している。
 
