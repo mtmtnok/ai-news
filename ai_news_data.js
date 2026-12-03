@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "Rapidusは12月3日、最先端2nm半導体の一部について量産開始を2029年3月期(2028年度)以降に延期すると明らかにした。AIの進化で、顧客になりうるファブレス企業の要求仕様が高まったことを理由に挙げ、全製品を一度にそろえる計画から段階的な生産へ切り替える。",
   points: ["一部製品の量産開始を2029年3月期以降に延期、残りは2028年3月期に出荷予定", "AI向けで顧客の要求仕様が高度化したことが理由と説明", "約150億ドルの公的支援を受けるが商業生産はまだ始まっていない"],
   url: "https://www.investing.com/news/stock-market-news/japans-rapidus-delays-production-start-for-some-cuttingedge-chips-5063404",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 国策半導体会社のRapidusは12月3日、2nm世代の最先端半導体のうち一部製品について、量産開始を2029年3月期(2028年度)以降に延期すると明らかにした。AIの急速な進化を受けて、顧客候補であるファブレス(工場を持たない設計会社)の要求仕様が高くなったためだと説明している。ロイターなどが報じた。
 
@@ -58,7 +58,7 @@ AI向けの最先端チップでは、TSMCが2nmの量産で先行しており�
   summary: "Microsoft Researchなどのチームが、AIエージェントを動かす仕組み(ハーネス)をあえて最小限にした「Freehand」を発表した。約200語の指示文とbashだけを渡し、記憶の整理も含めて判断をモデルに任せたところ、各社純正のハーネスを11の設定すべてで平均5.1ポイント上回り、コストは49%少なかった。",
   points: ["指示文約200語・ツールはシェル1つ・文脈はモデル自身が編集・残り予算を示す「メーター」だけの構成", "11設定すべてで純正ハーネスを平均5.1ポイント上回り、コストは49%減", "性能が低めのモデルでは純正ハーネスの方が5.1〜6.7ポイント高く、万能ではない"],
   url: "https://microsoft.github.io/FreeHand/",
-  image: null,
+  image: "https://microsoft.github.io/FreeHand/social-preview.png",
   content: `## 概要
 Microsoft Researchと西安交通大学・浙江大学・復旦大学の研究者が、論文「Freehand: The Bitter Lesson Comes to Agent Harnesses」(arXiv 2612.02442、12月1日投稿)を公開した。AIエージェントを動かす周辺の仕組み(ハーネス)をできるだけ削り、判断をモデルに任せると、かえって性能が上がりコストも下がるという内容で、今週のHugging Faceの話題論文の上位に入った。
 
@@ -94,7 +94,7 @@ AIコーディングツールの競争は、モデルの性能だけでなく、
   summary: "韓国経済新聞などは、AnthropicがGSグループと、同グループが韓国・東海市に建設する2.4GW規模のAIデータセンターの中核テナントになるための意向書(LOI)を結んだと報じた。法的拘束力はなく、独占的な交渉期間を得た段階で、Anthropicがプロジェクトに直接出資する可能性も伝えられている。",
   points: ["GSの東海AIキャンパス(2.4GW)の中核テナントとなる独占交渉権を得る意向書", "第1期1.2GWは2029年稼働予定、最初の100MWは2028年4〜6月に完成見込み", "法的拘束力はなく、金額や採用チップは非公表、両社はコメントせず"],
   url: "https://www.tokenpost.com/news/technology/64875",
-  image: null,
+  image: "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/7858c95212821a096f72e38ab57278b1a798949d060b0a5428873d3c533d81ca.webp",
   content: `## 概要
 韓国経済新聞(Hankyung)などは11月30日ごろ、AnthropicがGSグループと、韓国北東部の東海(トンヘ)市に建設されるAIデータセンター「東海AIキャンパス」の中核テナントになるための意向書(LOI)を結んだと報じた。計画の規模は2.4GWで、報道では「アジア最大」とされる。法的拘束力のない段階で、正式な賃貸契約はまだ結ばれていない。
 
@@ -128,7 +128,7 @@ Anthropicは長期の計算資源契約が約9000億ドルに達するとされ�
   summary: "米司法省が、AIチップが中国に流れたとされる2件の刑事捜査で、NVIDIAに証人として召喚状を出したと報じられた。Super Micro Computer製品の迂回輸出と、シンガポールのMegaspeedによる密輸に関する資料の提出を求めたもので、ブランシュ司法長官はNVIDIAは捜査対象ではなく協力的だと述べた。",
   points: ["Super Microの製品の迂回輸出とMegaspeedの密輸疑惑に関する資料を要求", "司法長官は「NVIDIAは捜査対象ではなく、全面的に協力している」と説明", "報道を受けNVIDIA株は2%超下落、対中規制強化論が議会で広がる中での動き"],
   url: "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407",
-  image: null,
+  image: "https://i.abcnewsfe.com/a/8d0179de-7a4f-4497-a987-2ac5432ed75b/nvidia-1-rt-jef-261110_1794341041275_hpMain_16x9.jpg?w=1600",
   content: `## 概要
 米司法省が、AIチップが中国に不正に流れたとされる2件の刑事捜査に関連して、NVIDIAに召喚状を送ったことが分かった。ABC NewsやBloombergなどが12月2日に報じた。NVIDIAは捜査の対象ではなく、証人として資料の提出を求められた形だ。
 
@@ -164,7 +164,7 @@ NVIDIAは捜査対象ではないものの、自社製品がどこに流れた�
   summary: "DeepSeekは、Huaweiのチップ「Ascend」上でAIモデルを動かす推論システム「DeepInfer」の本番環境向けコードをGitHubで公開した。実際に大量の利用者が使う「DeepSeek V4.1 Flash」を支えるコードで、NVIDIAのCUDAに相当するソフトが乏しかったAscendの弱点を補うものと受け止められている。",
   points: ["演算・通信・メモリー管理・スケジューリングなど本番用の推論コードを公開", "Ascend 950DT上でV4.1 Flashを実運用、最初の出力までの時間は中央値277ミリ秒", "12月2日の中国株式市場ではAscend関連銘柄がストップ高に"],
   url: "https://www.digitimes.com/news/a20261202VL217/huawei-ascend-deepseek-software-chips.html",
-  image: null,
+  image: "https://img.digitimes.com/newsshow/20261202vl217_files/2_b.jpg",
   content: `## 概要
 中国のDeepSeekは12月1〜2日、Huawei製AIチップ「Ascend」上でモデルを動かす推論システム「DeepInfer」の本番環境向けコードを、GitHub(deepseek-ai/DeepInfer)で公開した。同社の主力モデル「DeepSeek V4.1 Flash」を実際に大量の利用者に提供しているコードで、台湾Digitimesは「AscendにCUDA並みの道具を与えるもの」と評している。
 
@@ -199,7 +199,7 @@ DeepSeekの次期モデルがHuawei製チップだけで学習されたとの噂
   summary: "AWSは年次イベント「re:Invent」で、顧客が持つデータセンターにAWSが設備を置いて運用する「AWS AI Factories」を通じ、AnthropicのClaudeを初めてオンプレミスで提供すると発表した。プロンプトと出力は顧客の施設内にとどまり、AnthropicもAWSもデータを保持しない。",
   points: ["顧客は電力と場所を用意し、設備の設置・運用はAWSが担う", "プロンプトと出力は既定で施設内にとどまり、AnthropicとAWSはデータを保持しない", "自社のAWS環境でエージェントを動かす「Claude Managed Agents for Amazon Bedrock」も発表"],
   url: "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-  image: null,
+  image: "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
   content: `## 概要
 AWSとAnthropicは12月2日、ラスベガスで開催中のAWSの年次イベント「re:Invent」で、AnthropicのAIモデル「Claude」を顧客自身のデータセンターで動かせるようにすると発表した。AWSが顧客の施設に設備を置いて運用する「AWS AI Factories」を通じた提供で、Claudeがオンプレミスで使えるようになるのは初めてとなる。
 
@@ -234,7 +234,7 @@ AIモデルのオンプレミス提供は、これまで重みを公開したオ
   summary: "Googleは12月2日、音声で会話するAIの新モデル「Gemini 4 Live」と、話し言葉をリアルタイムで翻訳する「Gemini 4 Live Translate」を発表した。Gemini 4 Liveは前世代より最初の音声が出るまでの時間を3分の1以下に縮め、Translateは70以上の言語で翻訳開始までの待ち時間を約半分にした。",
   points: ["Gemini 4 Liveは最初の音声出力までの時間を前世代比で3分の1以下に、外部の計測では0.39秒", "Live Translateは70以上の言語で翻訳開始までの待ち時間を約半分に", "Gemini Live・検索・Google翻訳・Meet・開発者向けAPIなどに順次展開"],
   url: "https://9to5google.com/2026/12/02/gemini-4-live/",
-  image: null,
+  image: "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?resize=1200,628",
   content: `## 概要
 Googleは12月2日、音声で会話するAIの新モデル「Gemini 4 Live」と、話し言葉をリアルタイムで翻訳する「Gemini 4 Live Translate」を発表した。いずれも音声を直接扱う「ネイティブ音声」モデルで、応答の速さと自然さ、カメラ映像を見ながらの手助けなどを強化した。
 
@@ -267,7 +267,7 @@ Googleは翻訳やMeet、Android XRなど自社の幅広い製品に同じモデ
   summary: "OpenAIは12月2日、利用者に代わって裏側で作業を続けるAIエージェント「Dots」を、ChatGPT Plusの利用者に全世界で提供すると発表した。これまで対象外だった欧州経済領域・英国・スイスでも利用できるようにする。段階的な展開で、18歳以上が対象。",
   points: ["9月にProとBusiness Premium向けに開始、11月のPlus試験は欧州を除外していた", "欧州経済領域・英国・スイスを含めて全世界のPlusに段階的に展開", "Plus向けのDotsは主に「GPT-6.2 Sol」で動作、購入機能「ChatGPT Wallet」は米国のみ"],
   url: "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-  image: null,
+  image: "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
   content: `## 概要
 OpenAIは12月2日、ChatGPTの常時稼働型AIエージェント「Dots」を、月額制の「ChatGPT Plus」の利用者に全世界で提供すると発表した。あわせて、これまで提供していなかった欧州経済領域(EEA)・英国・スイスでも、各プランで利用できるようにする。
 
@@ -300,7 +300,7 @@ Dotsは、利用者が指示した作業を裏側で継続的に進めるエー�
   summary: "米非営利研究機関のAi2は、重みだけでなく学習コードやデータの順序、学習途中の状態まで公開する小型言語モデル群「Olmicro」を発表した。5つのサイズを同じ手順で学習しており、最大の27億パラメーター版は半分以下の学習データでSmolLM3 3Bとほぼ同等の性能を示した。",
   points: ["275M・450M・810M・1.4B・2.7Bの5サイズ、Apache 2.0で公開", "再帰型の層8割・注意機構2割の「ハイブリッド」構造で長い文脈のメモリーを削減", "強化学習だけでMATH-500の正答率が37.4%から77.3%に"],
   url: "https://allenai.org/blog/olmicro",
-  image: null,
+  image: "https://www.datocms-assets.com/64837/1795988501-olmicro-featured.png",
   content: `## 概要
 米国の非営利AI研究機関Ai2(アレン人工知能研究所)は、小型の言語モデル群「Olmicro」を公開した。パラメーター数は2億7500万から27億までの5種類で、重みに加えて学習コード、データの順序、最適化の状態、学習途中のチェックポイント1707個まで公開する「完全オープン」なモデルだ。大きな計算資源を持たない研究者でも、最新の言語モデルの仕組みを研究できるようにすることを狙う。
 
