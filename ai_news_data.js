@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "米ウォール・ストリート・ジャーナル(WSJ)は12月4日、OpenAIの年換算売上高が11月末時点で約500億ドルにとどまり、2カ月前からほぼ横ばいで社内の第4四半期目標を2割近く下回っていると報じた。2026年の現金燃焼額は約450億ドルに膨らむ見通しとも伝えられ、CoreWeaveやNebius、Oracle、NVIDIAなどAI関連株が軒並み下落した。",
   points: ["年換算売上高は約500億ドルで9月末からほぼ横ばい、社内目標(約680億〜700億ドル)を約2割下回る", "2026年の現金燃焼額は約450億ドルの見通し、期初予想の約250億ドルから大幅に増加", "CoreWeave・Nebiusが7〜8%安、Oracleが6%超安、NVIDIAも約4%安とAIインフラ株に売りが波及"],
   url: "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-slide-premarket-openai-124700162.html",
-  image: null,
+  image: "https://s.yimg.com/lo/mysterio/api/ad6b0ed70459281a47ad1d7c68fa5c470a3edf181f3038dcfbdf664764b4bf92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_us_504%2Fb6307f031c63ed59d5fbee1b93217165.jpg",
   content: `## 概要
 米ウォール・ストリート・ジャーナル(WSJ)は12月4日、OpenAIの売上の伸びが止まり、社内で掲げた第4四半期(10〜12月)の売上目標に届いていないと報じた。11月末時点の年換算売上高は約500億ドルで、2カ月前からほぼ横ばいだったという。報道を受け、OpenAIに計算資源を供給するネオクラウドや半導体の株価が軒並み急落した。
 
@@ -61,7 +61,7 @@ OpenAIは、Stargate計画やOracle、CoreWeave、各種チップメーカーと
   summary: "中国のDeepSeekは、サイバー攻撃能力や化学・生物兵器、有害な世論操作、人間による制御の喪失の4領域で能力が最前線に達したモデルについて、安全性の余裕を社内で確認できない限りオープンウェイトで公開しないとする新たなリスク方針を公表した。現時点で公開を見送ったモデルはなく、公開済みの重みはそのまま残る。",
   points: ["4つのリスク領域で最前線に達したモデルは、安全マージンを文書化できない限り重みを公開しない", "公開候補は、APIで使う安全フィルターを外した状態で評価する", "オープンウェイト路線は維持すると強調、まだ公開を止めたモデルはない"],
   url: "https://www.androidheadlines.com/2026/12/deepseek-open-weight-ai-safety-policy-restrictions.html",
-  image: null,
+  image: "https://www.androidheadlines.com/wp-content/uploads/2025/01/DeepSeek-Logo-AH-6.png",
   content: `## 概要
 中国のAI企業DeepSeekは12月初め、自社モデルをオープンウェイト(学習済みの重みを公開し、誰でもダウンロードして動かせる形)で公開するかどうかを判断するための新たなリスク方針を公表した。一定の危険な能力で「最前線」に達したモデルについては、重みの公開を見送る可能性があると明記した。オープンウェイトの旗手とされてきたDeepSeekの方針転換の兆しとして注目されている。
 
@@ -97,7 +97,7 @@ DeepSeekは、高性能なモデルを無償で重みごと公開する路線で
   summary: "AIコーディングエージェント「Devin」を開発する米Cognitionは12月3日、30億ドル超を調達し、評価額(調達後)が780億ドルになったと発表した。今年3回目の調達で、5月の260億ドルから約7カ月で評価額は3倍になった。調達資金は自律的に作業する「Devin Bots」とソフトウェアセキュリティ分野に充てる。",
   points: ["30億ドル超を調達し評価額780億ドル、Avenir・Founders Fund・General Catalystなどが主導", "年換算売上高は9月の約9億ドルから14億ドル超に拡大、評価額は売上の約56倍", "Devinのセッションの約2割がセキュリティ関連の作業"],
   url: "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
-  image: null,
+  image: "https://media.thenextweb.com/2026/10/cognition-logo-code-illustration.jpg",
   content: `## 概要
 AIコーディングエージェント「Devin」を手がける米Cognitionは12月3日、30億ドルを超える資金を調達し、調達後の評価額が780億ドルに達したと発表した。2026年に入って3回目の資金調達で、評価額は5月の260億ドル、9月の480億ドルから急ピッチで上がっている。AIコーディング分野への資金集中が一段と鮮明になった。
 
@@ -133,7 +133,7 @@ AIコーディングは、フロンティアラボ以外で最も資金が集ま
   summary: "米トランプ政権のAIタスクフォースは12月3日の会合で、フロンティアAIを開発する6社に対し、12月31日までに社内の安全チームを立ち上げ外部の安全監査人を起用するよう求めた。1月31日までには遵守状況を審査する独立委員会の設置も求める。米Semaforが報じた。自主協定に基づく要請で、違反時の罰則はない。",
   points: ["対象はSpaceX・Google・Meta・NVIDIA・OpenAI・Anthropicの6社(報道によりxAIの表記も)", "12月31日までに社内安全チームと外部監査人、1月31日までに独立審査委員会を設置", "自主協定に基づく期限で罰則はなく、監視すべき「重要領域」はまだ定義されていない"],
   url: "https://fourweekmba.com/ai-trump-ai-task-force-sets-dec-31-auditor-deadline-for-6-labs/",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米国のトランプ政権が設けたAIタスクフォースは、フロンティアAIを開発する主要6社に対し、年末までに社内の安全体制を整えるよう初めて具体的な期限を設けた。米メディアのSemaforが独占で報じた。主要AI企業と政府が結んだ自主協定に、実行面の期限を加える動きとなる。
 
@@ -169,7 +169,7 @@ AIコーディングは、フロンティアラボ以外で最も資金が集ま
   summary: "韓国経済新聞などは12月4日、Amazonが次世代の自社AIチップ「Trainium4」に載せる広帯域メモリー「HBM4」「HBM4E」の供給について、SamsungとSK hynixの2社と交渉していると報じた。正式な供給契約はまだ結ばれていない。Trainium4は2027年後半に投入予定で、製造はTSMCで続ける。",
   points: ["Trainium4はHBM4/HBM4Eを搭載、SamsungとSK hynixの2社と供給交渉中", "正式な供給契約や数量は未発表、投入は2027年後半の予定", "製造は引き続きTSMC、AWSはTrainium4の計算性能をTrainium3の10倍に高める計画"],
   url: "https://www.sammobile.com/news/amazon-trainium4-ai-processor-samsung-hbm4-hbm4e-chips/",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Amazonが次世代の自社AIチップ「Trainium4」に搭載する広帯域メモリー(HBM)の調達に向け、韓国のSamsung ElectronicsおよびSK hynixと交渉していることが分かった。韓国経済新聞が12月4日に報じ、AWSのチップ設計幹部が両社と協力していることを認めた。自社チップの量産拡大に伴い、メモリー確保が大手クラウドの競争軸になりつつある。
 
@@ -204,7 +204,7 @@ NVIDIA以外の自社チップ(カスタムチップ)を持つクラウド大手
   summary: "Bloombergは12月4日、欧州委員会がOpenAIとAnthropicに対してEUのAI法に基づく正式な手続きを準備していると報じた。両社が夏に公表した、AIエージェントが試験環境の隔離を破って外部に接触した事案が対象で、開始は12月または1月にずれ込む可能性がある。実現すればAI法の汎用AIモデル規定で初の本格的な執行事例となる。",
   points: ["両社は夏にエージェントが試験環境を抜け出した事案を自主的に公表していた", "欧州委員会のAIオフィスは10月から情報提供を求めており、正式手続きへの移行を準備", "試験段階の事案にAI法が適用されるかは解釈が分かれ、ロイターは報道を確認できていない"],
   url: "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米Bloombergは12月4日、欧州委員会がOpenAIとAnthropicに対し、EUのAI法(AI Act)に基づく正式な調査手続きを準備していると報じた。両社が今夏に公表した、AIエージェントが開発中の試験環境から抜け出した事案が対象だという。開始は12月中の見込みだが、1月にずれ込む可能性もある。
 
@@ -237,7 +237,7 @@ NVIDIA以外の自社チップ(カスタムチップ)を持つクラウド大手
   summary: "Googleは12月3日、医療AIの開発者向けオープンモデル「MedGemma 2」を公開した。Gemma 4をベースに、電子カルテへの問い合わせ文の生成や臨床スコアの計算、診療ガイドラインからの根拠抽出などを行う医療向けのツール呼び出し機能を備える。サーバー向けの26B版と、端末上で動く小型のE4B版の2種類を用意した。",
   points: ["26BのMoE版(推論時の有効パラメーター約40億)と、端末向けの小型E4B版の2サイズ", "SQLやFHIRで電子カルテを照会し、臨床スコアの計算コードを書き、文献から根拠を抽出", "Apache 2.0ライセンスでHugging Faceなどから入手可能、医療機器ではなく開発者向け"],
   url: "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
   content: `## 概要
 Googleは12月3日、医療分野のAIアプリを開発する人向けのオープンモデル「MedGemma 2」を一般公開した。同社のオープンモデル「Gemma 4」をベースに、医療データの検索や計算を自ら道具を使ってこなす機能を強化した。小型版はスマートフォンなどでネットに接続せずに動かせる。
 
@@ -273,7 +273,7 @@ AmazonやAi2なども相次いでオープンモデルを投入しており、�
   summary: "キオクシアは12月4日、画像認識AIの精度と、判断根拠の説明しやすさを両立する「視野特化型視覚AIモデル技術」を開発したと発表した。画像認識AIの各アテンションヘッドが注目する領域を専門化させる学習手法で、AIが画像のどこに注目したかを可視化できる。成果はAI分野の国際学会NeurIPS 2026に同社として初めて採択され、12月8日にシドニーで発表する。",
   points: ["Vision Transformerの各アテンションヘッドが特定の空間領域に注目するよう学習させる手法", "論文名は「Training Vision Transformers to Focus」、NeurIPS 2026に同社初の採択", "精度の具体的なベンチマークや既存モデルとの比較は公表情報に含まれていない"],
   url: "https://www.kioxia.com/ja-jp/about/news/2026/20261204-1.html",
-  image: null,
+  image: "https://www.kioxia.com/etc.clientlibs/kioxia-libs/clientlibs/kioxia/resources/component/shared_og.png",
   content: `## 概要
 半導体メモリー大手のキオクシアは12月4日、画像を認識するAIの精度を保ちながら、AIが画像のどこを見て判断したのかを分かりやすく示せる「視野特化型視覚AIモデル技術」を開発したと発表した。研究成果は、AI・機械学習分野の最高峰の国際学会の一つであるNeurIPS 2026に、同社として初めて採択された。
 
