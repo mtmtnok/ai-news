@@ -17,7 +17,7 @@
 //   person:  type="talent" のみ。移籍した人物名（人材は人物単位で1エッジ。同じ企業ペアの複数エッジ可）
 //   source:  出典URL（全エッジ必須）。古い関係も履歴として残す（削除しない）。
 window.RELATIONS = {
-  updated: "2026-11-28",
+  updated: "2026-12-05",
   nodes: [
     // AIラボ
     { id: "openai",       label: "OpenAI",       sector: "lab" },
@@ -176,6 +176,9 @@ window.RELATIONS = {
     { id: "geely",        label: "Geely",        sector: "invest" },
     { id: "decart",       label: "Decart",       sector: "app" },
     { id: "worldlabs",    label: "World Labs",   sector: "lab" },
+    { id: "gsgroup",      label: "GSグループ",      sector: "cloud" },
+    { id: "kioxia",       label: "キオクシア",      sector: "semi", sub: "memdev", jp: true },
+    { id: "ymtc",         label: "YMTC",            sector: "semi", sub: "memdev" },
   ],
   edges: [
     // ── 出資・資金調達 (invest) ──
@@ -569,8 +572,8 @@ window.RELATIONS = {
       label: "2026年6月に月額1.5億ドル規模のコンピュート契約を締結（Nebius契約に先行）", date: "2026-06",
       source: "https://techcrunch.com/2026/07/14/reflection-inks-1b-compute-deal-with-nebius/" },
     { from: "nvidia", to: "spacex", type: "partner", threads: ["compute"], flow: "計算資源",
-      label: "マスク氏がSpaceXの計算インフラをNVIDIA製GPUへ全面一本化すると表明。2027年末までに10GW確保目標、衛星計算プログラム「Starmind」も始動", date: "2026-08",
-      source: "https://wccftech.com/elon-musk-commits-spacex-exclusively-to-nvidia-gpus-citing-theyre-the-best/" },
+      label: "SpaceXの計算インフラをNVIDIA製GPUへ一本化(26年8月表明)。12月には共同設計した宇宙データセンター向けAIサーバー「Kyber Galaxy」を発表、2027年から打ち上げ", date: "2026-12",
+      source: "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html" },
     { from: "nvidia", to: "sktelecom", type: "partner", threads: ["compute", "semi"], flow: "計算資源",
       label: "韓国国内に2GW級「AIクラウド」を構築。SK hynix製HBM4搭載のVera Rubinを2027年稼働へ、提携規模5,000億ドル超", date: "2026-07",
       source: "https://nvidianews.nvidia.com/news/sk-group-and-nvidia-expand-strategic-partnership-across-ai-factories-and-next-generation-memory" },
@@ -829,6 +832,27 @@ window.RELATIONS = {
       source: "https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html" },
     { from: "amd", to: "worldlabs", type: "ma", threads: ["talent", "semi"],
       label: "フェイフェイ・リー氏のWorld Labsを約82億ドルの全額株式取引で買収完了。リー氏はAMDのチーフサイエンティストとしてリサ・スーCEO直属に", date: "2026-11",
-      source: "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/" }
+      source: "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/" },
+    { from: "gsgroup", to: "anthropic", type: "partner", threads: ["compute", "labs"], flow: "計算資源", status: "reported",
+      label: "韓国・東海市に建設する2.4GW級AIデータセンターの中核テナントとなる意向書を締結と韓国紙報道。第1期1.2GWは2029年稼働、出資の可能性も", date: "2026-12",
+      source: "https://www.tokenpost.com/news/technology/64875" },
+    { from: "generalcatalyst", to: "cognition", type: "invest", threads: ["labs"], amount: 30,
+      label: "Devin開発元の30億ドル超・評価額780億ドルのラウンドをAvenir・Founders Fund・Khosla・Lightspeedと共同主導。今年3回目の調達で7カ月に評価額3倍", date: "2026-12",
+      source: "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin" },
+    { from: "samsung", to: "amazon", type: "partner", threads: ["semi"], flow: "販売", status: "negotiating",
+      label: "2027年後半投入の自社AIチップTrainium4向けHBM4/HBM4Eの供給を交渉中。正式契約・数量は未発表", date: "2026-12",
+      source: "https://www.sammobile.com/news/amazon-trainium4-ai-processor-samsung-hbm4-hbm4e-chips/" },
+    { from: "skhynix", to: "amazon", type: "partner", threads: ["semi"], flow: "販売", status: "negotiating",
+      label: "Trainium4向けHBM4/HBM4Eの供給をSamsungと並んで交渉中と韓国経済新聞報道。チップ製造はTSMCを継続", date: "2026-12",
+      source: "https://www.sammobile.com/news/amazon-trainium4-ai-processor-samsung-hbm4-hbm4e-chips/" },
+    { from: "ymtc", to: "samsung", type: "partner", threads: ["semi", "china"], flow: "技術", status: "reported",
+      label: "ウエハー貼り合わせ技術「Xtacking」を含むNAND特許のクロスライセンス契約を結んだと日経報道。400層超の積層競争で特許回避が困難に", date: "2026-11",
+      source: "https://www.tweaktown.com/news/114909/samsung-and-sk-hynix-reportedly-strike-deals-to-use-ymtcs-xtacking-technology-for-3d-nand-as-chip-stacking-hits-its-limits/index.html" },
+    { from: "ymtc", to: "skhynix", type: "partner", threads: ["semi", "china"], flow: "技術", status: "reported",
+      label: "Xtacking関連のNAND特許クロスライセンス契約をSamsungと同様に締結と日経報道", date: "2026-11",
+      source: "https://www.tweaktown.com/news/114909/samsung-and-sk-hynix-reportedly-strike-deals-to-use-ymtcs-xtacking-technology-for-3d-nand-as-chip-stacking-hits-its-limits/index.html" },
+    { from: "kioxia", to: "nvidia", type: "partner", threads: ["japan", "semi"], flow: "技術",
+      label: "SSDをGPUのメモリーとして使う実証を開始。GB200 NVL72にSSD144台(約1.1PB)をつなぎHBMの容量不足を補う", date: "2026-11",
+      source: "https://www.nikkei.com/article/DGXZQOUC2544K0V21C26A1000000/" }
   ]
 };
