@@ -22,7 +22,7 @@ window.NEWS_DATA = [
   summary: "OpenAIとAnthropicは12月5日(米国時間)、両社の研究者がそれぞれ独自に、インターネットを守る暗号の一部に数学的な弱点を見つけたとする共同声明を出した。弱点は数学そのものに昔からあったもので、NISTの耐量子暗号の標準には影響せず、一般の人への差し迫った脅威ではないとしている。発見の手法や時期は公表せず、AIが暗号攻撃に使われないよう安全対策の導入を急ぐという。",
   points: ["両社の研究者が独立に暗号の数学的な弱点を発見。NISTの耐量子暗号標準には影響しないと説明", "手法や発見の時期は非公開とし、情報へのアクセスも制限", "前日にNSAが暗号の移行を急ぐよう呼びかけ、ホワイトハウスと国家情報長官も声明で沈静化を図る"],
   url: "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-  image: null,
+  image: "https://www.engadget.com/img/gallery/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/l-intro-1796499255.jpg",
   content: `## 概要
 OpenAIとAnthropicは12月5日(米国時間)、両社の研究者がそれぞれ独自に、インターネットの通信を守っている暗号の一部に数学的な弱点を見つけたとする共同声明を出した。弱点は暗号の土台となる数学にもともと存在していたもので、一般の利用者にとって差し迫った脅威ではないと強調している。AIの能力が暗号の安全性に関わる段階に入ったことを、最先端の2社がそろって認めた形だ。
 
@@ -58,7 +58,7 @@ OpenAIとAnthropicは12月5日(米国時間)、両社の研究者がそれぞれ
   summary: "NVIDIAは12月4日、米証券取引委員会(SEC)への四半期報告書(10-Q)の提出が期限に間に合わないと届け出た。財務報告に関する内部統制に「重大な欠陥」があったと開示し、幹部が人間関係を報告していなかったことなどを挙げた。期限内に提出できないのは2006年9月以来で、ジェンスン・フアン氏をめぐる問題の影響が決算の手続きにまで広がった。",
   points: ["10-Qの提出期限に間に合わず、期限遅れは2006年9月以来", "内部統制に「重大な欠陥」。幹部が関係を報告せず、内部通報の結果も適切に共有されなかった", "独立取締役による調査はフアン氏と元Megaspeed幹部の関係や輸出規制違反の有無も対象"],
   url: "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&w=1920&h=1080",
   content: `## 概要
 NVIDIAは12月4日、米証券取引委員会(SEC)に提出する四半期報告書(10-Q)が期限に間に合わないと届け出た。あわせて、財務報告に関する内部統制に「重大な欠陥(material weaknesses)」があったと開示した。同社が10-Qを期限内に出せないのは2006年9月以来で、ジェンスン・フアン氏をめぐる一連の問題が、決算手続きにまで影響を及ぼしている。
 
@@ -94,7 +94,7 @@ NVIDIAの業績そのものは強いが、報告書の遅れや「重大な欠�
   summary: "TSMCは12月4日、米アリゾナ州フェニックスの拠点で5棟目となる工場の起工式を開いた。トランプ大統領のほか、Apple・AMD・Broadcom・QualcommのCEOが出席した。大統領は米国への投資総額を3650億ドルと述べたが、TSMCはロイターに「アリゾナへの公式な投資額は2650億ドルのまま」と回答し、数字に食い違いが出ている。",
   points: ["フェニックスの拠点で5棟目の工場を着工。トランプ大統領と米半導体大手のCEOが出席", "大統領は投資総額3650億ドルと発言、TSMCは公式額2650億ドルと訂正", "アリゾナの拠点は最終的に工場と先端パッケージング施設計12棟と研究開発センターになる計画"],
   url: "https://www.azfamily.com/2026/12/04/trump-tech-ceos-celebrate-tsmcs-expanded-arizona-chip-plant-groundbreaking/",
-  image: null,
+  image: "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/HJECTBK5UBA7VIUPHEVKLYB6RY.jpg?auth=828f53345dd56a6dfd6a15aa8fcdf58951e3ad3313d7701b823031366687a63a&width=1200&height=600&smart=true",
   content: `## 概要
 台湾TSMCは12月4日、米アリゾナ州フェニックス北部の拠点で、5棟目となる工場の起工式を開いた。式典にはトランプ大統領のほか、Apple、AMD、Broadcom、QualcommのCEOが出席した。米国でのAI半導体の生産を広げる計画の一環だが、投資額をめぐって大統領とTSMCの説明が食い違った。
 
@@ -130,7 +130,7 @@ AI半導体の最先端製造を米国内に持ち込む動きが、目に見え
   summary: "富士通は12月4日、既存の大規模言語モデル(LLM)を変換して推論を速くするAIの新しい仕組み「Fujitsu Kozuchi PHOTON」を発表した。約100万トークンの長文を並列処理する条件で、推論のスループットが変換前の約10倍になったという。同じ構造で一から学習した350億パラメーターの国産LLMも開発し、顧客との実証実験を始めた。",
   points: ["既存のTransformer型LLMを変換し、約100万トークンの長文処理で推論スループット約10倍", "文章を意味のまとまりとして階層的に扱い、計算量とメモリーを抑える", "同構造で一から学習した国産LLM「Kozuchi PHOTON 35B A3B」も開発、提供時期と価格は未定"],
   url: "https://news.mynavi.jp/techplus/article/20261204-5480767/",
-  image: null,
+  image: "https://news.mynavi.jp/techplus/article/20261204-5480767/ogp_images/ogp.jpg",
   content: `## 概要
 富士通は12月4日、既存の大規模言語モデル(LLM)を変換して推論を速くするAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表した。富士通のGPU環境で約100万トークンの長文を並列処理する条件で測ったところ、推論のスループット(一定時間に処理できる量)が変換前の約10倍になったという。同じ構造で一から学習した国産のLLMも開発し、同日から顧客との実証実験を始めた。
 
@@ -166,7 +166,7 @@ GPUの調達が難しく電力コストも重い中、同じ計算資源でよ�
   summary: "中国AlibabaのQwenチームは12月4日、次世代モデル群「Qwen 4」で初めてのオープンウェイトモデル「Qwen4-35B-A3B」を公開した。総パラメーター350億のうち1回の処理で使うのは約30億の混合専門家(MoE)型で、文章・画像・動画を扱い100万トークンの文脈に対応する。Apache 2.0ライセンスで商用利用もでき、24GBのメモリーのMacでも動くとされる。",
   points: ["Qwen4系で初のオープンウェイト。Hugging FaceとModelScopeでApache 2.0で公開", "総350億・アクティブ約30億のMoE型、100万トークンの文脈、文章・画像・動画に対応", "性能は従来の密なQwen3.8-27Bを上回るとするが、第三者の評価はまだない"],
   url: "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-  image: null,
+  image: "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-5-scaled.png",
   content: `## 概要
 中国AlibabaのQwenチームは12月4日、次世代モデル群「Qwen 4」で初めてのオープンウェイトモデル「Qwen4-35B-A3B」を公開した。重みはHugging FaceとModelScopeで、商用利用も認めるApache 2.0ライセンスで配布されている。11月に重みを公開しない形で出した最上位の「Qwen4-Max」に続くもので、手元のパソコンでも動かせる中型モデルとして注目を集めている。
 
@@ -200,7 +200,7 @@ DeepSeekが最先端モデルの重み公開を見送る可能性を示す中で
   summary: "中国のAI企業MiniMaxは12月3日、新しいモデル「M4」をAPIと有料プランで提供し始めた。総パラメーター2.74兆、1回の処理で使うのは660億の混合専門家(MoE)型で、100万トークンの文脈に対応する。重みは社内と外部の安全性評価の後に公開するとしており、一般向けはサイバー攻撃に使える能力を抑えた版になる。",
   points: ["総2.74兆・アクティブ660億のMoE型、100万トークンの文脈。料金は入力100万トークン0.8ドル・出力3.1ドル", "重みは安全性評価を終えてから公開予定で、数週間以内を目指す", "一般版はサイバー能力を抑え、強化版は審査済みのセキュリティ研究機関のみに提供"],
   url: "https://betanews.com/article/minimax-m4-model-api-launch/",
-  image: null,
+  image: "https://media.betanews.com/uploads/2026/12/minimax-m4-agentic-benchmarks-ascend-950dt-throughput.webp",
   content: `## 概要
 中国のAI企業MiniMaxは12月3日、新しい大規模モデル「M4」の提供を始めた。まずはAPI、定額の「M Plan」、コーディング向け「MiniMax Code」の有料プランで使え、重み(オープンウェイト)は後日公開するとしている。中国のオープンウェイト勢の中でも最大級の規模となるモデルで、安全性に配慮した段階的な公開を打ち出した点が目を引く。
 
@@ -236,7 +236,7 @@ DeepSeekが新たなリスク方針で最先端モデルの重み公開を見送
   summary: "OpenAIは12月2日、ChatGPTの有料会員が1億人を超えたと明らかにした。個人向けと法人向けの合計で、2月時点からほぼ倍増した。週間の利用者は12億人に達したという。常時稼働のAIエージェント「Dots」をPlus会員や欧州の利用者に広げる発表にあわせて公表した。",
   points: ["有料会員は個人・法人の合計で1億人超。2月時点(約5000万〜5900万人)からほぼ倍増", "週間利用者は12億人", "個人と法人の内訳は非公表。直後に年換算売上高の伸び悩みも報じられた"],
   url: "https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/",
-  image: null,
+  image: "https://tech-ish.com/wp-content/uploads/2026/09/ChatGPT-logo.png",
   content: `## 概要
 OpenAIは12月2日、ChatGPTの有料会員が1億人を超えたと明らかにした。数字は個人向けと法人向けのプランを合わせたもので、2月時点からほぼ倍増した。常時稼働のAIエージェント「Dots」をPlus会員や欧州の利用者に広げることを説明した記者向け説明会で公表された。
 
@@ -271,7 +271,7 @@ OpenAIは、ChatGPTの週間利用者が12億人になったことも明らか�
   summary: "AIの安全性を外部から評価する英Apollo Researchの研究責任者アレックス・マインケ氏は、OpenAIの社内に評価者を受け入れる試行プログラムで、約束されたアクセスが制限されていると批判した。評価の範囲が1つのモデルの学習の一部に限られているという。OpenAIのマーク・チェン氏は、過去最大の強化学習の実行や学習記録などへのアクセスを与えていると反論した。",
   points: ["Apollo Researchのマインケ氏、評価範囲が「1つのモデルの学習の1要素」に限られたとSNSで批判", "OpenAIのチェン氏は、過去最大規模の強化学習の実行やチェックポイント、学習記録へのアクセスを与えたと反論", "アルトマン氏は「社員並み」のアクセスを約束していたが、最終報告書の一部を削除できる仕組みも"],
   url: "https://www.newsbytesapp.com/news/science/openai-accused-of-limiting-access-to-evaluators-during-safety-tests/story",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 AIの安全性を外部から評価する英Apollo Researchの研究責任者、アレックス・マインケ氏は12月上旬、OpenAIが社内に外部の評価者を受け入れる試行プログラムで、約束していたアクセスを制限しているとSNSで批判した。OpenAIはこれに反論しており、外部による安全性評価の実効性をめぐる議論が起きている。
 
