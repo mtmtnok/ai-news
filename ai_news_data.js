@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "NVIDIAのジェンスン・フアンCEOが12月3日、米上院銀行委員会の公聴会で証言し、NVIDIA製チップを搭載したコンピューターが中国に密輸されていたことを初めて公に認めた。一方でシンガポールのMegaspeedがチップを中国に流用したことは否定し、後継者計画をめぐっては共和党議員から取締役会の企業統治を厳しく批判された。",
   points: ["フアン氏が「NVIDIAチップを搭載したコンピューターが密輸されていた」と初めて公に認める", "Megaspeedによる中国への流用は「なかったと信じている」と否定。元幹部との関係も追及された", "後継者計画について「後継者を指名する考え方は取らない」と説明し、ハガティ上院議員は取締役会に「F」評価"],
   url: "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
-  image: null,
+  image: "https://s.yimg.com/lo/mysterio/api/4af45eec30d6a4155ed0857624158c1048e2b9f4d770649aa246e1d9d8606943/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F60d8f084-f157-4e8d-8d33-eaeac320fcbc",
   content: `## 概要
 NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言した。中国へのAIチップの流出と、同社の後継者計画が主な論点となり、フアン氏はNVIDIA製チップを搭載したコンピューターが中国に密輸されていたことを初めて公の場で認めた。
 
@@ -58,7 +58,7 @@ AIの計算資源を事実上一社で支えてきたNVIDIAの経営と企業統
   summary: "OpenAIは12月4日、未公開の社内モデルを使い、数学の未解決問題である「4次元の滑らかなポアンカレ予想」が誤りであることを示したとする論文6本と、証明支援ツールLeanによる形式証明を公開した。正しければ数学史に残る成果だが、外部の数学者による検証はまだ済んでいない。",
   points: ["主論文は「OpenAI」名義の177ページのプレプリント「Khovanov homologyで検出されるエキゾチック4次元球面」", "関連論文は異なるエキゾチック4次元球面が無数にあることや、2次元の結び目に関する予想の反証も主張", "形式証明は論文にない議論を含み、公開前にコンパイルされていなかったとの指摘も。検証は未了"],
   url: "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/",
-  image: null,
+  image: "https://startupfortune.com/wp-content/uploads/2026/12/openai-poincar-conjecture-smooth-4d.jpg",
   content: `## 概要
 OpenAIは12月4日、数学の公開リポジトリに、4次元の「滑らかなポアンカレ予想」の反例を示したとする論文6本と、証明支援ツールLeanによる形式証明を追加した。成果は名前を明かしていない社内のモデルによるものだとしている。ただし外部の専門家による検証はまだ行われていない。
 
@@ -94,7 +94,7 @@ OpenAIは12月4日、数学の公開リポジトリに、4次元の「滑らか�
   summary: "トランプ大統領が、米国に工場を建てない半導体企業に最大300%の関税を課すと改めて警告し、韓国のSamsung電子とSK hynixへの圧力が強まっている。SK hynixの米子会社Solidigmは、中国向け製造装置の出荷承認をめぐる問題から、ニューヨーク州での450億ドル規模のNAND工場計画を断念したと報じられた。",
   points: ["トランプ大統領が米国に工場を建てない企業に最大300%の関税を課すと改めて警告", "SK hynixの米子会社Solidigmがニューヨーク州の450億ドル規模のNAND工場計画を断念と報道。SK hynixは「投資計画は未確定」", "USTRは韓国製品に最大25%の追加関税、ラトニック商務長官は米国外製メモリーに最大100%の関税にも言及"],
   url: "https://www.koreaherald.com/article/10960400",
-  image: null,
+  image: "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.1dd1e074eb1b47eba4fe196e05283b38_P1.jpg",
   content: `## 概要
 トランプ大統領が、米国内に工場を建設しない企業に最大300%の関税を課すとの警告を改めて行い、韓国のSamsung電子とSK hynixへの圧力が強まっている。韓国紙Korea HeraldやKorea Timesが12月6日までに報じた。
 
@@ -130,7 +130,7 @@ AI向けのHBMで世界の大半を握る韓国2社に対し、米国は関税�
   summary: "AI向け広帯域メモリー(HBM)で首位のSK hynixの売上高シェアが、Counterpoint Researchの調べで1年前の64%から50%に下がったと米Chip Dispatchが報じた。同社は顧客ごとに設計を変えるカスタムHBMを軸に研究開発体制を再編しており、HBM4からは土台となるベースダイにTSMCの先端ロジック工程を採用している。",
   points: ["Counterpointの調べで、SK hynixのHBM売上高シェアは第2四半期に50%(1年前は64%)。Samsungは33%、Micronは18%", "HBM4からベースダイにTSMCの先端工程を採用、HBM4EではTSMCの3nmを使うとの報道も", "日本への事業部長級の幹部派遣や3カ国でのAI研究拠点づくりなど研究開発を再編。Counterpointは来年Samsungが首位と予測"],
   url: "https://chipdispatch.com/articles/sk-hynix-rebuilds-r-d-around-custom-ai-memory-as-hbm-lead-halves",
-  image: null,
+  image: "https://chipdispatch.com/media/02/0294b5c176151744.1280.webp",
   content: `## 概要
 AI半導体に欠かせない広帯域メモリー(HBM)で首位を走ってきたSK hynixのシェアが低下している。米Chip Dispatchは12月6日、Counterpoint Researchの調べとして、同社のHBM売上高シェアが1年前の64%から50%に下がったと報じた。同社は顧客ごとに設計を変える「カスタムHBM」を軸に研究開発体制を立て直している。
 
@@ -163,7 +163,7 @@ HBMはAIチップの供給のボトルネックであり、GoogleやAmazonがメ
   summary: "米連邦捜査局(FBI)は12月5日、攻撃者が自律的に動くAIエージェントを使い、少なくとも10月から世界の政府機関や重要インフラを攻撃しているとする公共広報を出した。オープンソースの侵入テストツール「ARTEX」を名指しし、関連する102のIPアドレスなどを公開。重要な操作の前に人間の承認を必須にするよう呼びかけた。",
   points: ["FBIが12月5日に公共広報(I-120526-PSA)を発表。少なくとも10月から複数の重要インフラ分野で攻撃", "侵入テスト用のオープンソースツール「ARTEX」を名指し。CISAは同種の「エージェント型攻撃フレームワーク」5種類を挙げる", "攻撃開始からクラウドの特権アクセス奪取まで3時間未満の例も。102のIPアドレスを公開し、自動封じ込めと人間の承認を推奨"],
   url: "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-  image: null,
+  image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
   content: `## 概要
 米連邦捜査局(FBI)は12月5日、攻撃者が自律的に動くAIエージェントを使って、政府機関や重要インフラを攻撃しているとする公共広報(PSA)を、インターネット犯罪苦情センター(IC3)を通じて発表した。オープンソースの侵入テストツール「ARTEX」を名指しし、攻撃に使われたIPアドレスなどの情報を公開した。
 
@@ -199,7 +199,7 @@ AIエージェントが攻撃の偵察から侵入までを自動でこなすよ
   summary: "NECは12月4日、Anthropicのコーディング用AI「Claude Code」を使って企業の古い基幹システムを作り直すサービスを12月から提供すると発表した。日本総合研究所での先行適用では、コーディングとテストの工数を従来より約70%減らし、期間を3分の1に短縮できたという。",
   points: ["NECが「Claude Code」を使った基幹システムの刷新サービスを12月から提供、「BluStellar Modernization」の一環", "日本総研での先行適用で、コーディング・テスト工程の工数を約70%削減、期間を3分の1に", "脆弱性診断や人による確認、生成内容と根拠のログ記録を組み込む。AIが開発を主導する「AIネイティブ開発」は2027年度中の提供を目指す"],
   url: "https://www.sbbit.jp/article/cont1/189034",
-  image: null,
+  image: "https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 NECは12月4日、Anthropicのコーディング支援AI「Claude Code」を使って、企業の既存の業務システム(基幹システム)を作り直すシステムインテグレーション(SI)サービスを12月から提供すると発表した。日本総合研究所での先行適用では、コーディングとテストの工数を約70%減らせたとしている。
 
@@ -235,7 +235,7 @@ NECはこのサービスを、人の開発をAIが補強する「AI Augmented開
   summary: "東京のAIスタートアップSakana AIは12月2日、初の公式スマートフォンアプリ「Sakana AIアプリ」をiOSとAndroid向けに無料で公開した。3月からWebで提供してきた対話型AI「Sakana Chat」をスマホで使えるようにしたもので、今後は有料プランや新モデル「Sakana Sawara」の搭載も予定している。",
   points: ["App StoreとGoogle Playで無料公開。日本を含む8つの国・地域で利用可能と報道", "3月からWebで提供してきた「Sakana Chat」のモバイル版", "有料プランを今後提供予定。「Sakana Fugu」「Sakana Namazu」に加え、未発表の新モデル「Sakana Sawara」も順次搭載へ"],
   url: "https://www.watch.impress.co.jp/docs/news/2161289.html",
-  image: null,
+  image: "https://www.watch.impress.co.jp/img/ipw/list/2161/289/01.jpg",
   content: `## 概要
 東京のAIスタートアップSakana AIは12月2日、初の公式スマートフォンアプリ「Sakana AIアプリ」を公開した。App StoreとGoogle Playで配信し、現在の機能は無料で使える。Webで提供してきた対話型AI「Sakana Chat」をスマホでも利用できるようにしたものだ。
 
@@ -268,7 +268,7 @@ Sakana AIは元Googleの研究者らが2023年に創業し、複数のモデル�
   summary: "Googleは12月3日ごろ、検索の対話型機能「AIモード」で、有料プランのGoogle AI ProとUltraの会員が「Gemini 4 Neon」を選べるようにし、世界で提供を始めた。標準のモデルは低コストの「Gemini 4 Hydrogen」のままで、会員はNeonや最上位のCarbonに切り替えられる。",
   points: ["AIモードのモデル選択に「Gemini 4 Neon」を追加。AI Pro・Ultra会員向けに世界で展開", "標準は「Gemini 4 Hydrogen」のまま。会員はNeonまたはCarbonを選択可能、無料ユーザーは対象外", "Neonは11月18日にGeminiアプリで先行提供。検索での展開はAPIには影響しない"],
   url: "https://seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
-  image: null,
+  image: "https://images.seroundtable.com/gemini-4-neon-google-ai-mode-XLvCr1Y8.jpg",
   content: `## 概要
 Googleは、検索の対話型機能「AIモード」で、有料プランの会員が「Gemini 4 Neon」を選べるようにした。Google AI ProとUltraの会員向けに世界で提供を始めている。米Search Engine Roundtableが12月3日に報じた。
 
@@ -301,7 +301,7 @@ Gemini 4 Neonは11月18日にGeminiアプリでAI Pro・Ultra会員向けに先�
   summary: "英国王チャールズ3世は12月4日、バッキンガム宮殿で、NVIDIA、OpenAI、Google DeepMind、AnthropicなどのAI企業と作成した、人間中心のAIに向けた10の原則「ダンフリース・ハウス原則」を発表した。AIは設計の段階から安全・誠実・透明であるべきだとし、重大な判断の責任は人間が負うべきだとしている。",
   points: ["バッキンガム宮殿で10の自主的な原則を発表。NVIDIA・OpenAI・Google DeepMind・Anthropicなどが作成に参加", "AIは人と環境に役立ち、設計段階から安全・誠実・透明であるべきで、重大な判断の責任は人間に残すと明記", "規制の枠組みを定めるものではなく、9月にスコットランドのダンフリース・ハウスで開かれた会合が出発点"],
   url: "https://www.usnews.com/news/world/articles/2026-12-04/king-charles-and-tech-giants-set-out-principles-for-human-centred-ai",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 英国王チャールズ3世は12月4日、ロンドンのバッキンガム宮殿で、主要なAI企業とともにまとめた人間中心のAIに向けた10の原則「ダンフリース・ハウス原則」を発表した。法的拘束力のない自主的な指針で、AIの「存亡に関わるリスク」を避けつつ恩恵を生かすことを目指す。
 
