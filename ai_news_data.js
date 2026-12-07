@@ -22,7 +22,7 @@ window.NEWS_DATA = [
   summary: "ロイターは12月6日、米国家安全保障局(NSA)がAIを使った暗号研究に対し、1990年代以来となる厳しい制限を検討していると報じた。Google・OpenAI・AnthropicはすでにNSAの要請を受けて暗号関連の研究を止めているという。案には研究者への政府の機密取扱資格(セキュリティクリアランス)の義務付けや、脆弱性テストの制限が含まれるとされる。",
   points: ["NSAがAI企業に規制案を回覧。研究者のセキュリティクリアランスや脆弱性テストの制限を検討", "Googleは11月から暗号研究を事実上停止、Anthropicは10月から保留、OpenAIも最近停止したと報道", "12月5日のOpenAI・Anthropicによる「暗号の弱点を発見」共同声明を受けた動き。各社とNSAはコメントせず"],
   url: "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1920&h=1080",
   content: `## 概要
 米国家安全保障局(NSA)が、AIを使った暗号研究に幅広い制限をかけることを検討していると、ロイターが12月6日に関係者2人の話として報じた。Google、OpenAI、Anthropicの3社は、すでにNSAの要請を受けて暗号に関する研究を一時停止しているという。AIの能力が国家安全保障の根幹である暗号に及び始めたことで、政府が研究そのものに介入する段階に入りつつある。
 
@@ -56,7 +56,7 @@ AIの能力向上が、安全保障上もっとも機微な領域の一つであ
   summary: "SNSで話題: Anthropicのダリオ・アモデイCEOがX上の返信で、中国を含む世界規模で検証可能なAI開発の一時停止なら実施する価値があると述べた。一方で実現の可能性は「非常に低い」とし、Anthropicや米国の業界が単独で止まるべきではないとの考えも示した。暗号をめぐる議論が過熱するなかでの発言として、海外メディアが相次いで取り上げた。",
   points: ["中国を含む世界的・検証可能な一時停止は「やる価値がある」と発言", "実現の見込みは「非常に低い」とし、米国やAnthropicの単独停止は否定", "9月のエッセイ「フロンティアのペースを落とすべきだ」以来の主張の延長線上"],
   url: "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Anthropicのダリオ・アモデイCEOが、X(旧Twitter)上の返信で、中国を含む「本当に世界的で、検証可能な」AI開発の一時停止であれば実施する価値があると述べた。ただし、その実現の見込みは「非常に低い」とし、Anthropicや米国の業界だけが単独で止まるべきではないとした。米Investing.comや米Yahooなどが報じ、SNS上で大きな反響を呼んだ。
 
@@ -91,7 +91,7 @@ Anthropicのダリオ・アモデイCEOが、X(旧Twitter)上の返信で、中�
   summary: "韓国KB証券は12月1日、Samsung電子が2027年分のHBM4の価格交渉を、従来より約150%高い水準でまとめたとの見方を示した。韓国・毎日経済新聞が報じた。NVIDIA向けの供給価格はSK hynixと同水準に並び、主要3社の中で最も高い価格で契約できる可能性もあるという。Samsungは個別の契約条件を公表していない。",
   points: ["KB証券が、Samsungの2027年HBM4の価格は従来より約150%高いと分析", "12層HBM4の目標価格は1個500ドル前後とされ、HBM3E(約200ドル)の2.5倍に", "Samsungは契約条件を公表しておらず、数値は証券会社の推計"],
   url: "https://siliconanalysts.com/market/samsung-locks-2027-hbm4-contracts-at-150-price-increase-2026-12-01",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 韓国のKB証券は12月1日、Samsung電子が2027年に供給するHBM4(第6世代の広帯域メモリー)の価格交渉を、従来の価格より約150%高い水準ですでにまとめたとの分析を示した。韓国の毎日経済新聞が報じた。AI向けメモリーの品薄が続くなか、メモリー各社が強い価格交渉力を持っていることを示す内容だ。
 
@@ -126,7 +126,7 @@ HBMの供給はSamsung・SK hynix・Micronの3社にほぼ限られており、�
   summary: "中国Tencentの「Hunyuan」チームが、論文から集めて専門家が確認した未解決の数学問題140問からなるベンチマーク「HYM140」を公開した。自社モデル「Hy4」は52問を解き、同時に公開した複数エージェントの証明システム「HyProver」と組み合わせるとさらに13問を解いたとしている。成功・失敗を含む推論過程もすべて公開した。",
   points: ["幾何・解析・代数・整数論・組み合わせ論などの未解決問題140問を集めた「HYM140」を公開", "Hy4が52問、HyProverとの組み合わせで13問を追加で解決したと発表", "推論過程を成功・失敗とも全公開。単発の正答率ではGPT-6.1 Solが59.3%で最高とされる"],
   url: "https://hy.tencent.ai/research/hymath?langVersion=en",
-  image: null,
+  image: "https://images.pexels.com/photos/8533136/pexels-photo-8533136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 中国Tencentの大規模言語モデル「Hunyuan(混元)」の開発チームは、未解決の数学問題を集めたベンチマーク「HYM140」と、関連する研究成果をまとめた「HyMath」を公開した。自社の最新モデル「Hy4」が140問のうち52問を解いたとし、数学の証明を行う複数エージェントのシステム「HyProver」もオープンソースで公開した。
 
@@ -161,7 +161,7 @@ OpenAIの数学研究の公開や、Anthropic・Google DeepMindによる形式�
   summary: "米F5は12月3日、AIエージェントのセキュリティを手がけるイスラエル発のZenityを約7億ドルで買収すると発表した。Zenityは各エージェントが本来行うべき仕事を学習し、そこから外れる操作をSaaS・端末・クラウドで止める技術を持つ。F5にとってAIセキュリティ分野の買収は約15カ月で3件目となる。",
   points: ["買収額は約7億ドル(現金・無借金ベース)。社員引き留め用の株式報酬は別。イスラエル紙は9億ドル超と報道", "エージェントの想定業務を学習し、逸脱した操作をブロックするプラットフォーム", "CalypsoAI・SurePath AIに続く3件目のAIセキュリティ買収で、2020年のShape Security以来の大型案件"],
   url: "https://geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook",
-  image: null,
+  image: "https://cdn.geekwire.com/wp-content/uploads/2025/10/F5-Tower-Exterior-Lobby-01.jpg",
   content: `## 概要
 米シアトルに本社を置くネットワーク・セキュリティ大手のF5は12月3日、AIエージェントのセキュリティを手がけるZenityを約7億ドルで買収すると発表した。企業の中でAIエージェントの利用が急速に広がるなか、エージェントそのものを監視・制御する技術を取り込む狙いだ。
 
@@ -195,7 +195,7 @@ F5は10月、成長の鈍化と利益率の低下を見込む業績予想を出�
   summary: "画像生成AI「FLUX」で知られる独Black Forest Labsが、同社初の言語モデル「FLUNG 8B」を公開した。画像生成で使うフローマッチングの手法を文章に応用し、128トークンをノイズから並列に仕上げる。従来型の自己回帰モデルのチェックポイントを使わずにゼロから学習した点が特徴で、重みは非商用ライセンスでHugging Faceに公開された。",
   points: ["約80億パラメーターで、オープンデータ約1兆トークンでゼロから学習", "1回の計算で約2〜4トークンを生成でき、品質の大半を保ったまま高速化", "ライセンスはCC BY-NC 4.0で非商用に限定。数学・コードでは自己回帰モデルから始めた手法に劣る面も"],
   url: "https://bfl.ai/research/flung",
-  image: null,
+  image: "https://bfl.ai/research/flung/og.jpg",
   content: `## 概要
 画像生成AI「FLUX」シリーズで知られる独Black Forest Labs(BFL)は、同社として初めての言語モデル「FLUNG 8B」を公開した。名前は「FLUX + laNGuage」に由来する。画像生成で培ったフローマッチングの技術を文章の生成に応用した「言語フローモデル」で、重みはHugging Faceで公開された。
 
@@ -229,7 +229,7 @@ BFLによると、1ブロックあたり64ステップで1回の計算につき�
   summary: "米非営利研究機関のAi2(アレン人工知能研究所)は12月3日、3Dの認識と空間推論に特化したオープンウェイトの視覚言語モデル「Molmo 3」(40億・80億パラメーター)を公開した。画像の奥行きや物体の向き、3D境界ボックスなどを推定でき、ロボットの動作を決めるモデルの視覚部分としても使える。",
   points: ["4Bと8Bの2サイズ。奥行き・表面の向き・3D境界ボックス・領域分割に対応", "Ai2の評価では奥行き推定でGemini 4 Argonなどを上回ったとする", "ロボット制御モデルの視覚部分に使うと、空間的に難しい作業で同規模のQwenを上回った"],
   url: "https://letsdatascience.com/news/ai2-releases-molmo-3-an-open-3d-grounding-vision-language-mo-16329f5f",
-  image: null,
+  image: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米非営利研究機関のAi2(Allen Institute for AI)は12月3日、オープンウェイトの視覚言語モデル「Molmo 3」を公開した。40億と80億パラメーターの2サイズで、画像や動画から3Dの空間を理解することに重点を置いている。
 
@@ -264,7 +264,7 @@ Ai2の評価では、Molmo 3 8Bは奥行き推定のベンチマーク「Depth-E
   summary: "さくらインターネットは、生成AIを月額固定料金で利用できる新サービス「シンプルAI」を発表した。業務システムやアプリへの組み込みを想定し、使った分だけ課金される従量制と異なり、毎月の費用を見通しやすくした。12月10日から正式に提供を始める。",
   points: ["生成AIを月額固定料金で使えるサービスで、システムへの組み込みが主な用途", "従量課金で費用が読みにくいという企業の課題に対応", "国内事業者による国内完結型のAI基盤として、データ主権を重視する企業や自治体を狙う"],
   url: "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-  image: null,
+  image: "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003548/10013220/2048",
   content: `## 概要
 さくらインターネットは、生成AIを月額固定料金で利用できる新サービス「シンプルAI」を発表した。社内システムやアプリケーションにAIの機能を組み込む用途を想定しており、12月10日から正式提供を始める。11月25〜26日に開いた同社のイベントで明らかにした。
 
