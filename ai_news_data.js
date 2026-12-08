@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "米Blackstone傘下の豪データセンター大手AirTrunkは12月4日、日本で約200億ドル(約3兆円)を投じ、IT容量で約900MWのデータセンターを新たに建設すると発表した。首都圏と大阪のキャンパスは2029年の稼働を目指し、地方のGX戦略地域にも400MW規模の拠点をつくる。日本向けの累計投資は290億ドルを超える。",
   points: ["首都圏に約100億ドルで360MW超、大阪に約40億ドルで130MW超、地方のGX戦略地域に第1期400MW(約60億ドル)", "日本での累計投資は290億ドル超、7カ所以上・1.4GW超の体制に。首都圏と大阪は2029年稼働目標", "AirTrunkは2024年にBlackstoneとカナダ年金(CPPIB)の連合が買収。地方拠点の場所は未定"],
   url: "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
-  image: null,
+  image: "https://media.datacenterdynamics.com/media/images/airtrunk_osaka.2e16d0ba.fill-1200x630.jpg",
   content: `## 概要
 アジア太平洋で大型データセンターを運営する豪AirTrunkは12月4日、日本で約200億ドル(約3兆円)を新たに投じ、IT容量で合計約900MWのデータセンターを建設する計画を発表した。首都圏、大阪、地方のGX(グリーントランスフォーメーション)戦略地域の3カ所が対象で、AI向けの計算需要の取り込みを狙う。
 
@@ -59,7 +59,7 @@ AirTrunkは2024年、米投資ファンドのBlackstoneとカナダ年金制度�
   summary: "NVIDIAが四半期報告書の提出遅延の通知で、台湾向けの一部の規制対象製品の出荷を米輸出規制の観点から再評価していると明らかにしたことを受け、12月7日の台湾株式市場で加権指数が5.07%下落し、TSMCは5.3%安となった。NVIDIA株は開示当日の4日に7.81%下落した。対象の出荷の規模や顧客、違反の有無は明らかにされていない。",
   points: ["NVIDIAは12月4日にSECへ提出した遅延通知(NT 10-Q)で、台湾向けの規制対象製品の出荷を再評価中と開示", "7日の台湾加権指数は5.07%安、TSMCは5.3%安の2140台湾ドル。米国上場のTSMC株も4.91%安", "対象の顧客・出荷量・違反の有無は不明。遅れている10-Qの内容が次の焦点"],
   url: "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html",
-  image: null,
+  image: "https://s.yimg.com/lo/mysterio/api/cdff516b9d892541c725ec149cc20d91d294c151aaf3682d32b12df06a5a2e3b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F1ce5bd06cadfedc593bd2cf3d823de70",
   content: `## 概要
 NVIDIAが台湾向けの一部の出荷を米国の輸出規制に照らして再点検していると開示したことを受け、12月7日の台湾株式市場は大きく下げた。加権指数は5.07%下落し、TSMCは5.3%安となった。市場は、NVIDIAの対中密輸をめぐる捜査が台湾のサプライチェーンに及ぶことを警戒している。
 
@@ -95,7 +95,7 @@ NVIDIAをめぐっては、米司法省がSuper MicroやシンガポールのMeg
   summary: "キオクシアホールディングスは12月4日、ニューヨークで米国預託株式(ADS)を上場するため、米証券取引委員会(SEC)に登録届出書(Form F-1)の草案を非公開で提出した。東京証券取引所への上場は維持する。規模や価格、時期は未定で、調達資金の一部を自社株買いに充てる可能性があるとしている。",
   points: ["SECにForm F-1の草案を非公開で提出。ADSをニューヨークで上場し、東証の上場は維持", "募集の規模・価格帯・時期は未定。調達資金で自社株を買い戻し、希薄化を相殺する可能性", "最大2.2兆円の自社株買い枠を新たに設定。5月に米上場の準備を表明してから約7カ月"],
   url: "https://startupfortune.com/kioxia-heads-for-a-us-listing-through-adrs-as-wall-street-sells-off-chip-stocks/",
-  image: null,
+  image: "https://startupfortune.com/wp-content/uploads/2026/12/micron-kioxia-american-depositary-shares.jpg",
   content: `## 概要
 半導体メモリー大手のキオクシアホールディングスは12月4日、米国での上場に向けて、米証券取引委員会(SEC)に登録届出書(Form F-1)の草案を非公開で提出した。米国預託株式(ADS)をニューヨークの市場で取引できるようにする計画で、東京証券取引所への上場は続ける。
 
@@ -130,7 +130,7 @@ AI向けのメモリー需要で、メモリー企業の株式市場での存在
   summary: "Microsoftの研究者は米アリゾナ州立大学、カリフォルニア大学サンディエゴ校と共同で、複数のAIエージェントが連携してソフトウェアの脆弱性を探すシステム「Hyenas」をWindowsの開発工程に組み込み、未知の脆弱性225件を見つけたとする論文を公開した。Linuxカーネルなどを含めると266件にCVE番号が付き、Windows分はすでに修正済みとしている。",
   points: ["Windowsで225件、Linuxカーネルで33件、curl・Node.js・vLLMなどで8件の計266件にCVE番号", "Windows分は「緊急」13件・「重要」154件。認証なしで遠隔からコードを実行できるtcpip.sysやikeext.dllの欠陥も", "1回の実行にかかるLLMの利用料は約4718ドル。既知のバグと一致した報告は22.9%にとどまる"],
   url: "https://i10x.ai/news/microsoft-hyenas-ai-vulnerability-discovery-225-windows-cves-cost",
-  image: null,
+  image: "https://i10x.ai/news/wp-content/uploads/2026/12/microsoft-hyenas-ai-bug-hunter-title.webp",
   content: `## 概要
 Microsoftの研究者らは、複数のAIエージェントが分担してソフトウェア全体から脆弱性を探すシステム「Hyenas」を開発し、Windowsのビルドとテストの工程に組み込んで運用した結果、それまで知られていなかったWindowsの脆弱性225件を見つけたと発表した。米アリゾナ州立大学、カリフォルニア大学サンディエゴ校との共同研究で、論文はarXivで公開されている。
 
@@ -165,7 +165,7 @@ AIによる脆弱性の発見は、研究段階から実際の製品開発に組
   summary: "米国のオープンウェイトAIを掲げるReflection AIは12月7日、次期モデル「Beam 2」の事前学習を終えたと発表した。総パラメーター8390億、1トークンあたり約390億を使うMoE型で、30.7兆トークンで学習した。前モデルの基盤版に比べて計算効率が約2倍で、評価したすべての公開済み基盤モデルを上回ったとしている。",
   points: ["総8390億・アクティブ約390億パラメーターのMoE。256個の専門家から8個を使い、60層、文脈長3.2万トークンで事前学習", "前モデルBeam(総5010億・23.8兆トークン)の基盤版より計算効率が約2.03倍と主張", "追加学習と事後学習はこれから。重みの公開時期は不明で、性能は自社評価"],
   url: "https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/",
-  image: null,
+  image: "https://www.unite.ai/wp-content/uploads/2026/12/reflection-ai-completes-pretraining-for-839b-parameter-beam-2.jpg",
   content: `## 概要
 米国でオープンウェイトの最先端モデルの開発を掲げるReflection AIは12月7日(米国時間)、次期モデル「Beam 2」の事前学習が完了したとXで発表した。総パラメーターは8390億で、前モデル「Beam」より規模と学習データを大きく増やした。
 
@@ -201,7 +201,7 @@ Beam 2は、多数の「専門家」のうち一部だけを処理ごとに使�
   summary: "LINEヤフーは12月7日、LINEのトークルームでAIエージェント「Agent i」を呼び出し、友だちや家族と一緒に使える「お願い」機能の提供を始めた。直近最大300件のテキストメッセージを踏まえて予定の調整や調べ物などを手伝い、回答はトークルームの参加者全員に表示される。利用量が3倍になる月額480円の有料プランも近く始める。",
   points: ["入力欄の「お願い」をタップするか「@Agent i」を選んで呼び出す。1対1・グループ・複数人トークで利用可", "直近最大300件のテキストを参照し、質問と回答は参加者全員に表示", "当初は利用量に上限。利用量が3倍になる月額480円の有料プランを近日提供"],
   url: "https://www.lycorp.co.jp/ja/news/release/021041/",
-  image: null,
+  image: "https://www.lycorp.co.jp/ja/news/2026/20261207_LINE_KV.png",
   content: `## 概要
 LINEヤフーは12月7日、メッセージアプリ「LINE」のトークルームで、AIエージェント「Agent i(エージェント アイ)」を呼び出して友だちや家族と一緒に使える「お願い」機能の提供を始めた。会話の流れを踏まえて、AIが予定の調整や調べ物を手伝う。
 
@@ -236,7 +236,7 @@ Agent iは、そのトークルームの直近最大300件のテキストメッ�
   summary: "AIの学習データを選び、生成するソフトウェアを手がける米DatologyAIは12月7日、シリーズBで1億ドルを調達し、評価額が10億ドルになったと発表した。Bain Capital VenturesとNEAが共同で主導した。企業が自社のクラウド内で独自のAIモデルを作る需要を追い風に、年間経常収益は3000万ドルを超えている。",
   points: ["シリーズBで1億ドル、評価額10億ドル。Bain Capital VenturesとNEAが共同主導、Battery VenturesとHRT Venturesが新たに参加", "顧客のクラウド内で学習データを選別・生成し、企業がモデルを自社で管理できるようにする", "顧客はThomson Reuters、Hudson River Trading、Deepgramなど。年間経常収益は3000万ドル超"],
   url: "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
-  image: null,
+  image: "https://images.siliconangle.com/blogs.dir/1/files/2026/12/DatologyAI-SiliconANGLE-header.png",
   content: `## 概要
 AIの学習に使うデータを選び、生成するソフトウェアを開発する米DatologyAIは12月7日、シリーズBの資金調達で1億ドルを集め、企業評価額が10億ドルに達したと発表した。企業が自社のデータで独自のAIモデルを作る動きを支える技術として、投資家の関心を集めている。
 
@@ -271,7 +271,7 @@ AIモデルの性能を左右する要素として、計算資源の量だけで
   summary: "カナダのCohereは12月7日、オープンウェイトの音声認識モデル「Cohere Transcribe 2」と小型版「Transcribe 2 Nano」をHugging Faceで公開した。Transcribe 2は20億パラメーターで、日本語を含む14言語に対応し、Apache 2.0ライセンスで商用利用できる。Open ASR Leaderboardでは公開モデルとして最も精度が高く、全体でも商用APIに次ぐ3位だとしている。",
   points: ["20億パラメーター、日本語・英語・中国語・韓国語など14言語に対応、Apache 2.0で商用可", "Open ASR Leaderboardで公開モデル首位・全体3位、遠くの音声を認識するFar-field ASRでは首位と主張", "小型版Nano(4.5億パラメーター)は10億パラメーター未満で最も精度が高いとする"],
   url: "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-  image: null,
+  image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
   content: `## 概要
 企業向けAIを手がけるカナダのCohereは12月7日、音声を文字に起こすオープンウェイトの音声認識(ASR)モデル「Cohere Transcribe 2」を公開した。日本語を含む14言語に対応し、自社のサーバーやパソコンで動かせる。あわせて、より小さい「Transcribe 2 Nano」も公開した。
 
