@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "動かない「ダミー」サーバーを倉庫に並べて検査をすり抜けた疑い。MegaspeedとSupermicroは起訴されておらず、NVIDIAは捜査に協力"
   ],
   url: "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/107427174-17181135562024-06-05t192525z_2006826915_rc2658av1ttg_rtrmadp_0_nvidia-stocks-apple.jpeg?v=1721671128&w=1920&h=1080",
   content: `## 概要
 
 米司法省は2026年12月8日、NVIDIA製GPUを搭載したサーバー約25億ドル(約3800億円)分を米国の輸出規制に違反して中国へ流したとして、中国籍の経営者シュウェイ・「サム」・シャオ氏(52)を追起訴したと発表した。シンガポールのクラウド事業者Megaspeedと、その中国の顧客のためにサーバーの購入資金を手当てし、中国への出荷を手配した疑いが持たれている。
@@ -69,7 +69,7 @@ NVIDIAは直近、フアンCEOが上院で自社チップの対中密輸を公�
     "サイバー攻撃の頻度がこの半年で「ほぼ倍増」と主張(Microsoft自身の集計)"
   ],
   url: "https://www.thebrief.news/en/standard/article/51597/microsofts-brad-smith-says-humanity-has-lost-collective-control-over-ai-urges-binding-rules",
-  image: null,
+  image: "https://www.thebrief.news/en/standard/article/51597/microsofts-brad-smith-says-humanity-has-lost-collective-control-over-ai-urges-binding-rules/opengraph-image?99fd91dcd2b2fd56",
   content: `## 概要
 
 Microsoftのブラッド・スミス副会長兼社長は2026年12月8日、ワシントンで開かれたイベントと同社ブログで、「人類は自ら作り出したAIに対する集団的な制御を失った」と述べ、連邦議会に法的拘束力のあるAI安全法の制定を求めた。あわせて白書「AI Safety Can't Wait(AIの安全は待ってくれない)」を公表した。
@@ -112,7 +112,7 @@ Microsoftの具体的な要求は、2027年前半に超党派で「包括的か�
     "前工程(2nm)だけでなく、AI半導体の性能を左右する先端パッケージングでも存在感を示す"
   ],
   url: "https://www.nikkei.com/article/DGXZQOUC074IH0X01C26A2000000/",
-  image: null,
+  image: "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4003779009122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.2&fp-y=0.74&h=630&w=1200&s=82bb49d8646865a1ef47ce5972595052",
   content: `## 概要
 
 Rapidusは2026年12月9日、東京ビッグサイトで開幕した半導体製造装置・材料の国際展示会「セミコン・ジャパン2026」で、チップレット技術を使ったAI半導体の試作品を初めて公開した。米Micron Technology製の高性能メモリー「HBM」8個と演算用チップ2個を1つのパッケージに組み込んだもので、後工程(組み立て)の量産開始は2028年を目指すとしている。
@@ -155,7 +155,7 @@ AI半導体の供給ではTSMCの先端パッケージング「CoWoS」が長く
     "AI基盤「Kozuchi」事業で2035年度に1.5兆円、独自CPU「MONAKA」で5000億円の売上を目標"
   ],
   url: "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
-  image: null,
+  image: "https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 富士通は2026年12月9日、人と複数のロボットが同じ現場で高精度かつ安全に協働できるよう支援するフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」のV1.0を開発したと発表した。同日開いた技術説明会「Fujitsu Technology Update 2026」では、ソブリンAIを軸にした事業化のロードマップも示し、AI事業で2035年度に売上高1兆5000億円を目指すとした。
@@ -197,7 +197,7 @@ Physical OSは、工場や物流倉庫などで複数のロボットと人の作
     "SynthIDの透かしとC2PAのコンテンツ認証情報を付与。Adobe・Shopify・Klarnaなどが早期パートナー"
   ],
   url: "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
-  image: null,
+  image: "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Nano-Banana-3-cover.jpg?quality=82&strip=all&resize=1200,628",
   content: `## 概要
 
 Googleは2026年12月8日、画像生成・編集モデルの新版「Nano Banana 3」を発表し、世界で順次提供を始めた。画像の中の特定の物体だけを選んで編集できる機能や、画像をレイヤーに分解する機能を備え、写真編集ソフトに近い細かな操作を対話型のAIで実現した。
@@ -240,7 +240,7 @@ Googleは2026年12月8日、画像生成・編集モデルの新版「Nano Banan
     "8年分のTESS画像から海王星以遠の天体11個を見つけたMITの研究とも一致したが、正式確認は未了"
   ],
   url: "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic",
-  image: null,
+  image: "https://media.thenextweb.com/2026/12/claude-dwarf-planet-tess-archival-collage.jpg",
   content: `## 概要
 
 Anthropicの対話AI「Claude」が、海王星より外側を回る新たな準惑星の候補を見つける手助けをした。カナダ・トロント大学で天体物理学を学ぶ博士課程の学生、ノーラン・コブリシュケ氏が、仮説上の第9惑星「プラネット・ナイン」を探すよう依頼したところ、Claudeはプラネット・ナインこそ見つけられなかったものの、5時間足らずでNASAの宇宙望遠鏡の画像から明るい準惑星候補を検出したという。Anthropicがブログで明らかにした。
@@ -282,7 +282,7 @@ Claudeは、系外惑星探査衛星TESSの画像を解析する作業を自律�
     "ルーティング自体に追加料金はなし。プロンプトキャッシュ維持のため、原則として最初に選ばれたモデルを使い続ける"
   ],
   url: "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
-  image: null,
+  image: "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/222.jpg",
   content: `## 概要
 
 Anthropicは、ユーザーの依頼内容に応じて最適なClaudeのモデルを自動で選ぶ「Auto」ルーターを、一部のClaude Enterprise組織向けに限定ベータとして提供し始めた。2026年12月7日時点で一部の企業顧客が利用でき、一般向けの提供時期は明らかにしていない。
@@ -323,7 +323,7 @@ OpenAIはすでにChatGPTで依頼に応じてモデルを切り替える仕組�
     "NVIDIAのIsaac Simにも対応する基盤を取り込み、フィジカルAIでNVIDIAに対抗"
   ],
   url: "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
-  image: null,
+  image: "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg",
   content: `## 概要
 
 米AMDは2026年12月7日、ポーランド・ワルシャワに本社を置くロボット・自動運転向けシミュレーションソフト企業Robotec.aiを買収したと発表した。買収額や移籍する従業員数は公表していない。AMDにとっては、World Labsの買収に続き約10週間で2件目となる「フィジカルAI」関連の買収になる。
