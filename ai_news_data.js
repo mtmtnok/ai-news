@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "BofAは対象装置をASMLの2026年売上の10〜15%と試算。オランダ政府は主権侵害として反対、中国外務省も反発"
   ],
   url: "https://www.bloomberg.com/news/articles/2026-12-09/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 オランダの半導体製造装置大手ASMLは2026年12月9日、米議会で審議されている対中輸出規制の法案「MATCH法(Multilateral Alignment of Technology Controls on Hardware Act)」について、「意図せざる結果」を招き、中国による報復など業界全体に波及しかねないと警告した。法案の規定は年次の国防権限法案(NDAA)に組み込まれており、成立すればASMLの中国向け事業の一部が止まる可能性がある。
@@ -71,7 +71,7 @@ ASMLの最先端のEUV露光装置は、すでに中国への出荷が禁じら�
     "2027年度のAI売上見通しを1250億ドルに上方修正。最大200億ドルの自社株買いと増配も"
   ],
   url: "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
   content: `## 概要
 
 米半導体大手のBroadcomは2026年12月9日、2026年度第4四半期(8〜10月期、11月1日締め)の決算を発表した。売上高は前年同期比97%増の354億ドル(約5.5兆円)と過去最高を更新し、AI半導体の売上は245%増の223億ドルに達した。ホック・タンCEOは2027年度のAI売上見通しを1250億ドルに引き上げた。
@@ -115,7 +115,7 @@ OpenAIの売上の伸び悩みが報じられ、AI投資の持続性を疑う声
     "投資額や導入時期、歩留まりへの効果はまだ公表されていない"
   ],
   url: "https://nglobenews.com/en/article/japan-rapidus-nvidia-dream-digital-twin-fab-2026-12-09",
-  image: null,
+  image: "https://nglobenews.com/story-media/japan-rapidus-nvidia-dream-digital-twin-fab-2026-12-09.jpg",
   content: `## 概要
 
 2nmの最先端半導体の量産を目指すRapidusは2026年12月9日、東京ビッグサイトで開かれているセミコン・ジャパン2026で、北海道千歳市の工場「IIM-1」を仮想空間に再現するデジタルツイン基盤「DREAM」を公開した。NVIDIAの技術を使い、顧客の設計と製造のあいだの確認や学習を、実際の工場より先に仮想空間で回す狙いだ。
@@ -159,7 +159,7 @@ NVIDIAにとっても、ファウンドリーの工場運営そのものにAIと
     "定型業務を任せるノーコードのエージェント「Minis」も試験提供。企業データは学習に使わないと明言"
   ],
   url: "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
   content: `## 概要
 
 Googleのスンダー・ピチャイCEOは2026年12月9日、Google Workspaceに組み込んだ業務用の「Geminiエージェント」を、世界中の企業向けにWebとモバイルで提供すると発表した。自社のGeminiだけでなく、競合するAnthropicのClaudeやOpenAIのモデルも選べるようにした点が最大の特徴だ。
@@ -203,7 +203,7 @@ Microsoftも自社のCopilotでAnthropicのモデルを取り込んでおり、�
     "M4の全注意層に採用。FP8でプリフィル4.48倍・デコード8倍の演算性能(初代MSA比)と主張"
   ],
   url: "https://arxiv.org/abs/2612.07395",
-  image: null,
+  image: "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
   content: `## 概要
 
 今週の注目論文は、中国のAI企業MiniMaxが発表した「MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale」(arXiv: 2612.07395)。Hugging Faceのデイリー論文ランキングで12月7日に首位となった。長い文章を扱う際の負担を減らす「疎な注意機構」を、実際のGPUで速く動くように設計し直したもので、同社が12月3日に提供を始めた新モデル「M4」の土台となっている。
@@ -246,7 +246,7 @@ M4は総パラメーター2.74兆、100万トークンの文脈に対応する�
     "5G・Wi-Fi網の時刻をナノ秒以下で同期し、GPSが届かない場所でも約10cmの精度で位置を測るとする"
   ],
   url: "https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding",
-  image: null,
+  image: "https://images.pexels.com/photos/8919508/pexels-photo-8919508.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 米カリフォルニア州ベルモントのスタートアップZaiNarは2026年12月10日、1億9000万ドル(約290億円)を調達し、調達後の評価額が35億ドル(約5400億円)になったと明らかにした。既存の無線ネットワークを、モノの位置を測るセンサーに変える技術を持ち、ロボットなどの「フィジカルAI」を支える基盤として投資家の関心を集めている。
@@ -287,7 +287,7 @@ ZaiNarは2月に1億ドルを調達した際、評価額を10億ドル超とし�
     "過去の知見の整理から研究報告書の初稿作成までを手伝い、研究者が解釈や次の実験に集中できるようにする"
   ],
   url: "https://prtimes.jp/main/html/rd/p/000000462.000073671.html",
-  image: null,
+  image: "https://prcdn.freetls.fastly.net/release_image/73671/462/73671-462-8423c1dd1a4f1f2a2f0f78af4987efff-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   content: `## 概要
 
 法人・自治体向けの生成AIサービス「ChatSense」を提供するナレッジセンスは2026年12月10日、研究開発部門向けの新サービス「ChatSense 研究開発」を発表した。研究開発の現場に合わせたテンプレートやプロンプト、公式のAIエージェントをまとめて提供し、過去の研究記録の活用や報告書づくりを支援する。
@@ -328,7 +328,7 @@ ChatSenseは大企業や自治体向けのセキュアな生成AI基盤で、プ
     "2027年春ごろに企業が作家に直接仕事を依頼できる「ChiactBIZ」を提供予定"
   ],
   url: "https://manga.watch.impress.co.jp/docs/news/2162975.html",
-  image: null,
+  image: "https://manga.watch.impress.co.jp/img/mgw/list/2162/975/1.jpg",
   content: `## 概要
 
 イラスト・マンガ制作ソフト「CLIP STUDIO PAINT(クリスタ)」を開発するセルシスは2026年12月9日、イラスト投稿サービス「Chiact(チアクト)」の公開ベータ版の提供を始めた。生成AIで作った作品の投稿を禁止し、投稿作品をAIの学習に使わないことを規約に明記したことから、X(旧Twitter)では「ついに出たクリスタのSNS」として話題になり、アカウントを作るユーザーが相次いだ。
