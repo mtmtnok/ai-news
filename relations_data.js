@@ -17,7 +17,7 @@
 //   person:  type="talent" のみ。移籍した人物名（人材は人物単位で1エッジ。同じ企業ペアの複数エッジ可）
 //   source:  出典URL（全エッジ必須）。古い関係も履歴として残す（削除しない）。
 window.RELATIONS = {
-  updated: "2026-12-05",
+  updated: "2026-12-12",
   nodes: [
     // AIラボ
     { id: "openai",       label: "OpenAI",       sector: "lab" },
@@ -179,6 +179,11 @@ window.RELATIONS = {
     { id: "gsgroup",      label: "GSグループ",      sector: "cloud" },
     { id: "kioxia",       label: "キオクシア",      sector: "semi", sub: "memdev", jp: true },
     { id: "ymtc",         label: "YMTC",            sector: "semi", sub: "memdev" },
+    { id: "hitachi",      label: "日立製作所",    sector: "app", jp: true },
+    { id: "mazda",        label: "マツダ",        sector: "app", jp: true },
+    { id: "f5",           label: "F5",            sector: "app" },
+    { id: "zenity",       label: "Zenity",        sector: "app" },
+    { id: "robotecai",    label: "Robotec.ai",    sector: "app" },
   ],
   edges: [
     // ── 出資・資金調達 (invest) ──
@@ -458,8 +463,8 @@ window.RELATIONS = {
       label: "テキサスRockdale拠点で191MWを20年契約、想定収益91億ドル(延長で最大161億ドル)。ビットコインマイナーのAI転換を象徴", date: "2026-08",
       source: "https://www.cnbc.com/2026/08/11/riot-platforms-signs-anthropic-deal-as-miners-shift-to-ai-infrastructure-.html" },
     { from: "anthropic", to: "nscale", type: "partner", threads: ["compute", "labs"], flow: "計算資源",
-      label: "6年450億ドルのコンピュート契約（West Virginia・460MW・Vera Rubin）。26/10には同拠点の第2棟460MWで2件目の約450億ドル契約を協議と報道", date: "2026-10",
-      source: "https://www.cnbc.com/2026/10/20/anthropic-nscale-data-center-deal.html" },
+      label: "6年450億ドルのコンピュート契約（West Virginia「Monarch」・460MW・Vera Rubin）。26/12にNscaleが資金確保の遅れで建設を一時停止、再開は2027年1〜3月の見込み。第2棟460MWの協議の行方は不透明", date: "2026-12",
+      source: "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" },
     { from: "nvidia", to: "poolside", type: "partner", threads: ["talent"], flow: "技術",
       label: "モデル開発基盤「Model Factory」を60億ドルで非独占ライセンス取得。Poolsideは共同創業者含め独立運営を継続", date: "2026-08",
       source: "https://www.forbes.com/sites/jonmarkman/2026/08/24/nvidia-pays-poolside-6b-to-license-its-model-factory-and-109-workers/" },
@@ -768,8 +773,8 @@ window.RELATIONS = {
       label: "NVIDIA「Vera Rubin」を含むデータセンター機器の約400億ドルのリース契約で拘束力ある合意。「過去最大のGPUファイナンス」", date: "2026-10",
       source: "https://ir.spacex.com/updates/releases-details/2026/SPACEX-SECURES-40-BILLION-IN-THE-LARGEST-GPU-FINANCING-EVER-2026-EnDqGhTAB3/default.aspx" },
     { from: "nvidia", to: "nscale", type: "partner", threads: ["compute", "labs"], flow: "資金", status: "negotiating",
-      label: "Anthropic向けWest Virginia「Monarch」第2期460MWの建設借入に数十億ドルの債務保証を協議とThe Information報道。未締結", date: "2026-10",
-      source: "https://www.marketscreener.com/news/nvidia-may-guarantee-multibillion-dollar-loans-to-nscale-for-anthropic-project-the-information-ce785fdad081f32d" },
+      label: "Anthropic向けWest Virginia「Monarch」の建設借入に数十億ドルの債務保証を協議。26/12、調整の遅れでNscaleが建設停止と上場延期に追い込まれたとBloomberg報道。未締結", date: "2026-12",
+      source: "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic" },
     { from: "google", to: "metis", type: "talent", threads: ["talent"], person: "Thore Graepel",
       label: "AlphaGo共同開発者。今夏DeepMindを退社し、監査可能で計算効率の高い推論AIを狙う新ラボMetis Reasoningをロンドンで共同創業", date: "2026-10",
       source: "https://lionherald.com/london-gains-another-ai-lab-as-alphago-veteran-launches-metis-reasoning/" },
@@ -853,6 +858,21 @@ window.RELATIONS = {
       source: "https://www.tweaktown.com/news/114909/samsung-and-sk-hynix-reportedly-strike-deals-to-use-ymtcs-xtacking-technology-for-3d-nand-as-chip-stacking-hits-its-limits/index.html" },
     { from: "kioxia", to: "nvidia", type: "partner", threads: ["japan", "semi"], flow: "技術",
       label: "SSDをGPUのメモリーとして使う実証を開始。GB200 NVL72にSSD144台(約1.1PB)をつなぎHBMの容量不足を補う", date: "2026-11",
-      source: "https://www.nikkei.com/article/DGXZQOUC2544K0V21C26A1000000/" }
+      source: "https://www.nikkei.com/article/DGXZQOUC2544K0V21C26A1000000/" },
+    { from: "hitachi", to: "sakana", type: "partner", threads: ["japan"], flow: "技術",
+      label: "サイバー防御とソブリンAIで戦略的アライアンス。セキュリティ特化LLM基盤「Sakana Fugu Cyber」と日立のOT知見で重要インフラの脆弱性を発見から修復まで支援、2027年春公開予定の国産モデル「Sawara」をオンプレミスで提供", date: "2026-12",
+      source: "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/" },
+    { from: "nvidia", to: "rapidus", type: "partner", threads: ["japan", "semi"], flow: "技術",
+      label: "NVIDIAのOmniverseライブラリで千歳の2nm工場「IIM-1」を仮想空間に再現するデジタルツイン基盤「DREAM」をセミコン・ジャパンで公開", date: "2026-12",
+      source: "https://nglobenews.com/en/article/japan-rapidus-nvidia-dream-digital-twin-fab-2026-12-09" },
+    { from: "openai", to: "mazda", type: "partner", threads: ["japan"], flow: "モデル",
+      label: "OpenAIの「Astra」で動くAIエージェントを自動車設計に使う共同研究を公開。CX-5の空力検討でシミュレーション上の空気抵抗9.3%減、量産時期は未定", date: "2026-12",
+      source: "https://openai.com/index/mazda-openai-automotive-design-astra/" },
+    { from: "f5", to: "zenity", type: "ma", threads: ["talent"],
+      label: "AIエージェントのセキュリティ企業Zenityを約7億ドルで買収へ。エージェントの逸脱動作を止める技術を取得、F5のAIセキュリティ買収は15カ月で3社目", date: "2026-12",
+      source: "https://geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook" },
+    { from: "amd", to: "robotecai", type: "ma", threads: ["talent", "semi"],
+      label: "ポーランドのロボット・自動運転シミュレーション企業Robotec.aiを買収(額は非公表)。World Labsに続き約10週間で2件目のフィジカルAI買収", date: "2026-12",
+      source: "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" }
   ]
 };
