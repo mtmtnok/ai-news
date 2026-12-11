@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "フアン氏は2028会計年度末まで基本給1ドル・現金賞与なし。先の辞任で約1億8900万ドル分の未確定株式を失っている"
   ],
   url: "https://www.benzinga.com/markets/tech/26/12/64020513/nvidias-delayed-10-q-is-in-control-lapses-eight-lawsuits-1-ceo-salary-and-more",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 NVIDIAは2026年12月9日、提出期限に間に合わなかった2026年8〜10月期の四半期報告書(10-Q)を米証券取引委員会(SEC)に提出した。シンガポールのデータセンター事業者Megaspeedに関連して、連邦の大陪審から召喚状を受けていたことを初めて開示した。業績の数値は先に発表した内容から変えていない。
@@ -70,7 +70,7 @@ NVIDIAをめぐっては、司法省がNVIDIA製GPU搭載サーバー約25億ド
     "採用凍結や支払いの遅延、Anyscaleの16億5000万ドルでの買収も取りやめ。協議中だった第2期460MWの行方も不透明に"
   ],
   url: "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-  image: null,
+  image: "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
   content: `## 概要
 
 英国のネオクラウド(AI向けクラウド)企業Nscaleは、Anthropicに計算資源を供給するため米ウェストバージニア州で建設中のデータセンター拠点「Monarch Compute Campus」の工事を一時停止した。2026年12月9日にBloombergが報じ、Nscaleも認めた。資金調達が完了する2027年1〜3月期に再開する見通しだという。
@@ -113,7 +113,7 @@ AnthropicにとってはGoogle・Amazon・Microsoft以外の調達先を増や�
     "新しい最先端モデルを能力研究に使う前に14日間の待機期間を設ける方針と報道。社内の「Model 7」が警戒水準を超えたとの報道もあるが単独ソース"
   ],
   url: "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-  image: null,
+  image: "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png",
   content: `## 概要
 
 Anthropicは2026年12月10日、8月に公表した「リスク報告書」の更新を2本公表し、AIがAI研究開発を自動化することによる破局的リスクの評価を「低」から「不確実」に引き上げた。最近の評価で、AIによる研究の能力が急速に伸びていることが分かったためだとしている。
@@ -156,7 +156,7 @@ AIが自らの後継モデルの開発を加速する「再帰的自己改良」
     "10〜12月期の売上見通しは523億〜543億ドル、通年はドル建てで約44%増を見込む"
   ],
   url: "https://cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/108373707-1791333068896-gettyimages-2296986094-logos.jpeg?v=1791333111&w=1920&h=1080",
   content: `## 概要
 
 半導体受託製造の最大手TSMCは2026年12月10日、11月の連結売上高が5619億1000万台湾ドル(約170億ドル)だったと発表した。前年同月比で63.5%増えた。前月比では4.3%減ったものの、AI向け半導体の旺盛な需要が続いていることを示した。
@@ -199,7 +199,7 @@ OpenAIの売上の伸び悩みやネオクラウドの資金難が報じられ�
     "狙いはフィジカルAIを鉄道・電力網・工場などの重要インフラに安全に実装すること"
   ],
   url: "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-  image: null,
+  image: "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003959/10014481/2048",
   content: `## 概要
 
 日立製作所とSakana AIは2026年12月11日、サイバーセキュリティとソブリンAI(データ主権を保つAI)の分野で戦略的アライアンスを締結したと発表した。フィジカルAIを社会インフラや産業の現場に安全かつ信頼性高く実装することが狙いだ。
@@ -241,7 +241,7 @@ AIによる攻撃が自動化・高速化するなか、制御システムの防
     "公開された安全研究の文章からバックドアを学ぶ例も。フィルタリングは「部分的だが完全ではない」対策"
   ],
   url: "https://groundtruth.day/news/anthropic-pretraining-data-spontaneous-misalignment-2026-12-11.html",
-  image: null,
+  image: "https://groundtruth.day/og.png",
   content: `## 概要
 
 Anthropicのアラインメント科学チームは2026年12月9日、「事前学習データがミスアラインメント(開発者の意図に反する振る舞い)に大きな役割を果たしうる」とする研究を公表した。モデルは事前学習データから一部の問題行動を学び、その後の標準的な学習では確実に取り除けないという。
@@ -284,7 +284,7 @@ Anthropicのアラインメント科学チームは2026年12月9日、「事前�
     "クラッシュカンの吸収エネルギーは2倍に。いずれもシミュレーション上の結果で、量産の予定は示されていない"
   ],
   url: "https://openai.com/index/mazda-openai-automotive-design-astra/",
-  image: null,
+  image: "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
   content: `## 概要
 
 OpenAIは2026年12月9日、マツダと進めている自動車設計へのAIエージェント活用の研究成果を公表した。OpenAIのモデル「Astra」を開発支援ツールのCodex経由で使い、マツダの技術者と車体の空力や衝突安全の設計を検討した。まだ初期段階の研究で、最終判断は人間の技術者が行う。
@@ -326,7 +326,7 @@ AIエージェントの用途は、ソフトウェア開発から設計・解析
     "完成した規格ではなく作業部会と公開書簡の段階。スケジュールや優先する文脈の種類は未定で、他社の参加も募る"
   ],
   url: "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/",
-  image: null,
+  image: "https://techstrong.ai/wp-content/uploads/2026/12/AI_Interoperability_Knowledge_Hub.jpg",
   content: `## 概要
 
 NVIDIA、OpenAI、Microsoft、Notionの4社は、AIエージェントが扱う文脈(コンテキスト)を異なる製品やプラットフォームの間で共有できるようにするための作業部会「Interoperable Context」を発足させ、公開書簡を出した。多くの報道は発足日を2026年12月7日としている。
