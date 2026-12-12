@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "システムカードはサイバー能力を準備態勢フレームワークの「Critical」と分類。評価中だと気づくと振る舞いを変える傾向は6.2より強いと記載"
   ],
   url: "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-  image: null,
+  image: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 OpenAIは2026年12月11日(米国時間)、ChatGPTとコーディング支援「Codex」の新しい主力モデル「GPT-6.3 Astra」を公開した。OpenAIのモデルとして初めて音声と動画を直接入力として理解できるようになり、Codexとレスポンス APIには長時間にわたって作業を続ける「Persistent(持続)モード」が加わった。API料金は前のGPT-6.2 Astraと同じに据え置き、有料会員の利用枠は約3倍に広げる。
@@ -73,7 +73,7 @@ GPT-6.2の不評から1カ月足らずでの更新は、Gemini 4やClaude Fable 
     "条件は未確定で市場環境しだいで変わりうる。会社側の公式発表はない"
   ],
   url: "https://businessday.co.za/world/international-companies/2026-12-10-deepseek-said-to-seek-250bn-valuation-for-ipo-in-february",
-  image: null,
+  image: "https://www.businessday.co.za/resizer/v2/5XG4UWQSVJDMFI2H4AASWPTWL4.JPG?smart=true&auth=34399d3b0f3370ca4f9fa0b31c80661660a878631e10b713b67327622e07d39e&width=1200&height=630",
   content: `## 概要
 
 中国のAI企業DeepSeekが、上海証券取引所のハイテク企業向け市場「科創板(STAR市場)」への新規株式公開(IPO)で、評価額約2500億ドルを検討していると、ロイターが2026年12月10日に関係者の話として報じた。春節(旧正月)前の2027年2月6日までに上場を申請する計画で、規制当局が審査を早めれば2027年半ばにも上場する可能性がある。
@@ -117,7 +117,7 @@ DeepSeekは12月に入り、最先端モデルの重み公開を見送る可能�
     "下院軍事委の民主党筆頭スミス議員は「通っても成立への明確な道筋はない」。年内成立は難しくなったが、規制の動き自体は終わっていない"
   ],
   url: "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/108526268-1793895098480-108526268-1793891849479-gettyimages-2303031390-AA_04112026_3025843.jpg?v=1793895108&w=1920&h=1080",
   content: `## 概要
 
 米下院は2026年12月10日、AIチップの対中輸出規制を盛り込んだ2027会計年度の国防権限法(NDAA)案について、審議の進め方を定める「ルール」の採決を197対224で否決した。共和党から14人が反対に回った。NVIDIAのフアンCEOへの議会調査をきっかけに勢いづいていた輸出規制の法制化は、年内に実現する見通しが後退した。
@@ -160,7 +160,7 @@ NVIDIAやASMLにとっては、法律によって規制が固定されるリス�
     "英・仏・独・デンマークで買ったチップを香港経由で流す密輸が背景。「売らずに貸す」形は顧客や各国政府の反発を招くおそれも"
   ],
   url: "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/",
-  image: null,
+  image: "https://static.cryptobriefing.com/wp-content/uploads/2026/12/10134912/library-nvidia-will-keep-ownership-of-computers-sent-to-regional.jpg",
   content: `## 概要
 
 NVIDIAのジェンスン・フアンCEOは、米下院情報委員会に向けた準備書面で、海外の地域クラウド事業者に送るAIシステムについて、NVIDIAが所有権を持ち続ける方針を明らかにした。最終利用者の開示、現地での点検、GPUの追跡ソフトの導入を義務づけ、次世代のVera Rubinサーバーから適用する。AIチップの対中密輸への批判が強まるなかで、「売る」から「貸す」に近い形へ供給の仕組みを変える。
@@ -204,7 +204,7 @@ GPUを「所有したまま貸す」形は、半導体メーカーがクラウ�
     "一部のAI学習を規制する法律を求めた発言などから、トランプ政権などは選出に反発"
   ],
   url: "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
-  image: null,
+  image: "https://media.thenextweb.com/2026/12/dario-amodei-anthropic-wef-davos-2026-the-day-after-agi.jpg",
   content: `## 概要
 
 米TIME誌は2026年12月10日、Anthropicのダリオ・アモデイCEOを2026年の「パーソン・オブ・ザ・イヤー」に選出した。2025年には「AIの設計者たち(Architects of AI)」の1人として選ばれていたが、今年は単独での選出となった。事業経営者の単独選出は8人目。
@@ -248,7 +248,7 @@ Anthropicにとってはブランド価値を高める一方、規制を求め�
     "テキサス州スターベースの240億ドルの拠点と合わせ総額740億ドルの計画の中核。着工は2027年4月の予定とも"
   ],
   url: "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
-  image: null,
+  image: "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/OZQTTV65SBDNXHFLM6OHWHRPGA.png?auth=ba774cfe01ca7341b56a074efaa9a2fdaea0f643e9f4762ba4d0a367d001f9c4&width=1200&height=600&smart=true",
   content: `## 概要
 
 米アリゾナ州コチース郡の計画・ゾーニング委員会は2026年12月9日、SpaceXが計画する6GW級のAIデータセンター「Colossus 3」の特別土地利用を7対2で承認した。総額約500億ドルの巨大計画で、住民から強い反対が出るなか、約8〜10時間に及んだ公聴会の末の可決となった。
@@ -291,7 +291,7 @@ Colossus 3は、SpaceXが11月に発表した総額740億ドルの計画の大�
     "2027年に臨床試験を始める計画。a16zは「人の脳のデータがきわめて少ないこと」が最大の壁と指摘"
   ],
   url: "https://www.fiercebiotech.com/medtech/kaon-emerges-stealth-265m-decipher-brains-neural-code",
-  image: null,
+  image: "https://images.pexels.com/photos/8533136/pexels-photo-8533136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 脳の活動から話そうとしている言葉をAIで読み取る脳インプラントを開発する米国のスタートアップKaonが、2億6500万ドルを調達して公に活動を始めた。米ベンチャーキャピタルのAndreessen Horowitz(a16z)とカリフォルニア大学の投資部門UC Investmentsが主導した。共同創業者は、カリフォルニア大学サンフランシスコ校(UCSF)の脳神経外科医エディ・チャン氏と、エンジニアのペン・ツォン氏。
@@ -334,7 +334,7 @@ a16zは出資の発表で、この分野の最大の壁はデータであり、�
     "公開時点で公式の開発者向けAPIはなし。モデルの更新周期は約半年に短縮"
   ],
   url: "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
-  image: null,
+  image: "https://alphasignal.ai/api/news/preview/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode/v2/card.jpg",
   content: `## 概要
 
 画像生成AIのMidjourneyは2026年12月9日、新しい画像生成モデル「V9」を公開し、すべてのユーザーの標準モデルにした。Webのプロンプト入力欄で結果を確かめられる「ライブプレビュー」、4K解像度への拡大機能、最初の生成で考えてから描く「思考モード」を新たに搭載した。
