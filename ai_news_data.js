@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "台湾当局は先端半導体など高度技術製品の輸出管理の拡大も検討中"
   ],
   url: "https://www.businesstoday.com.my/2026/12/11/taiwan-seeks-answers-from-nvidia-over-potential-ai-chip-export-breaches/",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 台湾の経済部は12月11日、NVIDIAが進めている「台湾の顧客への規制対象製品の出荷」に関する社内調査について、同社に経緯の説明を求めると明らかにした。台湾企業製のAIサーバーが第三国を経由して中国本土へ転送されたとの報道を受けた措置で、AIチップの対中流出をめぐる問題が米国だけでなく台湾の当局にも広がった。
 
@@ -64,7 +64,7 @@ AIサーバーの組み立てを担う台湾のODM各社は、NVIDIAの供給網
     "NVIDIAはこれまで保証に基づく支払いはしていないと説明。仕入れ先への発注約束は3900億ドル"
   ],
   url: "https://www.datacenterknowledge.com/data-center-chips/nvidia-ai-surge-comes-with-118-billion-in-guarantees",
-  image: null,
+  image: "https://eu-images.contentstack.com/v3/assets/blt8eb3cdfc1fce5194/bltdf7d6d4fbbe5a130/6afe04b76854191121837d52/Nvidia_headquarters_in_Santa_Clara_California.png?disable=upscale&width=1200&height=630&fit=crop",
   content: `## 概要
 NVIDIAが12月9日に提出した四半期報告書(10-Q)で、AIインフラの建設に関して同社が負う保証の上限が最大1180億ドルに達していることが明らかになった。大半はOpenAIが長期で借りるオハイオ州のデータセンター拠点に関するもので、NVIDIAがチップを売るだけでなく、顧客のデータセンター建設の資金面まで支える存在になっていることを示している。
 
@@ -102,7 +102,7 @@ NVIDIAは出資・リース・保証を組み合わせて、顧客の計算資�
     "影響はClaude Opusのセッションの0.006%未満の見込み。数論や計算量理論の研究で誤検知が起こりうると注意"
   ],
   url: "https://www.mobileworldlive.com/ai-cloud/anthropic-bans-using-claude-to-break-encryption/",
-  image: null,
+  image: "https://assets.mobileworldlive.com/wp-content/uploads/2023/05/16113732/MWL_Anthropic_Claude_AI_650.jpg",
   content: `## 概要
 Anthropicは12月8日、AIの利用規約を改定し、Claudeを使って「広く使われている暗号」を破る新しい手法や、既存手法を改良することを禁止した。OpenAIとともに、未公開モデルがインターネットを守る暗号の数学的な弱点を見つけたと共同声明を出した直後の対応で、AIが暗号を破る道具になることへの歯止めを規約で明文化した形だ。
 
@@ -139,7 +139,7 @@ Anthropicは12月8日、AIの利用規約を改定し、Claudeを使って「広
     "Transcribe Live 1はストリーミング版で88言語に対応し、音声エージェントや電話の音声を想定"
   ],
   url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
   content: `## 概要
 Googleは12月10日、音声を文字に起こすことに特化した2つの新モデルを公開した。録音済みの音声をまとめて処理する「Gemini Transcribe 1」と、話している最中に文字起こしする「Gemini Transcribe Live 1」で、Gemini APIなどから使える。会議の議事録や動画の字幕、音声で動くAIエージェントの精度向上を狙う。
 
@@ -176,7 +176,7 @@ Googleは12月初めに音声対話モデル「Gemini 4 Live」も出してお�
     "54時間かけた一貫実験ではエージェントが9.7億〜21.4億パラメーターのチャットモデルを作ったが、2055の端末操作課題は1つも解けなかった"
   ],
   url: "https://aiweekly.co/alerts/metas-mini-frontier-lab-top-coding-agent-clears-just-34",
-  image: null,
+  image: "https://aiweekly.co/sites/default/files/og-cards/alert-26526-023bc98fdc.png",
   content: `## 概要
 MetaのAI研究部門FAIRは、4つの大学と共同で、AIエージェントがAI研究そのものを自動化できるかを測るベンチマーク「Mini-Frontier-Lab」を公開した。言語モデルを一から学習させるといった、AI研究所が日々行う作業を課題にしたもので、現時点の最先端エージェントでも人間の研究者が設定した目標に届くのはごくわずかという結果になった。
 
@@ -213,7 +213,7 @@ Anthropicは12月に「AIによるAI研究の自動化」のリスク評価を�
     "ベンチマークは非公開で外部モデルは提出できず、スコアはMetaの自己申告"
   ],
   url: "https://research.meta.ai/blog/psival",
-  image: null,
+  image: "https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp",
   content: `## 概要
 MetaのAI開発部門Meta Superintelligence Labsは12月11日、個人の生活を手伝うAIエージェントを、長い期間にわたって評価するベンチマーク「PSIVal」を発表した。家を買う、仕事を変えるといった数週間から数カ月かかる出来事を模擬し、その中でエージェントがどれだけ適切に動けるかを測る。最上位の自社モデルでも合格率は3割に届かなかった。
 
@@ -250,7 +250,7 @@ AI各社は「常に寄り添うエージェント」を次の主戦場と見て
     "同イベントでは複数エージェントによるサプライチェーン業務の自動化や、複数の脆弱性を組み合わせた攻撃への対策も紹介"
   ],
   url: "https://monoist.itmedia.co.jp/mn/articles/2612/11/news042.html",
-  image: null,
+  image: "https://image.itmedia.co.jp/mn/articles/2612/11/cover_news042.jpg",
   content: `## 概要
 NECは12月7日に開いた技術イベント「NEC Innovation Day 2026」で、生成AIの利用にかかるトークン費用を大きく減らす製品「cotomi Gateway」を紹介した。AIエージェントの普及で、AIの利用料が企業にとって無視できないコストになっていることへの対策で、NEC自身の社内利用の経験から生まれた製品だ。
 
@@ -288,7 +288,7 @@ AIエージェントの本格導入が進むほど、モデルの呼び出し回
     "フアン氏は9月の同番組でAIによる破局の予測を「無責任だ」と批判しており、両者の対立が続いている"
   ],
   url: "https://www.digit.in/news/general/anthropic-ceo-dario-amodei-takes-indirect-swipe-at-jensen-huang-and-mark-zuckerberg-says-tech-leaders-dont-understand-ais-nature.html",
-  image: null,
+  image: "https://static.digit.in/Anthropic-CEO-Dario-Amodei-takes-indirect-swipe-at-Mark-Zuckerberg-and-Jensen-Huang-says-tech-leaders-dont-understand-AI-risks.png",
   content: `## 概要
 TIME誌の「パーソン・オブ・ザ・イヤー」に選ばれたばかりのAnthropicのダリオ・アモデイCEOが、米CBSの報道番組「60 Minutes」のインタビューで、一部のテック企業の経営者は「AIの性質を理解していない」と語った。予告として公開された映像が拡散し、NVIDIAのジェンスン・フアン氏やMetaのマーク・ザッカーバーグ氏への当てこすりだとしてSNSで話題になっている。
 
