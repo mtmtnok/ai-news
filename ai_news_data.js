@@ -26,7 +26,7 @@ window.NEWS_DATA = [
     "利用枠は週あたりPro 100で約5時間、Pro 500で約25時間。画面映像や音声は保存・学習に使わないと説明"
   ],
   url: "https://stockanalysis.com/news/openai-skydive-voice-computer-control/",
-  image: null,
+  image: "https://api.stockanalysis.com/api/assets/photo/social/16474ee5-0d3d-4ea2-8ecb-e17d4418b130.jpg",
   content: `## 概要
 OpenAIは12月14日、ChatGPTのmacOS向けデスクトップアプリに、AIがユーザーの代わりにMacを操作する新機能「Skydive」を追加した。話しかけるか文字で頼むだけで、ChatGPTがデスクトップの映像をリアルタイムに見ながらクリックやキー入力を行い、作業を片付ける。事前に「マジック」を予告したライブ配信で発表され、新モデルではなく「使い方」の刷新として打ち出された。
 
@@ -66,7 +66,7 @@ AIにPCを操作させる「コンピューター・ユース」は、遅さが�
     "21日の取引開始前にNasdaq-100入り、JPモルガンはパッシブ資金の買いを約127億ドルと試算。1月5日・19日にも追加の解除"
   ],
   url: "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/",
-  image: null,
+  image: "https://images.pexels.com/photos/8566470/pexels-photo-8566470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Anthropicの株式は、上場時に既存株主へ課された売却制限(ロックアップ)が12月15日に初めて解除される。売却が可能になるのは最大3億300万株で、時価にして約350億〜370億ドル、浮動株のおよそ4分の1に相当する。需給悪化への警戒から、前日14日の時間外取引では株価が下落した。
 
@@ -106,7 +106,7 @@ Anthropicは10月にIPO価格1株83ドルで上場し、初値は111.50ドルだ
     "直近の非上場の評価額1.25兆ドルを上回れるかが焦点。ソフトバンクG株は14日に大幅反発"
   ],
   url: "https://stockanalysis.com/news/openai-aims-ipo-first-half-2027/",
-  image: null,
+  image: "https://api.stockanalysis.com/api/assets/photo/social/b4b86b67-d63e-4be9-825c-11bfc161fc80.jpg",
   content: `## 概要
 米Business Insiderは12月11日、OpenAIが2027年前半の株式上場を目指していると報じた。同社はIPO関係者に対し、前半中の上場に楽観的な見通しを伝えているという。OpenAIはコメントを控えており、正式な発表ではない。
 
@@ -146,7 +146,7 @@ Anthropicに続きOpenAIが上場すれば、フロンティアラボの2強が�
     "SamsungはHBM4Eの量産を3月に始めると業界関係者の話として報道(Samsungは未確認)"
   ],
   url: "https://en.sedaily.com/society/2026/12/14/samsungs-hbm-share-climbs-to-35-percent-narrowing-gap-with",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/14/news-p.v1.20261214.d7e050bcf7284c0f86a724bf22270fc6_P1.png",
   content: `## 概要
 AI向けGPUに欠かせない広帯域メモリ(HBM)の市場で、Samsung電子が首位SK hynixとの差を急速に縮めている。Counterpoint Researchの12月13日時点の集計によると、2026年7〜9月期のHBM売上高シェアはSK hynixが44%、Samsungが35%で、差は9ポイントだった。1年前の33ポイント差から大きく縮小した。
 
@@ -186,7 +186,7 @@ HBMはAIチップの性能と供給量を左右する最大のボトルネック
     "関係者は停止は中国事業と無関係と説明。Mercorは中国顧客との取引を縮小中とも。米議会もデータ企業の中国向け供給を問題視"
   ],
   url: "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-  image: null,
+  image: "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
   content: `## 概要
 米Forbesは12月11日、GoogleがAI学習データの供給企業Mercorとの取引を一時停止したと報じた。Googleは評価額約200億ドルのMercorにとって最大級の顧客の一つとされる。Mercorが米国のAI研究所向けに作ったデータを中国企業にも売っていたのではないかという論争が公になった直後の動きで、両社とも公式には認めていない。
 
@@ -225,7 +225,7 @@ Mercorは、医師や弁護士、エンジニアなどの専門家を集めて�
     "形式化は約42%とされ、査読を経ていない「未加工の研究成果」。12月上旬のポアンカレ予想の反例主張に続く公開"
   ],
   url: "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
-  image: null,
+  image: "https://images.pexels.com/photos/8533136/pexels-photo-8533136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 OpenAIは12月12日、社内の未公開モデルが生成した数学の原稿12本を、公開リポジトリ「openai/math」に追加した。原稿は、数論の長年の難問であるabc予想や、シャヌエル予想、デデキントゼータ関数に関する拡張リーマン予想などを証明したと主張している。一部は外部の研究者が行った定理証明支援系Leanでのチェックを通過したが、査読はまだで、主張は検証されていない。
 
@@ -264,7 +264,7 @@ abc予想やリーマン予想は、証明されれば数学史に残る成果�
     "政府は「海外の有料AIの9割の性能」と主張するが、Artificial Analysisの指標では韓国の主要モデルは8〜14ポイントにとどまるとの指摘"
   ],
   url: "https://techradar.com/ai-platforms-assistants/other-governments-will-be-watching-this-closely-south-korea-starts-testing-free-ai-for-the-public",
-  image: null,
+  image: "https://cdn.mos.cms.futurecdn.net/pvkgvETjmqkheCK3xtsQx9-1920-80.jpg",
   content: `## 概要
 韓国政府は12月15日、国産のAIモデルを使った国民向けの無料AIサービス「AI for All」を公開する。SKテレコム、KT、Kakaoがそれぞれ率いる3つの産業コンソーシアムが開発したサービスを束ねたもので、鉄道予約や行政手続きなど身近な公共サービスと結びつける。AIを電気や水道のような「公共インフラ」として提供する試みとして、各国の注目を集めている。
 
@@ -304,7 +304,7 @@ abc予想やリーマン予想は、証明されれば数学史に残る成果�
     "国循がデータと研究計画、ソフトバンクがAIモデルの構築を担当。治療の効果とリスクの見極めに活用を目指す"
   ],
   url: "https://www.ncvc.go.jp/hospital/topics/topics_38660/",
-  image: null,
+  image: "https://www.ncvc.go.jp/assets/img/common/ogp.jpg",
   content: `## 概要
 国立循環器病研究センター(国循)とソフトバンクは、脳梗塞の治療法である血栓回収療法を受けた後の患者の回復の見込みを予測するAIモデルを共同開発したと発表した。全国の脳梗塞患者4353例のデータを使い、画像検査や血液検査を使わずに、来院してすぐ得られる問診・診察の情報だけで予測できるようにしたのが特徴だ。
 
