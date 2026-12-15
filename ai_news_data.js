@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "17日にはラトニック商務長官が上院銀行委員会でNVIDIAと輸出規制について証言する予定"
   ],
   url: "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-  image: null,
+  image: "https://cdn.mos.cms.futurecdn.net/gR4k9gDGmcAoBw3dKzrfVB-1920-80.png",
   content: `## 概要
 ロイターは2026年12月15日、関係者2人の話として、NVIDIAが中国の顧客に対し、米国の輸出規制に適合している複数のAIチップの出荷を停止すると伝えたと報じた。法律上は売れるチップを自ら止める異例の判断で、中国向けビジネスをめぐる米国内の批判の高まりが背景にある。
 
@@ -66,7 +66,7 @@ NVIDIAはこの措置を公式には発表しておらず、顧客への通知�
     "購入やメッセージ送信など重要な操作の前には必ず確認。2027年初めに対象国を拡大"
   ],
   url: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
   content: `## 概要
 Googleは2026年12月14日、Geminiアプリに新しい「Geminiエージェント」を公開した。文字でも音声でも1つの会話を続けながら、メールや予定、写真などの個人情報をもとにユーザーに先回りして提案し、Web上の作業を裏で代行する。Googleはこれを「Geminiを万能のAIアシスタントにする構想への大きな一歩」と位置づけている。
 
@@ -106,7 +106,7 @@ OpenAIがChatGPTでMacを操作する「Skydive」を出した直後に、Google
     "年平均12億ドル超で、今年の売上見通しの約4割に相当。相手企業は非公表"
   ],
   url: "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米Cloudflareは2026年12月14日、米国を拠点とする大手AI企業と、7年間で総額86億ドルを超える計算インフラの契約を結んだと発表した。相手の社名は明かしていない。同社史上最大の契約で、1社の顧客のためだけにハードウェアを用意するのは初めてとなる。
 
@@ -146,7 +146,7 @@ AIの計算資源競争はこれまでGPUとデータセンターの電力が中
     "Anthropicのオーストラリアでのデータセンター確保は、9月のクイーンズランド州に続き2件目"
   ],
   url: "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
-  image: null,
+  image: "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
   content: `## 概要
 オーストラリアのMacquarie Technologyは2026年12月14日、シドニーに建設するデータセンターについて、Anthropicと15年間の賃貸契約を結んだと発表した。建設費は約11億豪ドル(約7億950万ドル)で、Anthropicが唯一の入居者となる。発表を受けて同社の株価は急騰した。
 
@@ -186,7 +186,7 @@ Anthropicにとってはオーストラリアで2件目のデータセンター�
     "売上は前年比4.5倍、資金の消費は47%減。売上の半分超が従量課金から"
   ],
   url: "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
-  image: null,
+  image: "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-15-08-31-40.png",
   content: `## 概要
 AI検索サービスの米Perplexityは2026年12月14日、評価額350億ドルでの資金調達を完了したと明らかにした。アラビンド・スリニバスCEOがXとLinkedInに投稿した年末の事業報告の中で公表したもので、NVIDIAから「大きな」出資を受けたとしている。
 
@@ -226,7 +226,7 @@ GoogleがGeminiエージェントを無料で広げるなど、検索とAIアシ
     "売掛金の回収日数が1四半期で大きく延びたとの指摘も。ロイターは独自に確認できていない"
   ],
   url: "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
-  image: null,
+  image: "https://media.thenextweb.com/2026/11/nvidia-voyager-headquarters-santa-clara-logo-sign.jpg",
   content: `## 概要
 英フィナンシャル・タイムズ(FT)は2026年12月15日、複数の関係者の話として、NVIDIAがAmazonに対し、最先端のAIチップの代金の支払いを最大364日まで猶予する条件を認めていたと報じた。Metaにも別に90日の支払い猶予を与えていたという。
 
@@ -265,7 +265,7 @@ AI投資の規模がハイパースケーラーの手元資金を上回るペー
     "開発企業は国家安全保障上のリスクとなる「重大な事象」を72時間以内に商務長官へ報告"
   ],
   url: "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米上院のジム・バンクス議員(共和党、インディアナ州)とアンディ・キム議員(民主党、ニュージャージー州)は2026年12月14日、超党派の「フロンティアモデル可視化法案(Frontier Model Visibility Act)」を提出した。商務省に最先端のAIモデルを審査する役割を与え、国家安全保障上のリスクがあれば試験や公開を一時的に止められるようにする内容だ。
 
@@ -305,7 +305,7 @@ Anthropicが自社モデルのサイバー能力やAI研究の自動化リスク
     "同社発表でTerminal-Bench 4.0が72.2%、DeepSWEが85.0%。組み合わせで1課題0.57ドル"
   ],
   url: "https://ai.watch.impress.co.jp/docs/news/2164954.html",
-  image: null,
+  image: "https://ai.watch.impress.co.jp/img/aiw/list/2164/954/0.jpg",
   content: `## 概要
 Sakana AIは2026年12月15日、ソフトウェア開発向けのAIエージェント「Sakana Code」の提供を開始した。エージェントの中核となるエンジンとコマンドライン(CLI)は、Apache 2.0ライセンスのオープンソースとしてGitHubで公開した。同日、複数のAIモデルを組み合わせて動かす同社のオーケストレーションモデル「Sakana Fugu」の最新版「Fugu Max v2」も公開した。
 
