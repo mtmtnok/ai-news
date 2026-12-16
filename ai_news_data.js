@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "賠償金は求めず、一般に使われている商用AIの制限も対象外。各社は直ちにコメントせず"
   ],
   url: "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-  image: null,
+  image: "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
   content: `## 概要
 米国のロードアイランド、ケンタッキー、ニューハンプシャー、ニューメキシコの4州の司法長官は2026年12月16日、最先端のAIを開発する米中の9社を相手取り、ロードアイランド州の連邦地裁に訴えを起こした。「高リスク」なAIモデルの新たな学習と公開を、安全が確認されるまで止めるよう求めている。州が連名でフロンティアモデルの開発そのものに歯止めをかけようとする訴訟は異例だ。
 
@@ -67,7 +67,7 @@ window.NEWS_DATA = [
     "Anthropic向けにはGoogle TPUで350億ドル、Broadcom製チップで630億ドルの融資が既に組まれている"
   ],
   url: "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626",
-  image: null,
+  image: "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic_ai-1200x630.jpg",
   content: `## 概要
 Bloombergは2026年12月16日、AnthropicがNVIDIA製のAIチップを買うため、約170億ドルの資金を借り入れる協議を金融機関と進めていると報じた。Goldman Sachs、Apollo、Blackstoneが組成を手がける。実現すれば、NVIDIAが顧客のチップ購入を後押しするために用意した巨額の融資枠で最初の案件になる。
 
@@ -107,7 +107,7 @@ NVIDIAにとっては、Amazonへの長い支払い猶予やデータセンタ�
     "Terminal-Benchは39.2%→61.1%(同社発表)。料金は提供元によって表示が異なる"
   ],
   url: "https://api-docs.deepseek.com/news/news261214/",
-  image: null,
+  image: "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
   content: `## 概要
 中国のDeepSeekは2026年12月14日、軽量・高速版のモデルを改良した「DeepSeek-V4.1-Flash-1214」を公開した。重みはMITライセンスでHugging Faceに公開され、商用でも自由に使える。AIエージェントとしての作業能力、とくにツールの並列呼び出しとPC操作を強化したのが特徴だ。
 
@@ -147,7 +147,7 @@ DeepSeekは上海STAR市場への上場の検討が報じられるなか、短�
     "韓国政府は国内生産や技術流出の観点から否定的に見る可能性があり、承認が条件に"
   ],
   url: "https://en.sedaily.com/business/2026/12/15/sk-hynix-pushes-first-japan-packaging-base-expanding-beyond",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/15/news-p.v1.20261215.cf5ae7c50c084e84aa6beb794a88cb3e_P1.jpg",
   content: `## 概要
 韓国のメモリー大手SK hynixが、宮城県に日本で初めてとなる後工程(組み立て・検査・パッケージング)の工場を建てる計画を検討していると、日本経済新聞や韓国メディアが12月15〜16日に報じた。SKグループは、TSMCの熊本工場と同じような水準の補助金を日本政府に求めたとも伝えられている。SK hynixは「様々な選択肢を検討しているが、何も決まっていない」とコメントした。
 
@@ -187,7 +187,7 @@ SK hynixはAI向けの広帯域メモリー(HBM)で首位を保ってきたが�
     "NEC・NRIは自社での全社導入の経験を生かし、導入から業務への定着まで一貫して支援"
   ],
   url: "https://www.nri.com/jp/news/info/20261215_1.html",
-  image: null,
+  image: "https://www.nri.com/jp/news/info/files/000068971.png",
   content: `## 概要
 Anthropicは2026年12月14日(米国時間)、Claudeの販売代理店の仕組みである「Claude Partner Network」のリセラープログラムを日本と韓国で始めた。日本ではクラスメソッド、KDDIアイレット、NEC、野村総合研究所(NRI)、サーバーワークスの5社が参加する。日本企業は、普段から取引しているIT企業を通じて、円建ての請求書払いでClaudeを導入できるようになる。
 
@@ -224,7 +224,7 @@ NECは自社のLLM「cotomi」を持ちながらClaudeも販売する立場に�
     "賞金100万ドルの受賞には査読付きの出版が条件で、現時点では対象外"
   ],
   url: "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
-  image: null,
+  image: "https://www.unite.ai/wp-content/uploads/2026/12/openai-releases-model-generated-proof-beals-conjecture.webp",
   content: `## 概要
 OpenAIは2026年12月15日ごろ、社内の未公開モデルが作成したとする「ビール予想」の証明を含む原稿4本を、同社が公開しているGitHubの数学リポジトリに掲載した。ビール予想は1993年に提示されて以来未解決の数論の問題で、解決には100万ドルの賞金がかかっている。ただし外部の数学者による検証はまだ済んでいない。
 
@@ -263,7 +263,7 @@ OpenAIは数か月の間に大型の数学の主張を相次いで打ち出し�
     "歌詞を6言語に翻訳しメロディーと歌い方は維持。全曲にSynthIDの透かし入り"
   ],
   url: "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-  image: null,
+  image: "https://images.siliconangle.com/blogs.dir/1/files/2026/12/googlelyria4.png",
   content: `## 概要
 Googleは2026年12月15日、音楽を生成するAIの新モデル「Lyria 4」を公開した。いきなり音声を作るのではなく、テンポや使う楽器、曲調、歌詞を時刻つきの計画としてまず組み立て、それに沿って音声を生成するのが特徴だ。スタジオで一緒に作業する「共同制作者」のように使えるモデルをうたっている。
 
@@ -303,7 +303,7 @@ Googleは2026年12月15日、音楽を生成するAIの新モデル「Lyria 4」
     "Run:aiの買収はすでに承認・完了済みで影響はない。欧州委員会は法律問題に限り上訴できる"
   ],
   url: "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled",
-  image: null,
+  image: "https://media.thenextweb.com/2026/10/european-parliament-brussels-facade-eu-flag.jpg",
   content: `## 概要
 EU一般裁判所は2026年12月16日、NVIDIAによるイスラエルのGPU管理ソフト企業Run:aiの買収について、欧州委員会が審査を引き受けた決定を取り消す判決を出した(事件番号T-15/25)。イタリアの競争当局が審査をEUに付託した時点で、すでに期限を過ぎていたと判断した。
 
