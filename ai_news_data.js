@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "ホワイトハウスは「方針変更なし」と火消し。前日にはNVIDIAが中国向け規制適合品の出荷停止と報じられたばかり"
   ],
   url: "https://www.hl.co.uk/news/nvidia-shares-gain-as-trump-allows-some-ai-chip-sales-to-china",
-  image: null,
+  image: "https://images.hl.uk/vvl3z0p6qtad/5ktvLojQEiZSjB0uwDffrW/e5de6f3746488b0ebbc08589aeb2488e/Close_up_image_of_AI_chip.jpg",
   content: `## 概要
 トランプ米大統領は、中国の習近平国家主席との夕食会の後に応じたロイターのインタビューで、性能が最先端ではないAIチップであれば中国に販売したいとの考えを示した。発言を受けてNVIDIAの株価は約10%上昇し、半導体株全体が相場を押し上げた。ただしホワイトハウスは、輸出規制の方針そのものは変わっていないと説明している。
 
@@ -105,7 +105,7 @@ OpenAIが数学の未解決問題の「証明」を相次いで発表するな�
     "一般公開はせず、審査済みのパートナーに限定。社内の脱獄テストでは攻撃成功率58.4%"
   ],
   url: "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
-  image: null,
+  image: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Googleは2026年12月16日、サイバー防御に特化したAIモデル「Gemini Titanium」を発表した。ソフトウェアの脆弱性(セキュリティ上の欠陥)を見つけ、修正を手伝うことを目的としたモデルで、同社にとって初めてのサイバーセキュリティ専用モデルとなる。攻撃にも使える能力を持つため、一般には公開せず、審査を通ったパートナーだけに提供する。
 
@@ -142,7 +142,7 @@ AnthropicのClaude Mythosや中国MoonshotのKimiなど、高いサイバー攻�
     "13歳未満向けにAIチャットのない検索を用意し、親や学校が切り替え可能に。子どものGeminiデータも原則削除"
   ],
   url: "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
-  image: null,
+  image: "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2219686550-e1797443347901.jpg?resize=1200,600",
   content: `## 概要
 Googleは、子ども向けのGemini提供をめぐって米連邦取引委員会(FTC)から訴えられていた件で、10億ドルを支払って和解することで合意した。子どものオンライン上の個人情報を守る法律(COPPA)に基づく和解としては過去最大となる。FTCは12月16日、訴状と和解案をカリフォルニア州の連邦地裁に提出しており、裁判官の承認を経て確定する。
 
@@ -180,7 +180,7 @@ FTCによると、Googleは2025年5月、13歳未満の子どもがGeminiを使�
     "Wolfspeedは資金で残りの第1順位債務を返済し、年間約1億ドルの利払いを削減。株価は30%超上昇"
   ],
   url: "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx",
-  image: null,
+  image: "https://mms.businesswire.com/media/20261217179487/en/3003531/4/Updated_Maui_Pic2.jpg",
   content: `## 概要
 米メモリ大手のMicron Technologyは2026年12月17日、炭化ケイ素(SiC)の半導体材料・デバイスを手がけるWolfspeedと、総額6億ドルの複数年にわたる戦略的提携を発表した。300mmのSiCを使い、AIデータセンター向けチップの先端パッケージで課題になっている熱をうまく逃がす技術を共同で開発する。MicronはWolfspeedに2億ドルを出資する。
 
@@ -219,7 +219,7 @@ HBMでSK hynixとSamsungを追うMicronにとって、パッケージ技術を�
     "Instagramの写真から短い動画を作る機能に使われ、米国のRay-Ban Metaグラスでも試験提供"
   ],
   url: "https://techbriefly.com/2026/12/17/meta-rolls-out-muse-video-2-with-30-second-ai-video/",
-  image: null,
+  image: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Metaは2026年12月16日、新しい動画生成モデル「Muse Video 2」と画像生成モデル「Muse Image 2」を公開した。単独のMuseアプリと開発者向けのMeta Model API、Muse Codeで順次使えるようになる。初代の動画モデルは7月からプレビューのままで正式公開されていなかった。
 
@@ -259,7 +259,7 @@ Metaは今週、音楽生成のLyria 4を出したGoogleとともに、文章以
     "優秀賞にはRechoとSBI新生銀行の電話窓口のAI対応や日立グループの取り組みなど"
   ],
   url: "https://prtimes.jp/main/html/rd/p/000000022.000136396.html",
-  image: null,
+  image: "https://prcdn.freetls.fastly.net/release_image/136396/22/136396-22-30dc05f447ea3957dd87bc0841b06f0e-3900x2312.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   content: `## 概要
 一般社団法人Generative AI Japanが日経ビジネスと共同で開催する「生成AI大賞2026」の受賞結果が2026年12月17日に発表され、鳥取県のスタートアップONESTRUCTIONがグランプリを受賞した。生成AIの優れた活用事例を表彰する賞で、今回が3回目となる。最終審査は12月16日に東京都内で行われた。
 
@@ -296,7 +296,7 @@ Metaは今週、音楽生成のLyria 4を出したGoogleとともに、文章以
     "回転させた画像どうしで見えている部分を予測させることが、傾きへの強さのほぼすべてを生んでいた"
   ],
   url: "https://huggingface.co/papers/2612.22573",
-  image: null,
+  image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573/gradient.png",
   content: `## 概要
 今週の注目論文は「360°-JEPA: Latent Prediction Is All You Need」(arXiv: 2612.22573)。Hugging Faceの論文ランキングで今週首位になった。360度の全天球(パノラマ)画像を、球面向けの特別な仕組みを使わずに、普通の画像用に学習済みのAIに理解させる方法を提案している。必要な追加学習はGPUで1.5時間ほどと非常に軽い。
 
