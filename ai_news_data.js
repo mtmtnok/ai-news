@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "提供は国内の法人・団体に限り非商用。個人は申し込めず、SNSでは公開条件をめぐり評価が割れている"
   ],
   url: "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-  image: null,
+  image: "https://www.itmedia.co.jp/aiplus/article/ogp/2612/18/2000004177/10015223/2048",
   content: `## 概要
 ソフトバンクやソニーグループ、NEC、ホンダなど44社が出資する国産AI開発会社Noetra(ノエトラ)が12月18日、同社として初めての大規模言語モデル(LLM)2種類を開発したと発表した。経済産業省とNEDO(新エネルギー・産業技術総合開発機構)が支援する「FRONTiaプロジェクト」の初年度の成果にあたる。まずは国内の法人・団体に限り、非商用目的で無償提供する。
 
@@ -69,7 +69,7 @@ window.NEWS_DATA = [
     "次の四半期は売上高680億ドル(±15億ドル)を予想。自社株買い枠を360億ドル増やすも株価は時間外で下落"
   ],
   url: "https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html",
-  image: null,
+  image: "https://s.yimg.com/lo/mysterio/api/35d129bd420580b7757d5fa07418e376e829469f9a1bc0a8204033ee35aec6bd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fd2b0d871d9537ba65b78499cf75c22f8.png",
   content: `## 概要
 米メモリ大手Micron Technologyは12月17日、2027年度第1四半期(2026年9〜11月期、12月3日締め)の決算を発表した。売上高は前年同期の4.7倍にあたる636億1000万ドルで過去最高となった。AI向けの高帯域メモリ(HBM)は2027年分がすでに完売したとし、需要の強さが続いていることを示した。
 
@@ -111,7 +111,7 @@ Micronの決算は、AI向けメモリの不足が少なくとも2027年いっ�
     "一部製品は旧世代のHBM2/HBM2Eに戻す可能性。NVIDIAが中国向け出荷を止めるなか、メモリが最大の壁に"
   ],
   url: "https://theedgemalaysia.com/node/830308",
-  image: null,
+  image: "https://assets.theedgemarkets.com/Huawei-logo-Dec17.2019story-pixbyChris Ratcliffe-APP_Bloomberg_1.jpg",
   content: `## 概要
 ロイターは12月18日、中国の通信機器大手Huaweiが、2027年のAIチップ「Ascend」の出荷を200万個超へと、2026年のほぼ2倍に増やす計画を立てていると、関係者の話として独占で報じた。ただし、AIチップに欠かせない高帯域メモリ(HBM)の中国国内での供給が大きく足りず、目標を達成できない恐れがあるという。
 
@@ -152,7 +152,7 @@ NVIDIAが米中の規制の板挟みで中国向け出荷を止めるなか、�
     "Gemini API・AI Studio・Antigravity・業務用Geminiで提供。Geminiアプリと検索のAIモードでは有料会員向け"
   ],
   url: "https://thenewstack.io/google-gemini-helium-model/",
-  image: null,
+  image: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.png?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Googleは12月18日、コーディングエージェントや大量の処理に向けた新モデル「Gemini Helium」を公開した。11月に出した「Gemini Hydrogen」の後継で、上位モデルと並べて使う「安くて速い働き手」と位置づけている。2日前にはサイバー防御専用モデル「Gemini Titanium」を発表しており、モデルの投入が続いている。
 
@@ -192,7 +192,7 @@ OpenAIやAnthropicも中位モデルを強化しており、企業の開発現�
     "Anthropicは上場前の9月に150億ドルの融資枠を確保済み。OpenAIは資金調達でも足踏みが続く"
   ],
   url: "https://www.unite.ai/openais-pre-ipo-revolving-credit-talks-meet-caution-from-some-banks",
-  image: null,
+  image: "https://www.unite.ai/wp-content/uploads/2026/12/some-banks-resist-openais-plan-to-expand-its-credit-facility.webp",
   content: `## 概要
 ロイターは12月16日、OpenAIが2027年の上場を前に、必要なときに引き出せる融資枠(リボルビング・クレジット・ファシリティ)を広げようとしているものの、一部の銀行が慎重な姿勢を見せていると、関係者2人の話として報じた。OpenAIはコメントを控えた。AI企業の資金繰りへの不安が、銀行の融資姿勢にも表れ始めている。
 
@@ -271,7 +271,7 @@ AIの使い方が「1つのAIに質問する」から「多数のエージェン
     "最大157億ドルの設備購入向け融資枠を開示。NVIDIAが供給元とする報道もあるが未確認"
   ],
   url: "https://www.unite.ai/oracle-completes-gigawatt-scale-abilene-ai-campus-ahead-of-schedule/",
-  image: null,
+  image: "https://www.unite.ai/wp-content/uploads/2026/12/oracle-completes-gigawatt-scale-abilene-ai-campus-ahead-of-schedule.webp",
   content: `## 概要
 米Oracleは、12月中旬の2026年度第2四半期(9〜11月期)の決算発表と説明会のなかで、テキサス州アビリーンに建設していたAIデータセンターを予定より早く完成させたと明らかにした。OpenAIなどが進める巨大AIインフラ計画「Stargate」の旗艦拠点で、Oracleにとって初めてのギガワット級キャンパスの引き渡しとなる。
 
@@ -310,7 +310,7 @@ Oracleはクラウド事業でOpenAI向けの巨額の受注を抱える一方�
     "Team・Enterpriseでは初期設定でオフ。管理者の設定とMicrosoft Graphの同意が必要"
   ],
   url: "https://www.unite.ai/anthropic-launches-claude-for-outlook-across-all-paid-plans/",
-  image: null,
+  image: "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-for-outlook-across-all-paid-plans.webp",
   content: `## 概要
 Anthropicは、メールソフトMicrosoft Outlookの中でClaudeを使えるアドイン「Claude for Outlook」を、Claudeのすべての有料プランで使えるようにした。Unite.aiによると提供開始は12月16日。Excel、PowerPoint、Wordに続くMicrosoft 365向けのアドインの拡大で、日々のメール作業にClaudeを組み込める。
 
