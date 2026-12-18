@@ -17,7 +17,7 @@
 //   person:  type="talent" のみ。移籍した人物名（人材は人物単位で1エッジ。同じ企業ペアの複数エッジ可）
 //   source:  出典URL（全エッジ必須）。古い関係も履歴として残す（削除しない）。
 window.RELATIONS = {
-  updated: "2026-12-12",
+  updated: "2026-12-19",
   nodes: [
     // AIラボ
     { id: "openai",       label: "OpenAI",       sector: "lab" },
@@ -184,6 +184,9 @@ window.RELATIONS = {
     { id: "f5",           label: "F5",            sector: "app" },
     { id: "zenity",       label: "Zenity",        sector: "app" },
     { id: "robotecai",    label: "Robotec.ai",    sector: "app" },
+    { id: "wolfspeed",    label: "Wolfspeed",     sector: "semi", sub: "fab" },
+    { id: "macquarietech", label: "Macquarie Technology", sector: "cloud" },
+    { id: "nri",          label: "野村総合研究所", sector: "app", jp: true },
   ],
   edges: [
     // ── 出資・資金調達 (invest) ──
@@ -317,9 +320,9 @@ window.RELATIONS = {
     { from: "nvidia", to: "poolside", type: "invest", threads: ["talent"], amount: 10,
       label: "評価額120億ドル(プレマネー)でPoolsideに10億ドルを出資。同時にModel Factoryを60億ドルでライセンス取得し開発者109人に移籍オファー", date: "2026-08",
       source: "https://www.forbes.com/sites/jonmarkman/2026/08/24/nvidia-pays-poolside-6b-to-license-its-model-factory-and-109-workers/" },
-    { from: "nvidia", to: "perplexity", type: "invest", threads: ["labs", "compute"], amount: null, status: "negotiating",
-      label: "評価額300億ドル超で出資を協議中。Nemotron連合での関係を株式出資に格上げへ", date: "2026-08",
-      source: "https://www.digitimes.com/news/a20260824VL208/nvidia-investment-chips-software-startup.html" },
+    { from: "nvidia", to: "perplexity", type: "invest", threads: ["labs", "compute"], amount: null,
+      label: "評価額350億ドルの調達でNVIDIAが「大きな」出資(額は非公表)。8月の協議から出資が実現、Perplexityの売上は前年の4.5倍", date: "2026-12",
+      source: "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/" },
     { from: "nvidia", to: "starcloud", type: "invest", threads: ["compute"], amount: null,
       label: "シリーズA拡張(2.5億ドル)に新規投資家として参加。評価額23億ドルに倍増", date: "2026-08",
       source: "https://www.businesswire.com/news/home/20260821884035/en/Starcloud-Raises-$250-Million-at-$2.3-Billion-Valuation-to-Scale-AI-with-Orbital-Data-Centers" },
@@ -873,6 +876,21 @@ window.RELATIONS = {
       source: "https://geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook" },
     { from: "amd", to: "robotecai", type: "ma", threads: ["talent", "semi"],
       label: "ポーランドのロボット・自動運転シミュレーション企業Robotec.aiを買収(額は非公表)。World Labsに続き約10週間で2件目のフィジカルAI買収", date: "2026-12",
-      source: "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" }
+      source: "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" },
+    { from: "apollo", to: "anthropic", type: "partner", threads: ["labs", "compute"], flow: "資金", status: "negotiating",
+      label: "NVIDIA製チップ購入のため約170億ドルの借り入れを協議(Goldman・Apollo・Blackstoneが組成)。NVIDIAの5000億ドル融資枠で初の案件", date: "2026-12",
+      source: "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626" },
+    { from: "macquarietech", to: "anthropic", type: "partner", threads: ["compute"], flow: "計算資源",
+      label: "シドニーの新データセンターを15年借りる契約。Macquarie Technologyが約11億豪ドルで建設", date: "2026-12",
+      source: "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie" },
+    { from: "micron", to: "wolfspeed", type: "invest", threads: ["semi"], amount: 2,
+      label: "6億ドルの戦略提携で2億ドルを出資。AIデータセンター向け先端パッケージに炭化ケイ素を活用し、NY工場の一部を借りる", date: "2026-12",
+      source: "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx" },
+    { from: "anthropic", to: "nec", type: "partner", threads: ["japan"], flow: "販売",
+      label: "日本・韓国で始めたClaudeの販売代理店制度に参加。円建ての請求書払いと日本語の支援で企業に提供", date: "2026-12",
+      source: "https://www.nri.com/jp/news/info/20261215_1.html" },
+    { from: "anthropic", to: "nri", type: "partner", threads: ["japan"], flow: "販売",
+      label: "Claudeの国内販売代理店(NEC・クラスメソッドなど5社の1社)に。円建て請求と日本語サポートで提供", date: "2026-12",
+      source: "https://www.nri.com/jp/news/info/20261215_1.html" }
   ]
 };
