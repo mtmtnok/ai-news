@@ -26,7 +26,7 @@ window.NEWS_DATA = [
     "無料・Goプランには映像理解のない軽量版を提供。2日前にはGoogleが同種の「Gemini Live Duplex 1」を出しており、音声AIの競争が激しくなっている"
   ],
   url: "https://openai.com/index/introducing-gpt-live-1-2/",
-  image: null,
+  image: "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
   content: `## 概要
 OpenAIは2026年12月18日、音声で会話しながらカメラの映像や画面も同時に理解する新しい音声モデル「GPT-Live-1.2」を公開した。ChatGPTの音声会話中に、スマートフォンのカメラ越しの景色や共有した画面を見て、その内容について話せる。有料プランでは音声モードの標準モデルになり、開発者向けのAPIでも提供する。
 
@@ -68,7 +68,7 @@ OpenAIは2026年に全二重の音声モデル「GPT-Live」シリーズを投�
     "SamsungとSK hynixの2027年の生産の7〜8割は長期契約で埋まっているとされ、契約が縮めば価格が早く見直される短期取引が増える可能性"
   ],
   url: "https://letsdatascience.com/news/alibaba-bytedance-and-tencent-reportedly-seek-smaller-memory-6dfdad5f",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 中国のIT大手Alibaba(アリババ)・ByteDance(バイトダンス)・Tencent(テンセント)が、韓国のSamsungとSK hynixと結んだ複数年のサーバー用メモリ契約について、数量を減らすよう求めていると米メディアThe Informationが12月17日に報じた。一部は値下げも求めている。中国国内でAIインフラへの需要が冷えていることが背景とされる。各社とメモリメーカーはコメントしていない。
 
@@ -109,7 +109,7 @@ AI向けメモリはHBMを中心に「2027年分まで完売」と言われる�
     "利用者が連携を切ると、取得済みのメール本文も保持できなくなる。重い利用への課金は2027年4月1日から"
   ],
   url: "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-cloudblog-publish/images/GettyImages-2231487616.max-2600x2600.jpg",
   content: `## 概要
 Googleは、外部のAIエージェントがGmailやGoogle Driveなど業務アプリ「Google Workspace」のデータにアクセスする際の新しいルールを発表した。2027年2月1日からは、エージェントは従来のREST APIではなく、Googleが用意するMCPサーバー(AIエージェントが外部のツールやデータにつながるための標準的な窓口)か「Workspace CLI」を通す必要がある。あわせて、メールなどから作ったデータの保存期間を最長30日に制限する。
 
@@ -150,7 +150,7 @@ SaaS業界では「各社がプラットフォームを囲い込み始めた」�
     "ライセンスはMITを改変した独自のもの。大企業やホスティング事業者には制限があるとの報道もあり、商用利用は要確認"
   ],
   url: "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
-  image: null,
+  image: "https://media.thenextweb.com/2026/10/mistral-logo-orange-red-white-pixel-grid.jpg",
   content: `## 概要
 フランスのAI企業Mistral AIは2026年12月17日、次世代モデル「Mistral 5」シリーズのプレビュー版として、重みを公開するオープンウェイトモデル2種を発表した。小型の「Mistral 5 Nano Preview」(開発名NemoChonk Nano)と、上位の「Mistral 5 Flash」(同NemoChonk Flash)だ。NanoはNVIDIAと共同で事前学習した初めてのモデルで、データセンター向けGPU1枚で動かせる手軽さを売りにしている。
 
@@ -189,7 +189,7 @@ NVIDIAにとっては、自社GPUで効率よく動くオープンモデルを�
     "Duplex 1は常時起動の用途は想定していないと料金ページで説明。料金は1分あたり数セントとの報道があるが、課金単位の説明は分かれている"
   ],
   url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-  image: null,
+  image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
   content: `## 概要
 Googleは2026年12月16日、リアルタイムで会話するための新しいAIモデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Duplex 1は、聞く・見る・話すを同時にこなす同社初の「全二重(フルデュプレックス)」モデルだ。Live 1は大規模な音声アプリ向けの量産モデルで、スマートフォンのGeminiアプリにも順次搭載される。
 
@@ -228,7 +228,7 @@ Gemini Live 1は、70以上の言語に対応した量産向けの音声モデ�
     "ハーバード大のメラニー・ウッド氏は、研究所の目立つ主張の多くは「はっきりした説明を伴わない」と指摘"
   ],
   url: "https://www.science.org/content/article/breakthrough-2026",
-  image: null,
+  image: "https://images.pexels.com/photos/8533136/pexels-photo-8533136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米国の科学誌Scienceは2026年12月17日、その年で最も重要な科学の進展を選ぶ「ブレークスルー・オブ・ザ・イヤー」に、AIによる数学の変革を選んだ。大規模言語モデルが数学の大きな難問に次々と挑み、成果の主張が相次いだことを評価した。同時に、主張の正しさを人間が確かめきれなくなりつつあるという、数学界の不安も伝えている。
 
@@ -268,7 +268,7 @@ OpenAIとAnthropicは、数学の難問への挑戦を自社モデルの推論�
     "メモリを売る側の予測である点には注意が必要。HBMに加え省電力DRAMやSSDの需要拡大を見込む"
   ],
   url: "https://digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
-  image: null,
+  image: "https://img.digitimes.com/newsshow/20261218vl215_files/1_b.jpg",
   content: `## 概要
 韓国Samsung Electronicsでメモリの企画を担当するチェ・ジャンソク氏は、12月16日に韓国で開かれた「第7回AI半導体未来技術カンファレンス」で、AIの推論で使う「KVキャッシュ」向けのメモリ需要が毎年2.5倍のペースで伸びるとの予測を示した。このペースが続けば、2030年には2026年の約39倍になる。HBM(広帯域メモリ)以外のメモリにも大きな需要が生まれるとの見方だ。
 
@@ -307,7 +307,7 @@ AIの計算資源の議論はGPUとHBMに集まりがちだが、推論の規模
     "評価ではGoogleのGemini Liveに及ばないが価格で下回るとの見方。LiveKitやPipecatからも利用できる"
   ],
   url: "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
-  image: null,
+  image: "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-metafordevs.webp",
   content: `## 概要
 Metaは2026年12月17日、同社のAIアシスタント「Muse」で使っている音声モデル「Muse Realtime Voice」を、開発者向けの「Meta Model API」で公開した。開発者は自分のアプリに、リアルタイムで会話できる音声AIを組み込める。音声AIの開発基盤として使えるLiveKitやPipecatからも利用できる。
 
