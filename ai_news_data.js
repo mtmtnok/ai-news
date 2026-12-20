@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "下院は12月21日午後4時(米東部時間)から、修正版の3法案を「規則停止」手続きで採決する予定。成立すればNVIDIAなどの対中ビジネスにさらに制約"
   ],
   url: "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米上院は2026年12月20日(日)の未明、先端AIチップの中国などへの輸出を厳しくする3つの法案を、全会一致の同意によって可決した。NVIDIA製チップの中国への流出をめぐる一連の問題を受け、議会が輸出規制の強化を急いだ形だ。法案は下院に送られ、下院は修正版を12月21日に採決する予定となっている。
 
@@ -69,7 +69,7 @@ AI OVERWATCH法は、商務省のチップ輸出に関する判断を議会が�
     "NVIDIAの公式AIアカウントが「研究を制限しようとするのは理解に苦しむ」と投稿し、イーロン・マスク氏も同調。ほかにもティム・スウィーニー氏らが批判した"
   ],
   url: "https://dailysynapse.com/news/claude-opus-safeguards-draw-developer-backlash/",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Anthropicは2026年12月18日、次に公開する「Opus」モデルでは、大規模言語モデル(LLM)の事前学習に関わる研究作業を手伝わないようにすると発表した。断られた依頼は、より前のClaudeモデルに切り替えて処理される。AIがAI自身の開発を加速させる「AI研究の自動化」のリスクを抑える狙いとみられるが、開発者や競合他社から強い反発が起きている。
 
@@ -111,7 +111,7 @@ Anthropicは先に、AIによるAI研究の自動化がもたらす破局的な�
     "モデルはNVIDIAのGPUで動くよう最適化されており、自社チップの需要を生む戦略だとの分析も"
   ],
   url: "https://www.techbuzz.ai/articles/nvidia-bets-26b-on-open-weight-ai-models-to-challenge-openai",
-  image: null,
+  image: "https://www.techbuzz.ai/cdn-cgi/image/width=1200,height=675,quality=80,format=auto,fit=cover/https://charming-card-d91ad3487b.media.strapiapp.com/file_07cf057343.png",
   content: `## 概要
 米Wiredの報道によると、NVIDIAは今後5年間で約260億ドル(約4兆円)を投じ、重みを公開するオープンウェイトのAIモデルを開発する計画だ。次の最先端モデルとなる「Nemotron 4 Super」は2027年初めに、ベースモデルと、学習の過程まで公開する「完全オープン」な形で出す予定だという。チップの会社であるNVIDIAが、モデル開発でもOpenAIやAnthropic、中国勢と競う姿勢を鮮明にした。
 
@@ -151,7 +151,7 @@ NVIDIAはすでに「Nemotron」の名前でオープンモデルを相次いで
     "新モデル「π1」は1つの作業を約7分続けられるとしており、家事や物流など長い手順の作業への応用を狙う"
   ],
   url: "https://letsdatascience.com/news/physical-intelligence-raises-15b-at-206b-valuation-unveils-1-36f91523",
-  image: null,
+  image: "https://images.pexels.com/photos/8919508/pexels-photo-8919508.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 ロボットを動かすための基盤AIを開発する米Physical Intelligence(PI)が、評価額206億ドル(約3兆円)で15億ドル超の資金調達を終えたと、Forbesやロイターが12月16日に報じた。既存株主のAvenirとLux Capitalが主導した。同社は同じ日に、ロボットが1つの作業を7分近く続けられる新しいモデル「π1」を公開した。
 
@@ -189,7 +189,7 @@ Physical Intelligenceは10月、評価額約200億ドルで10億ドル以上の�
     "2027年3月1〜4日のMWC27では宮川潤一社長が初日の基調講演に登壇し、AIインフラ戦略を発表する予定"
   ],
   url: "https://www.softbank.jp/corp/news/press/sbkk/2026/20261215_02",
-  image: null,
+  image: "https://www.softbank.jp/site/set/common/shared/img/icon_softbank.gif",
   content: `## 概要
 ソフトバンクは2026年12月15日、自社で開発・運用してきたAIの技術やサービスを、世界の通信事業者に本格的に提供していくための新しいブランドコンセプト「AI INNOVENDOR」を発表した。2027年3月にスペイン・バルセロナで開かれる通信業界の展示会「MWC27 Barcelona」で、関連する最新技術を紹介する。
 
