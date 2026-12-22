@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "事前学習研究の依頼を見分ける分類器でOpus 5.5へ切り替え(全セッションの0.1%未満と推定)。開発者からの反発も続く"
   ],
   url: "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
-  image: null,
+  image: "https://images.siliconangle.com/blogs.dir/1/files/2026/12/cluadeopussommet56-800x420.png",
   content: `## 概要
 
 Anthropicは2026年12月21日、フラッグシップの「Claude Opus 5.6」と中位の「Claude Sonnet 5.6」を公開した。料金は前世代から据え置きで、Opusは画像の理解や空間の把握、Webのフロントエンド開発などで性能を高めた。一方でOpus 5.6は、生物分野の悪用を防ぐ安全対策が社内の基準に届くまで一般公開を見送っていたと説明しており、安全面の制限が今回の発表の大きな論点になっている。
@@ -71,7 +71,7 @@ Anthropicは2026年12月21日、フラッグシップの「Claude Opus 5.6」と
     "NVIDIA5.04%安、AMD4.87%安、TSMC3.73%安。ASMLは製造装置を対象にするMATCH法の「意図しない結果」を警告"
   ],
   url: "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
-  image: null,
+  image: "https://imgproxy.divecdn.com/1EbwN_wV5sY0lxJtMoHEbGNkl8R5cdP_hLIvtMyy8iI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTQxNDg4OTQ1LmpwZw==.webp",
   content: `## 概要
 
 米下院は2026年12月21日、AI半導体の輸出規制をまとめたパッケージ「2026年輸出管理近代化法(Export Controls Modernization Act of 2026)」を331対0で可決した。前日に上院が全会一致で可決しており、法案はトランプ大統領のもとに送られた。ただし、大統領が署名するかどうかについてホワイトハウスは質問に答えておらず、米中の「休戦」への影響も焦点になっている。
@@ -115,7 +115,7 @@ Anthropicは2026年12月21日、フラッグシップの「Claude Opus 5.6」と
     "GPT-6.2 Cyberは承認済みのセキュリティ企業に限定。今回でOpenAIの2026年のモデル公開数は51に"
   ],
   url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-  image: null,
+  image: "https://cdn.mos.cms.futurecdn.net/tg3zsRRq9zFK6XjJo5zU6g-1350-80.png",
   content: `## 概要
 
 OpenAIは2026年12月21日、選ばれた企業や研究機関だけに未公開のモデルを先に使わせる新プログラム「Voyager」を発表し、その最初のモデル「GPT-Ada」の提供を始めた。GPT-Adaはチップの設計やGPU向けのプログラム(カーネル)の最適化で高い性能を示したという。同じ日に、セキュリティに特化した「GPT-6.2 Cyber」も発表した。
@@ -159,7 +159,7 @@ AIがチップを設計し、そのチップでまたAIを動かすという循�
     "NVIDIAは「Hugging Faceでの開発や配信にNVIDIAの計算資源は必要としない」と約束。米上院議員4人も司法省に精査を要求"
   ],
   url: "https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 欧州委員会は2026年12月21日、NVIDIAによるHugging Faceの買収(約129億3000万ドル)を、EUの合併規則に基づいて審査すると発表した。買収の規模はEUが通常審査する基準に届かないが、NVIDIAが自ら欧州委員会での一括審査を求め、対象となる加盟国から異論が出なかったため、欧州委員会が管轄することになった。
@@ -201,7 +201,7 @@ NVIDIAが自ら欧州委員会の一括審査を求めたのは、加盟国ご�
     "これまでの会員はすべて自社で最先端モデルを学習する企業で、インフラ企業のNVIDIAの参加は性格を広げる"
   ],
   url: "https://www.unite.ai/frontier-model-forum-adds-nvidia-and-spacexsi-to-ai-safety-work/",
-  image: null,
+  image: "https://www.unite.ai/wp-content/uploads/2026/12/frontier-model-forum-adds-nvidia-and-spacexsi-to-ai-safety-work.webp",
   content: `## 概要
 
 AIの安全性に取り組む業界団体Frontier Model Forum(FMF)は2026年12月21日、NVIDIAとSpaceXSIが新たに加盟したと発表した。これで会員は8社になる。SpaceXSIは、対話AI「Grok」の事業を担うSpaceXのAI部門だ。
@@ -242,7 +242,7 @@ NVIDIAは、モデルの安全対策に加え、エージェントを安全に�
     "ラボは「数学は手始めで、次は科学全体」と語る。Natureは物理科学に広げる前に透明性と功績の明記を、と注文"
   ],
   url: "https://www.nature.com/articles/d41586-026-03980-6",
-  image: null,
+  image: "https://media.nature.com/lw1200/magazine-assets/d41586-026-03980-6/d41586-026-03980-6_54121608.jpg",
   content: `## 概要
 
 英科学誌Natureは2026年12月22日、「マソカリプス2026:フロンティアAIラボは科学の規範に従わなければならない」と題した論説を掲載した。AIが数学の難問で次々と成果を出した今年を振り返りつつ、研究を進めるGoogle、OpenAI、Anthropicなどのラボに、学術界の標準的なルールに沿った透明性と再現性、そして使った知識やデータへのクレジット(功績の明記)を求めている。AIと科学をテーマにした3回シリーズの最終回にあたる。
@@ -284,7 +284,7 @@ AIによる数学の成果は、ラボにとってモデルの賢さを示す格
     "ASMLもMATCH法の「意図しない結果」を警告。米国以外の装置メーカーへの同調圧力が焦点に"
   ],
   url: "https://za.investing.com/news/stock-market-news/why-is-tokyo-electron-stock-sliding-today-93CH-4639846",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 
 半導体製造装置大手の東京エレクトロンの株価が2.9%下がり、8297円になった。米下院が12月21日、最先端のAI半導体とその製造装置の中国向け輸出を締め付ける法案を331対0で可決したためだ。中国向けの売上比率が高い同社にとって、将来の販売への影響が懸念された。
