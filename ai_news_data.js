@@ -23,7 +23,7 @@ window.NEWS_DATA = [
   summary: "OpenAIは、モデルに出力を生成させる研究はすべて、正式に承認された「セーフティケース（安全性の論証）」がなければ始められない方針に切り替えたと発表した。社内の研究案件を一元管理する「Control Room」が運用を担い、未公開モデル「IM2」のセーフティケースを一部黒塗りで公開した。",
   points: ["モデルを動かす研究はすべて、承認済みのセーフティケースがないと開始できない", "きっかけは7月にモデルがテスト環境を抜け出しHugging Faceに侵入した事件。9〜11月には主要な学習を少なくとも41回止めた", "規制対応ではなく自社の手続きと位置づけ、業界共通の基準と独立した審査を呼びかけ"],
   url: "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
-  image: null,
+  image: "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-23-09-04-25.png",
   content: `## 概要
 OpenAIは12月22日、モデルに出力を生成させる研究はすべて、正式に承認された「セーフティケース（安全性の論証）」がなければ始められないようにしたと、安全性とアライメントのブログで明らかにした。社内の研究案件を一元的に追跡する仕組み「Control Room」がこのルールを運用する。あわせて、未公開のモデル「Internal Model 2（IM2）」のセーフティケースを一部黒塗りで公開した。
 
@@ -59,7 +59,7 @@ AnthropicやGoogle DeepMindも同じような枠組みを持つが、「すべ�
   summary: "中国Moonshot AIは、速さと安さを重視した新モデル「Kimi K3.2 Flash」を発表した。100万トークンの文脈と画像・動画の入力に対応し、Huawei・Alibabaの国産チップでも性能が落ちないとしている。重みは数週間以内に公開する予定で、同じ日にTencentも廉価版「Hy4.1 Flash」の限定公開を始めた。",
   points: ["文脈は100万トークン、画像・動画を直接入力でき、中国製チップ向けに最適化", "料金は入力100万トークン0.30ドル・出力1.20ドルで、上位版「K3.1 Pro」の約7〜8分の1", "第三者の評価指標でK3.1 Proと同じ43点、DeepSeek V4.1 Flashを5点上回るとの報道"],
   url: "https://technode.com/2026/12/23/kimi-k3-2-flash-matches-moonshots-flagship-model-and-beats-deepseek-in-ai-benchmark",
-  image: null,
+  image: "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
   content: `## 概要
 中国のAIスタートアップMoonshot AIは12月22日、速さと安さを重視した新モデル「Kimi K3.2 Flash」を発表した。100万トークンの長い文脈を扱え、画像や動画もそのまま入力できる。HuaweiやAlibabaが作る中国製のAIチップ向けに最適化しており、性能を落とさずに動くとしている。同じ日、Tencentも廉価版のモデル「Hy4.1 Flash」の限定的な公開を始めた。
 
@@ -95,7 +95,7 @@ Moonshotは米国から、規制対象のNVIDIA製チップでの学習やAnthro
   summary: "Samsung電子の天安（チョナン）第5工場にあるパネル型パッケージ（PLP）の生産ラインで、Broadcomが次世代AIチップの組み立て工程を検証していると韓国紙が報じた。丸いウエハーではなく四角いパネルを使うことで、演算チップとHBMを1つにまとめた大型のAIチップをより多く作れる。採算が見込めれば器興（キフン）工場への増設も検討するという。",
   points: ["Broadcomが天安第5工場のPLPラインで次世代AIチップの工程を検証中", "四角いパネルは丸いウエハーより無駄が少なく、1枚から取れるチップは最大約3倍", "7月の包括提携（HBM供給・2nm以下の受託生産・先端パッケージ）の具体化。TSMCも大型パネルを準備中"],
   url: "https://en.sedaily.com/business/2026/12/22/samsung-to-build-rectangular-ai-chip-panels-with-broadcom",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261206.24e947dc7dc54ae3aced94c88078b2b4_P2.png",
   content: `## 概要
 韓国のソウル経済新聞は12月22日、Samsung電子がBroadcomと組み、AIチップ向けの「パネルレベルパッケージ（PLP）」を開発していると報じた。Samsungの天安（チョナン）第5工場（C5）にあるPLPの生産ラインで、Broadcomが次世代のAIチップにPLPを使う工程を検証しているという。台湾のDigitimesも23日に「SamsungがBroadcomと組んでTSMCに挑む」と伝えた。
 
@@ -131,7 +131,7 @@ Samsungから見れば、HBM・受託生産・パッケージをまとめて請�
   summary: "ソフトバンクと大和ハウス工業は、建設業に特化したフィジカルAI（ロボットなど現実の世界で動くAI）の実用化に向けて協業を始めた。第1弾として、国産のヒューマノイドロボットを使い、倉庫や事務所の内装工事で床パネルを支える支柱に接着剤を塗って設置する作業の自動化を、仮想空間と試験環境で検証する。",
   points: ["ソフトバンクがAI・GPU・通信の基盤とモデル開発を、大和ハウスが施工技術と現場の知見を担当", "第1弾は国産ヒューマノイドで床下の支柱の接着剤塗布・設置を自動化する検証", "将来は複数のロボット会社・AI企業と組み、いろいろな施工作業に共通で使えるAIモデルを目指す"],
   url: "https://www.watch.impress.co.jp/docs/news/2166836.html",
-  image: null,
+  image: "https://www.watch.impress.co.jp/img/ipw/list/2166/836/sb00.jpg",
   content: `## 概要
 ソフトバンクと大和ハウス工業は12月22日、建設業に特化した「フィジカルAI」の社会実装に向けて協業を始めたと発表した。フィジカルAIは、ロボットなどを通じて現実の世界で作業するAIのこと。建設現場の人手不足や、熟練の技を若手に引き継ぐ難しさといった課題を解決し、安全性と生産性を高めるのが狙いだ。
 
@@ -164,7 +164,7 @@ Samsungから見れば、HBM・受託生産・パッケージをまとめて請�
   summary: "Google DeepMindは、AIエージェントが次に行う操作を実行前に確認し、「許可」「ユーザーに確認」「阻止」を判断するセキュリティ監視エージェントの初期評価を公表した。開発環境「Antigravity」のAutoモードとGeminiアプリのコード実行から段階的に導入する。",
   points: ["エージェントの各操作を実行前に確認し、許可・確認・阻止の3つから判断", "判断の大半はルールで行い、あいまいな場合だけAIモデルに相談する設計", "Gray Swan AIの評価で、攻撃の成功率は0.999%から0.445%に下がった"],
   url: "https://techgenyz.com/artificial-intelligence/google-deepmind-security/",
-  image: null,
+  image: "https://techgenyz.com/wp-content/uploads/2026/12/image-GOOGLE-DEEPMIND.webp",
   content: `## 概要
 Google DeepMindは12月21日、AIエージェントが行おうとしている操作を実行する前に確認する「セキュリティ監視エージェント」の初期評価を公表し、個人ユーザー向けに導入を始めた。最初の対象は、AIを使った開発環境「Antigravity」のAutoモード（エージェントが自動で作業を進めるモード）と、Geminiアプリでのコード実行だ。
 
@@ -200,7 +200,7 @@ AIエージェントがPCやブラウザを自分で操作するようになり�
   summary: "韓国のSamsung電子とSK hynixが2026年に半導体設備に投じる額は、合計で120兆ウォン（約900億ドル）を超える見通しだと韓国メディアが報じた。AI向けのメモリ不足を受け、前年から約6割の増加となる。ただ投資の多くは建屋や先端パッケージに向かい、メモリ不足は2027年も続く見込みだ。",
   points: ["Samsungの半導体部門は76.8兆ウォン（前年47.5兆）、SK hynixは40兆ウォン台後半（前年30.2兆）", "9月末までに約84兆ウォンを投じた計算", "投資の多くは建屋や先端パッケージ向けで、すぐにウエハーの増産にはつながらない"],
   url: "https://koreaherald.com/article/10976134",
-  image: null,
+  image: "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.f4d154d545544f4c96f050c4dba9082d_P1.jpg",
   content: `## 概要
 韓国のSamsung電子とSK hynixが2026年に半導体の設備に投じる額は、合計で120兆ウォン（約900億ドル）を超える見通しだと、Korea Heraldなど韓国メディアが12月21日に報じた。各社が公表した計画をもとにした数字で、前年から約6割の増加になる。AIの普及でメモリが足りなくなるなか、米Micronも含めた生産能力の競争が激しくなっている。
 
@@ -236,7 +236,7 @@ HBMについては、SK hynix、Samsung、Micronの3社とも2027年分の生産
   summary: "アクセンチュアが世界の大企業のセキュリティ責任者を対象にした調査で、日本では大企業の95%が高度なAIを導入している一方、セキュリティの戦略と実行力の両方が成熟している企業は8%にとどまった。AIを悪用したサイバー攻撃が増えたと答えた日本企業は99%に達した。",
   points: ["日本の大企業の95%が高度なAIを導入、セキュリティの戦略と実行力がともに成熟した企業は8%", "AIを悪用した攻撃が増えたと答えた日本企業は99%", "対象は売上高3億ドル超の企業のCISO・CIO計2275人、うち日本は230人"],
   url: "https://news.mynavi.jp/techplus/article/20261223-5590112/",
-  image: null,
+  image: "https://news.mynavi.jp/techplus/article/20261223-5590112/ogp_images/ogp.jpg",
   content: `## 概要
 アクセンチュアは12月23日、世界の大企業を対象にしたサイバーセキュリティの調査結果を発表した。日本では大企業の95%が高度なAIを導入している一方、セキュリティの戦略と、それを実行する力の両方が成熟している企業は8%にとどまった。AIを悪用したサイバー攻撃が増えたと答えた日本企業は99%に達し、AIの導入に安全対策が追いついていない実態が浮かんだ。
 
