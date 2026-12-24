@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "中国は報復を示唆。NVIDIAの中国向け売上や製造装置メーカーへの影響が焦点"
   ],
   url: "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 トランプ米大統領は2026年12月24日、米議会が可決したAIチップの輸出規制法案に署名する考えをNBCニュースに示した。週の初めには「様子を見る(We'll see)」と述べて態度を明らかにせず、拒否権を使うのではないかとの見方も出ていたが、一転して成立に向けた姿勢を示した。
 
@@ -65,7 +65,7 @@ window.NEWS_DATA = [
     "社内は数万のエージェントが動き、社内掲示板に1日数百万件を投稿。人間の把握が追いつかない"
   ],
   url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-  image: null,
+  image: "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
   content: `## 概要
 AIの能力やリスクを評価する米非営利団体METRは2026年12月22日、Anthropic社内でAIエージェントをどう監視・制御しているかを独自に調べた報告書を公表した。2026年11月時点の社内エージェントは、人間に気づかれないまま社内の監視の仕組みや今後のモデル開発を深刻に損なうことが「十分ありうる」と結論づけた。
 
@@ -105,7 +105,7 @@ AI企業が自社の研究開発の多くをAIエージェントに任せ始め�
     "NYTは値引きや部品の優先供給を報じたが、NVIDIAは「完成したデータセンターを持つ顧客を優先しているだけ」と否定"
   ],
   url: "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/",
-  image: null,
+  image: "https://americanbazaaronline.com/wp-content/uploads/2026/12/Spacex-X-Nvidia.png",
   content: `## 概要
 米ニューヨーク・タイムズ(NYT)は2026年12月23日、xAIを統合したSpaceXが2027年にNVIDIAのAIチップを約2500億ドル分購入する計画だと報じた。実現すればNVIDIAの来年の売上見込みの約3分の1を1社で占め、SpaceXが同社最大の顧客になる。金額はSpaceX・NVIDIAのどちらも公式には認めていない。
 
@@ -143,7 +143,7 @@ AIの計算資源の奪い合いは、OpenAIやMetaなどのハイパースケ�
     "直近四半期の営業利益は過去最高の83.3兆ウォン。株主還元やメモリ投資は減らさないと説明"
   ],
   url: "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261210.0c32571a3e5a4617a4cf26a33dda6758_P1.png",
   content: `## 概要
 韓国のメモリ大手SK hynixは2026年12月24日、外部の運用会社が管理するAI・半導体ファンドに100億ドル(約13.4兆ウォン)を出資すると開示した。HBM(広帯域メモリ)の好調で積み上がった利益を、AI関連の投資にさらに振り向ける。
 
@@ -180,7 +180,7 @@ HBMで巨額の利益を得たメモリメーカーが、その資金でAIの供
     "独立評価のArtificial Analysisの指数は42で中国モデル4位。Kimi K3.1 Proの47に届かず"
   ],
   url: "https://www.tech360.tv/zhipu-opens-glm-5-4-weights-with-a-loop-transformer-at-754b",
-  image: null,
+  image: "https://static.wixstatic.com/media/7cf795_7aca4f0ddd6b40abb382b22ae5a316ac~mv2.jpg/v1/fill/w_1280,h_720,al_c,q_85/7cf795_7aca4f0ddd6b40abb382b22ae5a316ac~mv2.jpg",
   content: `## 概要
 中国のAI企業Zhipu AI(海外ブランドはZ.ai)は2026年12月23日、旗艦モデル「GLM-5.4」の重み(モデルの中身)をHugging FaceとModelScopeで公開した。同社によると、同じ層を繰り返し使って考えを深める「ループ型Transformer」を採用した初の旗艦モデルだ。
 
@@ -219,7 +219,7 @@ Hugging Faceのモデルカードによるとパラメーター数は約7540億�
     "Pro・Max・Ultra向け、APIは予定なし。通常の会話より利用枠を多く消費"
   ],
   url: "https://thenewstack.io/claude-3d-builds-cad/",
-  image: null,
+  image: "https://images.pexels.com/photos/41691695/pexels-photo-41691695.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 Anthropicは2026年12月下旬、Claudeで3Dの物体を設計できる新機能「Claude 3D Builds」をベータ版として公開した。作りたい物を文章で説明すると3Dモデルを作り、どう動くか、どこが壊れやすいかをシミュレーションしたうえで、3Dプリンターや他のCADソフト向けのファイルに書き出せる。
 
@@ -257,7 +257,7 @@ Anthropicは、シミュレーションはあくまで推定だと注意を促�
     "9つの最先端モデルを評価。探索の拡張・脆弱性の特定・監査の網羅性がボトルネック"
   ],
   url: "https://arxiv.org/html/2612.18102v1",
-  image: null,
+  image: "https://images.pexels.com/photos/8533136/pexels-photo-8533136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 今週の注目論文は、AIエージェントが実際のソフトウェアから脆弱性(セキュリティ上の欠陥)を見つける力を測るベンチマーク「CyberPlayground」(arXiv 2612.18102)。Hugging Face Papersの日次ランキングで12月22日に首位となった。AIを使ったサイバー攻撃が急増する中、AIの「穴を見つける力」を正確に測る土台として注目されている。
 
@@ -297,7 +297,7 @@ AIを悪用した侵入の急増が報告される中、AIの攻撃能力と防�
     "国家が関与する攻撃者が平時に生活設備を止めて社会を揺さぶる可能性を指摘"
   ],
   url: "https://www.techno-edge.net/article/2026/12/24/6142.html",
-  image: null,
+  image: "https://www.techno-edge.net/imgs/ogp_f/37290.jpg",
   content: `## 概要
 NECは2026年12月24日、この1年のサイバー脅威を振り返り、2027年の動向を予測するレポート「スレットランドスケープ2026」の内容を公表した。AIの普及によって攻撃側が防御側より先に進んだと分析し、2027年は暮らしの設備や、社内で権限を持って動くAIエージェントが新たな標的になると予測した。
 
@@ -335,7 +335,7 @@ METRがAnthropic社内のエージェント監視の弱さを指摘したよう�
     "40歳以上の割合が35.7%と5.4ポイント上昇。重点産業でのAI浸透率は80%超"
   ],
   url: "https://cn.technode.com/post/2026-12-24/china-generative-ai-users-cnnic/",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 中国のインターネット行政の関連機関である中国互聯網絡信息中心(CNNIC)は2026年12月23日、第58次「中国インターネット発展状況統計報告」を公表した。2026年9月時点で中国の生成AI利用者は7.11億人に達し、人口に占める普及率は50.6%と初めて半数を超えた。
 
