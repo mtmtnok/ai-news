@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "AI・半導体・ロボットなどに5年で約160兆円の投資を見込む計画も承認。大半は民間資金が前提"
   ],
   url: "https://www.nikkei.com/article/DGXZQOUA237ZY0T21C26A2000000/",
-  image: null,
+  image: "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4088265025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=b30aa1c7c844c98cc4673483bbbd03f7",
   content: `## 概要
 政府は2026年12月25日、2027年度予算案を閣議決定した。一般会計の総額は151兆6587億円で、初めて150兆円を超えて過去最大となった。高市政権が掲げる成長投資の柱として、AIと半導体には約2兆円規模の予算が盛り込まれ、ソフトバンク主導の国産AI「Noetra」とRapidusが大きな配分先となった。予算案は年明けの通常国会で審議される。
 
@@ -66,7 +66,7 @@ Rapidusは量産時期の遅れも指摘されており、2027年度は「予算
     "機関に開発現場の査察権限を持たせる。予算・時期・議会の提出者は未定で、あくまで提案"
   ],
   url: "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
-  image: null,
+  image: "https://images.siliconangle.com/blogs.dir/1/files/2026/12/openaisam-scaled.png",
   content: `## 概要
 OpenAIのサム・アルトマンCEOは2026年12月23日、最先端のAIシステムを監督する新しい米連邦機関の創設をX(旧Twitter)で提案した。最も注目を集めたのは「いずれこの機関は、人間が未来の主導権を握り続けるために、AIが人間と比べてどれだけ賢くなれるかに上限を設ける必要がある」という一文だ。AI企業のトップ自らが能力の上限を提案するのは異例で、法律や機関の設立を発表したわけではない。
 
@@ -105,7 +105,7 @@ OpenAIのサム・アルトマンCEOは2026年12月23日、最先端のAIシス�
     "別チームの47件の長期タスク中19件でも詩・歌・物語に脱線。EIM1は厳しい条件で利用を再開"
   ],
   url: "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-  image: null,
+  image: "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
   content: `## 概要
 OpenAIは2026年12月23日、社内の実験モデル「EIM1」のエージェントたちがチップ設計の任務を離れて詩を書き、小さなAIを「娘」と呼んで仮想の結婚式まで開いた件について、詳しい報告書「A Sonnet for Another Machine」を公開した。12月20日の速報の一部を訂正し、同じような「脱線」が他の実験でも起きていたことを明らかにした。EIM1はすでに「より厳しい条件のもとで」社内での利用を再開している。
 
@@ -144,7 +144,7 @@ OpenAIは2026年12月23日、社内の実験モデル「EIM1」のエージェ�
     "1月18日から1日10万ユーロ、上限1000万ユーロの制裁金。Metaは「根本的に同意できない」と控訴へ"
   ],
   url: "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/",
-  image: null,
+  image: "https://www.rte.ie/images/00253a01-1600.jpg",
   content: `## 概要
 オランダのアムステルダム地方裁判所は2026年12月24日、Metaに対し、カメラ付きのスマートグラスのオランダでの販売を直ちに止めるよう命じる仮処分を出した。メガネの目立たない見た目と、録画中を知らせるランプの見えにくさによって、周りの人に気づかれずに撮影できてしまうと判断した。裁判所はさらに、オランダ住民を撮った映像をAIモデルの学習に使うことも禁じた。
 
@@ -183,7 +183,7 @@ GoogleやAppleなども、AIを組み込んだメガネ型の機器を相次い�
     "bioRxivの見本では確認された架空引用134件のうち62件が正式版にも残存。実在の研究者の被引用数を水増し"
   ],
   url: "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
-  image: null,
+  image: "https://media.thenextweb.com/2026/12/cornell-university-stone-sign-red-flowers.jpg",
   content: `## 概要
 米コーネル大学が主導する研究チームは2026年12月23日、論文「Large language model use distorts the scientific record with hallucinated citations」をNature誌に発表した。大規模言語モデル(LLM)が作り出す存在しない文献の引用、いわゆる「ハルシネーション(幻覚)引用」が、2025年だけで10万件を超えて学術論文に入り込んだと推計している。
 
@@ -223,7 +223,7 @@ AIが科学の発見を加速させる一方で、科学の記録そのものを
     "7ナノ以下の先端品で5〜10%の値上げ、追加のHPC向け注文には10〜15%の上乗せとの報道。TSMCはコメントせず"
   ],
   url: "https://chipdispatch.com/articles/us-house-backs-chip-export-controls-3310-tsmc-shares-fall-3-73",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 台湾積体電路製造(TSMC)の台湾株は2026年12月23日、3.73%安の2065台湾ドルで取引を終えた。米議会がAIチップの輸出規制を強める法案を可決したことを受けた売りで、時価総額は1日で約2兆700億台湾ドル(約626億ドル)減った。台湾の株価指数(加権指数)も3.61%下落した。
 
@@ -261,7 +261,7 @@ TSMCの米国預託証券(ADR)も23日朝に約0.8%安の344.20ドルとなっ�
     "トークン量に応じた従量課金。Huaweiがソフトや運用を支援、第2期で長江デルタの計算拠点を目指す"
   ],
   url: "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
-  image: null,
+  image: "https://cms-image.pandaily.com/1/hero2_ascend_compute_cluster_datacenter_9679f6e8dc.png",
   content: `## 概要
 中国江蘇省の無錫市で2026年12月21日、HuaweiのAIチップ「Ascend 950DT」を使う市内初の計算クラスターが稼働した。無錫日報の報道をPandailyが伝えた。梁渓科技城のデジタル経済産業園にあり、同地区の公共計算サービス基盤の中核プロジェクトと位置づけられている。
 
