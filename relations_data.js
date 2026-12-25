@@ -17,7 +17,7 @@
 //   person:  type="talent" のみ。移籍した人物名（人材は人物単位で1エッジ。同じ企業ペアの複数エッジ可）
 //   source:  出典URL（全エッジ必須）。古い関係も履歴として残す（削除しない）。
 window.RELATIONS = {
-  updated: "2026-12-19",
+  updated: "2026-12-26",
   nodes: [
     // AIラボ
     { id: "openai",       label: "OpenAI",       sector: "lab" },
@@ -187,6 +187,9 @@ window.RELATIONS = {
     { id: "wolfspeed",    label: "Wolfspeed",     sector: "semi", sub: "fab" },
     { id: "macquarietech", label: "Macquarie Technology", sector: "cloud" },
     { id: "nri",          label: "野村総合研究所", sector: "app", jp: true },
+    { id: "hyaico",       label: "Hyaico",       sector: "invest" },
+    { id: "physicalintelligence", label: "Physical Intelligence", sector: "app" },
+    { id: "metr",         label: "METR",         sector: "lab" },
   ],
   edges: [
     // ── 出資・資金調達 (invest) ──
@@ -287,9 +290,9 @@ window.RELATIONS = {
     { from: "honda", to: "noetra", type: "invest", threads: ["japan"], amount: null,
       label: "中核4社の一角としてNoetraに出資。フィジカルAI（ロボット・自動運転）の実需側", date: "2026-07",
       source: "https://response.jp/article/2026/07/17/414143.html" },
-    { from: "meti", to: "noetra", type: "invest", threads: ["japan"], amount: 65,
-      label: "初年度3,873億円・5年で最大約1兆円（約65億ドル相当）を支援", date: "2026-07",
-      source: "https://response.jp/article/2026/07/17/414143.html" },
+    { from: "meti", to: "noetra", type: "invest", threads: ["japan", "compute"], amount: 83, status: "reported",
+      label: "初年度3,873億円に続き、12/25閣議決定の2027年度予算案に8,577億円(2倍超)を計上と報道。2年で約1.2兆円(約83億ドル)、Vera Rubin約2.75万基の計算拠点も", date: "2026-12",
+      source: "https://www.nikkei.com/article/DGXZQOUA237ZY0T21C26A2000000/" },
     { from: "meti", to: "micron", type: "invest", threads: ["japan", "semi"], amount: 35,
       label: "広島工場拡張に最大5,360億円（約35億ドル相当）を助成（生産能力5,000億＋R&D 360億）", date: "2026-07",
       source: "https://jp.micron.com/about/press/news/micron-breaks-ground-on-hiroshima-cleanroom-to-support-advanced-memory-for-ai" },
@@ -329,9 +332,9 @@ window.RELATIONS = {
     { from: "nvidia", to: "cloverleaf", type: "invest", threads: ["compute"], amount: null,
       label: "7GW超の用地を持つ電力・データセンター開発企業に出資し、AI工場建設に向けた戦略的提携を締結", date: "2026-08",
       source: "https://www.prnewswire.com/news-releases/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development-302857329.html" },
-    { from: "meti", to: "rapidus", type: "invest", threads: ["japan", "semi"], amount: 10, status: "reported",
-      label: "2027年度概算要求に1,500億円の追加出資を計上する方向で検討。2nm量産へ支援継続", date: "2026-08",
-      source: "https://www.bloomberg.com/jp/news/articles/2026-08-21/TK42LAT96OSG00" },
+    { from: "meti", to: "rapidus", type: "invest", threads: ["japan", "semi"], amount: 23, status: "reported",
+      label: "12/25閣議決定の2027年度予算案で2nm量産の研究開発などに3,525億円(約23億ドル)と報道。1,500億円の出資と5,500億円の政府保証枠も要求", date: "2026-12",
+      source: "https://www.nikkei.com/article/DGXZQOUA237ZY0T21C26A2000000/" },
     { from: "nvidia", to: "mediatek", type: "invest", threads: ["semi", "compute"], amount: 35,
       label: "「NVLink Fusion」採用と引き換えに35億ドルを出資。米国外への直接投資として過去最大規模", date: "2026-09",
       source: "https://www.servethehome.com/nvidia-mediatek-nvlink-fusion-investment" },
@@ -580,8 +583,8 @@ window.RELATIONS = {
       label: "2026年6月に月額1.5億ドル規模のコンピュート契約を締結（Nebius契約に先行）", date: "2026-06",
       source: "https://techcrunch.com/2026/07/14/reflection-inks-1b-compute-deal-with-nebius/" },
     { from: "nvidia", to: "spacex", type: "partner", threads: ["compute"], flow: "計算資源",
-      label: "SpaceXの計算インフラをNVIDIA製GPUへ一本化(26年8月表明)。12月には共同設計した宇宙データセンター向けAIサーバー「Kyber Galaxy」を発表、2027年から打ち上げ", date: "2026-12",
-      source: "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html" },
+      label: "SpaceXの計算インフラをNVIDIA製GPUへ一本化(26年8月表明)し、宇宙データセンター向けAIサーバー「Kyber Galaxy」も共同設計。12月には2027年にNVIDIA製チップを約2500億ドル購入する計画とNYTが報道、NVIDIAの来年の売上の約3分の1で最大の顧客に", date: "2026-12",
+      source: "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/" },
     { from: "nvidia", to: "sktelecom", type: "partner", threads: ["compute", "semi"], flow: "計算資源",
       label: "韓国国内に2GW級「AIクラウド」を構築。SK hynix製HBM4搭載のVera Rubinを2027年稼働へ、提携規模5,000億ドル超", date: "2026-07",
       source: "https://nvidianews.nvidia.com/news/sk-group-and-nvidia-expand-strategic-partnership-across-ai-factories-and-next-generation-memory" },
@@ -639,8 +642,8 @@ window.RELATIONS = {
       label: "80〜100億ドルでの買収交渉が26/6に報じられたが、Tenstorrentは買収関心を退け15億ドルのシリーズE（評価額62億ドル）で独立路線へ", date: "2026-10",
       source: "https://tenstorrent.com/en/newsroom/tenstorrent-announces-series-e" },
     { from: "nvidia", to: "huggingface", type: "ma", threads: ["labs", "talent"],
-      label: "オープンソースAIハブを129億3000万ドルで買収（26/9合意、2027年上期完了予定）。26/10に米司法省が「AIの基盤的な流通拠点」の掌握を懸念して精査とロイター報道", date: "2026-10",
-      source: "https://www.investing.com/news/stock-market-news/nvidia-faces-doj-antitrust-scrutiny-over-129b-hugging-face-deal-reuters-says-4980539" },
+      label: "オープンソースAIハブを129億3000万ドルで買収（26/9合意、2027年上期完了予定）。米司法省が精査、12月には欧州委員会がNVIDIAの要請でEUとして一括審査へ。NVIDIAは「HFの利用にNVIDIAのGPUは必須にしない」と約束", date: "2026-12",
+      source: "https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face" },
     { from: "alephalpha", to: "cohere", type: "ma", threads: ["labs"], status: "reported",
       label: "正式な合併契約を締結。評価額200億ドル規模、「大西洋横断の主権AI」を掲げベルリン・トロント両本社体制へ。規制当局の最終承認待ちで2026年内完了を見込む", date: "2026-09",
       source: "https://betakit.com/cohere-reaches-terms-with-german-peer-aleph-alpha-to-take-on-ai-giants/" },
@@ -891,6 +894,18 @@ window.RELATIONS = {
       source: "https://www.nri.com/jp/news/info/20261215_1.html" },
     { from: "anthropic", to: "nri", type: "partner", threads: ["japan"], flow: "販売",
       label: "Claudeの国内販売代理店(NEC・クラスメソッドなど5社の1社)に。円建て請求と日本語サポートで提供", date: "2026-12",
-      source: "https://www.nri.com/jp/news/info/20261215_1.html" }
+      source: "https://www.nri.com/jp/news/info/20261215_1.html" },
+    { from: "skhynix", to: "hyaico", type: "invest", threads: ["semi"], amount: 100,
+      label: "外部のAI・半導体ファンドに100億ドル(約13.4兆ウォン)を2027年に四半期ごとに出資へ。米投資会社Hyaicoと合わせ最大200億ドル規模", date: "2026-12",
+      source: "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund" },
+    { from: "samsung", to: "broadcom", type: "partner", threads: ["semi"], flow: "技術", status: "reported",
+      label: "AIチップ向けの四角い「パネル型」パッケージを共同開発。天安の工場でBroadcomが次世代品を検証、TSMCの先端パッケージに対抗", date: "2026-12",
+      source: "https://en.sedaily.com/business/2026/12/22/samsung-to-build-rectangular-ai-chip-panels-with-broadcom" },
+    { from: "luxcapital", to: "physicalintelligence", type: "invest", threads: ["labs"], amount: 15, status: "reported",
+      label: "ロボット向けAIのPhysical Intelligenceが15億ドル超を調達し評価額206億ドル(Avenirと共同主導)。新モデル「π1」も公開", date: "2026-12",
+      source: "https://letsdatascience.com/news/physical-intelligence-raises-15b-at-206b-valuation-unveils-1-36f91523" },
+    { from: "google", to: "metr", type: "talent", threads: ["talent"], person: "Neel Nanda",
+      label: "Google DeepMindの解釈可能性チームを率いたNeel Nanda氏が辞任し評価団体METRへ。「AIのチェルノブイリ」を警告しAIの減速を訴え", date: "2026-12",
+      source: "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/" }
   ]
 };
