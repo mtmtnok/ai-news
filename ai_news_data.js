@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "Samsungの量産開始は2027年3月ごろの見通し。Micronは2027年分がすでに完売とされ、HBMの3社競争が一段と激しく"
   ],
   url: "https://en.sedaily.com/business/2026/12/27/sk-hynix-lifts-hbm-output-up-to-50-percent-with-early-8",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261210.0c32571a3e5a4617a4cf26a33dda6758_P1.png",
   content: `## 概要
 韓国のSK hynixは2026年12月26〜27日、次世代の広帯域メモリ「HBM4E」のうち、DRAMを8層重ねた容量32GBの製品の開発を終え、予定より早く量産を始めたと発表した。最初の製品は顧客の品質認証(クオリフィケーション)向けに出荷される。韓国メディアは、NVIDIAの次世代GPU「Vera Rubin Ultra」向けと報じている。
 
@@ -67,7 +67,7 @@ SK hynixは「まず作りやすい8層で量を確保する」という現実�
     "重みはFP8形式で約567GB、動かすにはH200/B200級のGPU8枚が目安。公式APIは未対応で自前で動かす必要"
   ],
   url: "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-  image: null,
+  image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
   content: `## 概要
 中国のフィンテック大手Ant Group(アント・グループ)のAI研究部門inclusionAIは2026年12月25日、新しい大規模言語モデル「Ling-3.3-flash」の重み(パラメーター)をHugging FaceとModelScopeで公開した。総パラメーターは5600億、1回の処理で実際に動くのは250億の「MoE(専門家混合)」型で、100万トークンの長い文脈を扱える。ライセンスは商用利用もしやすいMITとされる。
 
@@ -145,7 +145,7 @@ AIエージェントが実際の仕事をこなすうえで、最大の壁の一
     "AIの事故を報告し合う枠組みも2027年初めに開始予定。ただし罰則はなく「自分の宿題を自分で採点している」との批判も"
   ],
   url: "https://letsdatascience.com/news/frontier-model-forum-retains-counsel-at-trump-administration-d0f0c313",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米テクノロジー専門メディアThe Informationは2026年12月24日、AIの安全性に取り組む業界団体「Frontier Model Forum(FMF)」が、トランプ政権の要請を受けて米大手法律事務所Simpson Thacher & Bartlettを外部顧問に起用したと報じた。9月に8社が署名したホワイトハウスとの自主的なAI安全誓約について、各社の履行を調整する役割を担うという。同メディアはFMFを「事実上の安全規制機関(quasi safety regulator)」と表現している。
 
@@ -184,7 +184,7 @@ FMFはこのほか、AIによる事故やトラブルを各社で報告・共有
     "白金を金・パラジウム・ロジウムに置き換えた関連物質3種でも超伝導を確認。ただし1物質の結果で、平均的な誤差ではない点に注意"
   ],
   url: "https://news.cornell.edu/node/334068",
-  image: null,
+  image: "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/2026_1507_aipredictedsupercon_final_n.jpg?itok=VJ5dMwgO",
   content: `## 概要
 米コーネル大学が中心となる研究チームは2026年12月16日、機械学習モデルを使って新しい超伝導物質を「作る前に」予測し、実際に合成して確かめることに成功したと、学術誌Nature Materialsに発表した。モデルが予測した白金・鉛・ビスマスの化合物「PtPb3Bi」の超伝導転移温度は2.93K(ケルビン)で、プリンストン大学が合成した結晶の実測値は2.98K。差はわずか約0.05Kだった。
 
@@ -224,7 +224,7 @@ FMFはこのほか、AIによる事故やトラブルを各社で報告・共有
     "AIを活用する中小企業は約3割、従業員100人以下では生成AI導入が約2割にとどまる。12月7日の「AX社会実装加速化プラン」に基づく"
   ],
   url: "https://www.meti.go.jp/press/2026/12/20261225005.html",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 経済産業省と中小企業庁は2026年12月25日、中小企業・小規模事業者が生成AIを導入・活用する「AX(AIトランスフォーメーション)」を後押しするため、「中小企業AX実装ガイドライン」と別添の「業種別AXスタートガイド」を意見募集版として公表した。正式版の前の案の段階で、広く意見を募ったうえで内容を固める。
 
@@ -264,7 +264,7 @@ FMFはこのほか、AIによる事故やトラブルを各社で報告・共有
     "APIとオンラインデモを公開済みで、重みは後日公開予定。音声で話しながらCodexやClaude Codeと連携できるとの紹介も"
   ],
   url: "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent",
-  image: null,
+  image: "https://cms-image.pandaily.com/1/hero3_minicpm_o_55_full_duplex_agent_1824c12881.png",
   content: `## 概要
 中国のAIスタートアップ面壁智能(ModelBest)は2026年12月23日、映像を見て、音声を聞き、話すことを同時にこなす「全二重」のマルチモーダルAIモデル「MiniCPM-o 5.5」を発表した。同社が清華大学系の研究者と運営するオープンソースプロジェクトOpenBMBの最新版で、APIとオンラインデモを公開した。モデルの重みは後日公開するとしている。
 
