@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "約1.25兆ドルの評価額でのIPOに多くの投資家が慎重。計算資源を供給するOracle・CoreWeave・Nebiusの株価も時間外で下落"
   ],
   url: "https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
-  image: null,
+  image: "https://images.pexels.com/photos/8919508/pexels-photo-8919508.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 英フィナンシャル・タイムズ(FT)は2026年12月28日、OpenAIの10〜12月期(第4四半期)の業績が社内で立てた目標に届かず、直近の四半期に約135億ドルの現金を使ったと報じた。関係者の話として伝えたもので、OpenAIは公式に確認していない。2027年前半の株式上場(IPO)を目指す同社にとって、成長の勢いに疑問符が付く内容となった。
 
@@ -67,7 +67,7 @@ OpenAIは2026年6月に非公開でIPOの申請を済ませ、2027年前半の�
     "本文は未公表。「重点AI」の定義や罰則の中身は不明で、成立までには複数回の審議と意見募集が見込まれる"
   ],
   url: "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 中国の国会にあたる全国人民代表大会(全人代)の常務委員会は2026年12月28日、AIを対象とする初の包括的な法律「人工知能法」の草案を初めて審議した。新華社が伝えた。これまで中国は生成AIやアルゴリズム、ディープフェイクなど分野ごとの規則でAIを管理してきたが、それらを束ねる基本法をつくる動きが正式に始まった。
 
@@ -105,7 +105,7 @@ OpenAIは2026年6月に非公開でIPOの申請を済ませ、2027年前半の�
     "耐量子暗号への移行や暗号ライブラリの利用、教育目的の学習は引き続き可能。一部の正当な依頼が断られる可能性はGoogleも認める"
   ],
   url: "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-  image: null,
+  image: "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
   content: `## 概要
 Googleは2026年12月27日、最新のAIモデル「Gemini 4 Carbon」と「Gemini 4 Neon」に、インターネットなどで広く使われている暗号を破る目的での利用を防ぐ安全対策(ガードレール)を導入し始めたと明らかにした。12月にはOpenAIとAnthropicが「未公開モデルが暗号の数学的な弱点を見つけた」と共同で発表し、Anthropicも利用規約で同様の使い方を禁止しており、Googleもこれに続いた形だ。
 
@@ -145,7 +145,7 @@ AIの数学的な能力が、インターネットの安全を支える暗号を
     "MicronはHBMをDUV露光だけで作るため、SK hynixやSamsungよりEUVの使用が少ない"
   ],
   url: "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-  image: null,
+  image: "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
   content: `## 概要
 AIの動向を分析する研究機関Epoch AIは、NVIDIAの主力AIチップの生産に、世界のEUV(極端紫外線)露光装置の能力のうち6〜9%が使われているとの推計を公表した。2023年の約1%から大きく増え、2027年4〜6月期には約8.66%に達する見通しだという。注目されるのは、その半分以上がGPU本体ではなく、GPUの隣に積むHBMメモリの製造に使われている点だ。
 
@@ -184,7 +184,7 @@ AIチップの生産を左右するのは、もはやTSMCの先端ロジック�
     "OpenHandsはGitHubスター9.5万超・6000万ダウンロード超。オープンソースは継続し、同意した利用者に100ドル分のクレジットと引き換えに利用データを学習に提供してもらう"
   ],
   url: "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data",
-  image: null,
+  image: "https://media.thenextweb.com/2026/12/micro1-openhands-logos-dark-starry-background.jpg",
   content: `## 概要
 AIの学習データを提供する米スタートアップmicro1は2026年12月21日、オープンソースのAIコーディングエージェント基盤「OpenHands」を買収することで合意したと発表した。取引額は人材の引き留め費用を含めて1億ドルを超え、主に株式で支払われる。AIラボ向けに「実際の仕事でエージェントがどう動いたか」というデータを集めることが狙いとみられる。
 
@@ -223,7 +223,7 @@ AIラボの間では、コーディングエージェントを鍛えるための
     "MJSは社内でもClaudeの全社導入やAI駆動開発への組織再編を進めていると報じられている"
   ],
   url: "https://www.zaikei.co.jp/article/20261228/884639.html",
-  image: null,
+  image: "https://www.zaikei.co.jp/images/zaikei_og_image.jpg",
   content: `## 概要
 会計ソフト大手のミロク情報サービス(MJS、東証プライム9928)は2026年12月25日、中小企業や会計事務所が生成AIを組織の業務に根付かせるための「伴走支援サービス」を12月から始めると発表した。ツールを配るだけでなく、使い方の定着までを継続的に手伝うサービスで、国内の中小企業で目立つ「AIを入れても業務が変わらない」という課題に応える。
 
