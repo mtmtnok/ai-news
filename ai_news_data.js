@@ -26,7 +26,7 @@ window.NEWS_DATA = [
     "Googleは「自社や他のAI企業のモデルのコードを盗む・蒸留する試みが多数ある」と指摘。12月27日には仏Mistralもテスト環境への侵入を公表"
   ],
   url: "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-  image: null,
+  image: "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
   content: `## 概要
 Googleは2026年12月29日、クリスマス休暇中の12月24日と25日に、何者かが社員の認証情報を使ってテスト用のクラウド環境に侵入し、最新モデル「Gemini 4」シリーズのうち「Hydrogen」と「Carbon」の2モデルのコードを持ち出したと公表した。ブログで明らかにしたほか、親会社Alphabetも規制当局向けの書類で開示した。最先端のAIモデルそのものに関わる情報が大手ラボから盗まれたと公式に認めた例として、大きな注目を集めている。
 
@@ -66,7 +66,7 @@ Googleは声明で、自社や他のAI企業に対して、モデルのコード
     "Samsungは「zHBM」、Micronは「vHBM」の名で同様の技術を開発しており、HBMの次をめぐる競争が始まっている"
   ],
   url: "https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
-  image: null,
+  image: "https://img.digitimes.com/newsshow/20261229vl206_files/2_b.jpg",
   content: `## 概要
 韓国経済新聞の報道として台湾DigiTimesなどが12月29日に伝えたところによると、SK hynixはGPUなどの計算用チップの上にDRAMを直接積み重ねる次世代メモリ「sHBM」の試作品を2027年に公開する計画だ。現在のHBM(広帯域メモリ)はチップの横にメモリを並べる方式で、上に直接積むことで、やりとりできるデータの量を大きく増やすことを狙う。SK hynixは公式には仕様や時期を明らかにしていない。
 
@@ -106,7 +106,7 @@ AIの性能を左右しているのは、計算そのものよりもメモリと
     "「人類の知識を吸収しながら他社の利用を制限するのは二重基準」との批判。制限を導入した企業の数は報道により2〜7社程度とばらつく"
   ],
   url: "https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses",
-  image: null,
+  image: "https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261227.f9cd1bbbe29c4c3b9b4338c2d840cb38_P1.jpg",
   content: `## 概要
 中国のAI企業の間で、Anthropicに自社のAIモデルやコードを使わせないライセンス(利用条件)を採用する動きが広がっている。韓国ソウル経済新聞などが12月28日に報じた。Anthropicが次の「Opus」モデルで、AIの事前学習などの研究への協力を断ると表明したことへの対抗措置とみられる。
 
@@ -146,7 +146,7 @@ AIの性能を左右しているのは、計算そのものよりもメモリと
     "顧客の分散で、Googleなどに強いSamsungがHBM出荷量でSK hynixを抜く可能性。調査会社Omdiaも2027年に43%への低下を予測"
   ],
   url: "https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
-  image: null,
+  image: "https://img.digitimes.com/newsshow/20261228vl224_files/2_2b.jpg",
   content: `## 概要
 台湾の業界紙DigiTimesは12月28日、AI向けの高速メモリ「HBM」の需要に占めるNVIDIAのシェアが、2027年には5割を下回る見通しだと報じた。GoogleのTPUをはじめ、NVIDIA以外の企業が自社で開発するAIチップ向けにHBMの購入を急速に増やしているためだ。これにより、HBMの出荷量でSamsungがSK hynixを上回る可能性もあるとしている。
 
@@ -186,7 +186,7 @@ NVIDIAのシェア低下は、NVIDIAの需要が減るということではな�
     "2027年3月に事業者を決めてガバメントクラウドへ配備し、4月から源内で利用開始の計画。前回の公募には15件の応募があった"
   ],
   url: "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
-  image: null,
+  image: "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
   content: `## 概要
 デジタル庁は2026年12月28日、政府職員向けの生成AI環境「ガバメントAI 源内」で2027年度に使う国産の基盤モデル(大規模言語モデルなど)について、使用権を購入するための公募を始めた。件名には「AIソブリンティ確保のため」とあり、海外のAIに頼りすぎず、国内で開発されたモデルを行政で使えるようにする狙いがある。公募期間は2027年1月27日17時まで。
 
@@ -226,7 +226,7 @@ NVIDIAのシェア低下は、NVIDIAの需要が減るということではな�
     "TencentはWorkBuddy、AlibabaはQwenに関連製品を集約するなど、エージェントを主力製品に組み込む方向へ"
   ],
   url: "https://eu.36kr.com/en/p/4126520917091072",
-  image: null,
+  image: "https://img.36krcdn.com/hsossms/20261225/v2_0c778f1cc21e46d7b4b2b59dbf07ab8d@1743780481@ai_oswg959590oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
   content: `## 概要
 中国メディア36Krは12月下旬、中国のIT大手4社(Baidu・Tencent・Alibaba・ByteDance)が、誰でもAIエージェントを作って公開できる単独の開発プラットフォームを相次いで見直していると報じた。プラットフォームの閉鎖、チームの統合、それまで独立していた製品の主力事業への組み込みなどが進んでいる。エージェントへの投資は続けるものの、単独の場として育てる戦略からは手を引きつつある。
 
