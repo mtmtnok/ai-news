@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "チップの売り手が買い手に代金を貸す「ベンダー融資」がAIインフラで広がる。以前の報道では貸し手はNVIDIAとされていた"
   ],
   url: "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
-  image: null,
+  image: "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Oracle-logo-2-121526-1200x630.jpg",
   content: `## 概要
 米IT専門メディアのThe Informationは2026年12月29〜30日、米Oracleが半導体大手Broadcomから最大157億ドルを借り、OpenAIがBroadcomと共同開発した推論用チップ「Jalapeño」を購入する計画だと報じた。Oracleがチップを保有し、OpenAIに貸し出す形になるという。両社の決算書類には、相手の名前を伏せた同じ額の融資契約が記載されている。
 
@@ -67,7 +67,7 @@ Jalapeñoは、OpenAIがBroadcomと組んで開発した初の自社推論チッ
     "2027年は「AI工場」と供給のボトルネックに限られた資源を集中。先端の製造工程・基幹装置・材料の供給不足が長く続くと警告し、SMICの見方と一致"
   ],
   url: "https://www.huawei.com/en/special-release/new-year-message-2027",
-  image: null,
+  image: "https://www-file.huawei.com/dam/asset/view/new-year-message-2027-12x6.jpg",
   content: `## 概要
 中国の通信機器大手Huaweiの輪番会長、徐直軍(Eric Xu)氏は2026年12月30日に公表した2027年の新年メッセージで、2026年の売上が初めて1兆元(約1500億ドル)を超える見通しだと明らかにした。AIチップ「Ascend」の出荷は今年100万個を超えたという。2027年はAIの計算基盤に一段と力を入れる方針を示した。
 
@@ -106,7 +106,7 @@ Huaweiは2027年に次世代チップ「Ascend 960DT」を第1四半期に、「
     "ワン氏は「昨夏の非公開イベントでの言葉遣いは完全に愚かで間違っていた」と謝罪。挑発的なシナリオを考えるよう求められた場で、文脈から切り取られたとも説明し、Greenoaks創業者も同調"
   ],
   url: "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/",
-  image: null,
+  image: "https://fortune.com/img-assets/wp-content/uploads/2026/10/GettyImages-2296214013.jpg?resize=1200,600",
   content: `## 概要
 Metaの最高AI責任者(CAIO)で「Meta Superintelligence Labs」を率いるアレクサンダー・ワン氏が、非公開の講演で人間を「とても愚か」と呼んだ録音が流出した。米ニューヨーク・タイムズが45分の音声を入手して報じ、ワン氏は2026年12月29日にXで謝罪した。AI企業の幹部が人間の仕事やAIの将来について、公の場と内輪で違う話をしているのではないかとの批判が強まっている。
 
@@ -145,7 +145,7 @@ Metaは巨額の報酬で研究者を集め、ワン氏を中心に超知能の�
     "使うデータの種類や、すでに学習に使っているかは明らかにしていない。データの開示・削除の請求は引き続き可能"
   ],
   url: "https://www.neowin.net/news/playstation-policy-change-lets-sony-train-ai-on-your-data-with-no-opt-out/",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 ソニー・インタラクティブエンタテインメントがゲーム機PlayStationのプライバシーポリシーを改定し、利用者の個人データをAIや機械学習モデルの学習に使えると明記したことが、2026年12月下旬に海外メディアの報道で広まった。新ポリシーは9月29日に施行されていたが、利用者への通知メールは12月下旬に届いた。AIの学習への利用だけを拒否する設定は用意されていない。
 
