@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "Teslaは長期契約に署名したとマスク氏。Anthropicはロイターのコメント要請に応じておらず、Anthropicが監査権を得たとの一部報道も未確認"
   ],
   url: "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm",
-  image: null,
+  image: "https://www.claimsjournal.com/img/social/cj-social-post-1104x736.png",
   content: `## 概要
 イーロン・マスク氏は12月31日、SpaceXとTeslaで社員がAnthropicのAIモデルを使えないよう一時的に遮断していたとX上で明らかにした。SpaceXが自社のGrokの学習にClaudeをひそかに使っていたとの報道を受け、データの扱いを巡ってAnthropicと対立したためだという。マスク氏は「すぐに解決し、数日で利用を元に戻した」とし、TeslaがAnthropicの技術を使う長期契約を結んだとも述べた。
 
@@ -67,7 +67,7 @@ Anthropicはロイターのコメント要請に応じていない。一部メ�
     "NVIDIAは需要が供給を上回るとし、来年度の売上は約75%増を見込む。TPUの大半はGoogle社内で使われるため、個数が並んでも売上が並ぶわけではない"
   ],
   url: "https://www.newsbreak.com/news/5098920989252-google-expects-to-match-nvidia-on-ai-chip-volume-in-2027-reuters-reports",
-  image: null,
+  image: "https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 ロイターは12月29日、Googleが2027年にTSMCなどの受託製造会社で作る自社AIチップ「TPU」の量が、NVIDIA向けの生産量とほぼ同じ水準に達する見通しだと、計画を知る2人の関係者の話として報じた。あわせて、MetaがGoogleとBlackstoneの合弁会社「Crux AI」の持つ2027年分のTPU容量の大半を借りることで合意したことも伝えた。NVIDIA一強だったAIチップの供給構図が、個数ベースでは二強に近づく可能性を示す報道だ。
 
@@ -106,7 +106,7 @@ Googleが自社チップを外部に貸す仕組みを整え、Metaのような�
     "Axiosは、誰の端末を調べ、何を受け取り、どれだけ保存したかは確認できなかったとしている。同様の事案は7月に続き今年2回目"
   ],
   url: "https://cryptobriefing.com/claude-users-cancel-anthropic-tracking-tool/",
-  image: null,
+  image: "https://static.cryptobriefing.com/wp-content/uploads/2026/12/29110709/library-claude-users-cancel-subscriptions-over-anthropic-s-hidde.jpg",
   content: `## 概要
 米Axiosは12月29日、AnthropicがClaudeのデスクトップアプリに、利用者に知らせずに端末の状態を調べる仕組みを組み込んでいたと報じた。セキュリティ担当者や開発者、ヘビーユーザーがSNS上で強く反発し、有料プランの解約を表明する投稿が相次いだ。Anthropicは不正利用対策のテストだったと説明し、最新版のアプリから削除したうえで、テストで集めたデータも消すとしている。
 
@@ -146,7 +146,7 @@ AIの利用枠が貴重になるほど、アカウントの量産や転売、他
     "1260Hリストは輸出を禁じるものではなく、商務省の規制は残る。それでも報道を受け12月29日にSK hynixとMicronの株は約4%下落"
   ],
   url: "https://newsweek.com/ai-politics/pentagon-clears-chinese-chipmaker-behind-beijings-ai-memory-push-12887793",
-  image: null,
+  image: "https://assets.newsweek.com/wp-content/uploads/2026/12/CXMT-logo.jpg?w=1200&crop=1",
   content: `## 概要
 米国防総省は、中国のDRAM大手CXMT(長鑫存儲技術)を、中国軍を支援しているとみなす企業を並べた「1260Hリスト」から外した。12月23日付の決定が29日に官報で公示された。CXMTは中国でAI向けメモリー「HBM」の国産化を担う中心企業で、米国の対中半導体政策の中で注目される判断となる。
 
@@ -186,7 +186,7 @@ CXMTは歩留まりの低さを抱えながらもAI向けHBMの限定生産に�
     "公募の2026年度予算の上限は220億円と報じられたが、Sakana AIへの配分額は公表されていない。成果は国産AIのNoetraにも提供されるとの報道"
   ],
   url: "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
-  image: null,
+  image: "https://media.thenextweb.com/2026/10/ai-text-inside-open-human-head-3d-render.jpg",
   content: `## 概要
 NEDO(新エネルギー・産業技術総合開発機構)は12月25日、経済産業省の「ポスト5G情報通信システム基盤強化研究開発事業」の一つ、「フィジカルAIに向けた再帰的自己改善型AIに関する研究開発事業」の実施予定先にSakana AIを決めたと発表した。5件の応募から選ばれた。Sakana AIは、エージェント向けの言語モデルと、ロボットなどが現実世界を理解するための「世界モデル」を、事前学習から自社で作る。
 
@@ -223,7 +223,7 @@ NEDO(新エネルギー・産業技術総合開発機構)は12月25日、経済�
     "12月に発表した「Nemotron 4 Ultra」(2兆パラメーター)と同じものかは不明。情報源は1本のインタビューのみで、日程は未確定"
   ],
   url: "https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/",
-  image: null,
+  image: "https://cdn.wccftech.com/wp-content/uploads/2026/12/NVIDIA-pretraining-researcher-George-Grigorev.jpg",
   content: `## 概要
 NVIDIAで事前学習を担う研究者ジョージ・グリゴレフ氏は、MTS Marketsのポッドキャストで、総パラメーター数約2兆の最先端級モデルを開発中で、2027年後半に公開する見通しだと明かした。自社のGPUを売るNVIDIAが、顧客であるAIラボと同じ規模の最上位モデルを手がける姿勢がより鮮明になった。ただしNVIDIAは正式な公開日を示しておらず、情報源はこのインタビューに限られる。
 
@@ -262,7 +262,7 @@ NVIDIAが最上位級のモデルを持つことは、自社のハードウェ�
     "論文自身が、改良を「再帰的に」重ねたこと自体が効いたのかは未確定だと注記。通常の探索との切り分けは今後の課題"
   ],
   url: "https://www.alphaxiv.org/abs/2612.41450",
-  image: null,
+  image: "https://api.alphaxiv.org/open-graph/v1/paper/2612.41450.png?v=2",
   content: `## 概要
 AIが自分自身を改良していく「再帰的自己改善(RSI)」は、AIの進歩を一気に加速させうるとして各国の政策でも注目されるテーマだ。12月24日にarXivに投稿された論文「RSIBench: Can AI Agents Improve Their Own Harnesses?」は、モデルの重みはそのままで、エージェントが自分を動かす周辺ソフト「ハーネス」を書き換えて性能を上げられるかを測るベンチマークを提案した。Hugging Faceの論文ランキングでも12月26日に首位となった。
 
