@@ -17,7 +17,7 @@
 //   person:  type="talent" のみ。移籍した人物名（人材は人物単位で1エッジ。同じ企業ペアの複数エッジ可）
 //   source:  出典URL（全エッジ必須）。古い関係も履歴として残す（削除しない）。
 window.RELATIONS = {
-  updated: "2026-12-26",
+  updated: "2027-01-02",
   nodes: [
     // AIラボ
     { id: "openai",       label: "OpenAI",       sector: "lab" },
@@ -190,6 +190,9 @@ window.RELATIONS = {
     { id: "hyaico",       label: "Hyaico",       sector: "invest" },
     { id: "physicalintelligence", label: "Physical Intelligence", sector: "app" },
     { id: "metr",         label: "METR",         sector: "lab" },
+    { id: "micro1",       label: "micro1",       sector: "app" },
+    { id: "openhands",    label: "OpenHands",    sector: "app" },
+    { id: "semco",        label: "Samsung電機",  sector: "semi", sub: "memdev" },
   ],
   edges: [
     // ── 出資・資金調達 (invest) ──
@@ -906,6 +909,24 @@ window.RELATIONS = {
       source: "https://letsdatascience.com/news/physical-intelligence-raises-15b-at-206b-valuation-unveils-1-36f91523" },
     { from: "google", to: "metr", type: "talent", threads: ["talent"], person: "Neel Nanda",
       label: "Google DeepMindの解釈可能性チームを率いたNeel Nanda氏が辞任し評価団体METRへ。「AIのチェルノブイリ」を警告しAIの減速を訴え", date: "2026-12",
-      source: "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/" }
+      source: "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/" },
+    { from: "google", to: "meta", type: "partner", threads: ["compute", "semi"], flow: "計算資源", status: "reported",
+      label: "GoogleとBlackstoneの合弁「Crux AI」が持つ2027年分のTPU容量の大半をMetaが借りることで合意。Googleは2027年にTPUの生産量をNVIDIA並みにする見通し", date: "2026-12",
+      source: "https://www.newsbreak.com/news/5098920989252-google-expects-to-match-nvidia-on-ai-chip-volume-in-2027-reuters-reports" },
+    { from: "broadcom", to: "oracle", type: "partner", threads: ["compute", "semi"], flow: "資金", status: "reported",
+      label: "OpenAIの自社チップ「Jalapeño」購入のため最大157億ドルを融資。Oracleがチップを保有しOpenAIに貸す形", date: "2026-12",
+      source: "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026" },
+    { from: "micro1", to: "openhands", type: "ma", threads: ["talent"],
+      label: "AI学習データのmicro1がオープンソースのコーディングエージェントOpenHandsを1億ドル超で買収へ。共同創業者Neubig氏は研究担当VPに", date: "2026-12",
+      source: "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data" },
+    { from: "nvidia", to: "semco", type: "invest", threads: ["semi"], amount: 67, status: "reported",
+      label: "AIチップ用基板FC-BGAの増産に約9兆ウォン(世宗7兆・釜山2兆)を投じる計画と韓国紙報道。1月にも契約、両社は未確認", date: "2026-12",
+      source: "https://nglobenews.com/en/article/south-korea-nvidia-9-trillion-won-samsung-electro-mechanics-substrate-2026-12-31" },
+    { from: "asml", to: "skhynix", type: "partner", threads: ["semi"], flow: "技術",
+      label: "DUV露光装置を65.3億ユーロ(約69億ドル)分供給、2028年末までに分割納入。3月のEUV発注と合わせ2026年は約150億ドル", date: "2026-12",
+      source: "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612310002" },
+    { from: "meti", to: "sakana", type: "partner", threads: ["japan"], flow: "資金",
+      label: "経産省・NEDOの「フィジカルAIに向けた再帰的自己改善型AI」研究開発事業に採択。言語・世界モデルを事前学習から自社開発、2028年度まで", date: "2026-12",
+      source: "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai" }
   ]
 };
