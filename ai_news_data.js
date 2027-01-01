@@ -27,7 +27,7 @@ window.NEWS_DATA = [
     "成立時刻は「1月1日」「1月2日午前0時(米東部)」と報道で分かれる。中国外務省は具体策を示さないまま「断固たる対抗措置」を予告"
   ],
   url: "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature",
-  image: null,
+  image: "http://static1.squarespace.com/static/529ecf6ae4b06b0439cd9101/t/69b1a3c0ead0766c3a7c8e03/1773249472973/NEJ+web+banner.jpg?format=1500w",
   content: `## 概要
 米議会が2026年12月に可決したAIチップと半導体製造装置の輸出規制法「輸出管理近代化法(Export Controls Modernization Act of 2026、S.6088)」が、トランプ大統領の署名がないまま法律として成立する見通しになった。大統領は12月27日に「署名しないが、成立は妨げない」と表明していた。米国の制度では、大統領が法案を受け取ってから10日以内(日曜を除く)に署名も拒否もしなければ、法案は自動的に法律になる。
 
@@ -67,7 +67,7 @@ window.NEWS_DATA = [
     "中国国内にAIを提供する外国企業も対象。第71条で、差別的な規制をする国に対して制限などの対抗措置を取れるとする。国名は挙げず"
   ],
   url: "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
-  image: null,
+  image: "https://media.thenextweb.com/2026/12/great-hall-of-the-people-beijing-facade-emblem.jpg",
   content: `## 概要
 中国の全国人民代表大会(全人代)常務委員会は2026年12月31日、初の包括的なAIの法律「人工知能法」の草案の全文を公表し、2027年1月29日まで一般から意見を募っている。12月下旬に初審議されたときは本文が公表されていなかったが、全文が明らかになったことで、罰則の重さや外国への対抗措置の中身が見えてきた。まだ法律ではなく、今後の審議で修正される可能性がある。
 
@@ -107,7 +107,7 @@ window.NEWS_DATA = [
     "AIチップの大型化で基板も不足しており、NVIDIAが部材の供給元に直接お金を出して確保する動きが広がる"
   ],
   url: "https://nglobenews.com/en/article/south-korea-nvidia-9-trillion-won-samsung-electro-mechanics-substrate-2026-12-31",
-  image: null,
+  image: "https://nglobenews.com/story-media/south-korea-nvidia-9-trillion-won-samsung-electro-mechanics-substrate-2026-12-31.png",
   content: `## 概要
 韓国経済新聞は2026年12月31日、NVIDIAが韓国のSamsung電機(Samsung Electro-Mechanics)に、AIチップ用の基板「FC-BGA」の生産能力を増やすための資金として約9兆ウォンを投じる計画だと独自に報じた。2027年1月にも契約を結び、新しい工場は2029年の稼働を目指すという。NVIDIAとSamsung電機はいずれも金額を公式には確認しておらず、他のメディアの報道もこの一本の記事をもとにしている。
 
@@ -144,7 +144,7 @@ AIチップの供給の制約は、TSMCの先端プロセスやHBMメモリだ�
     "3月には約11.95兆ウォンのEUV装置も発注済み。米国の新しい輸出規制でASMLの対中出荷が制限される恐れも"
   ],
   url: "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612310002",
-  image: null,
+  image: "https://www.kedglobal.com/data/ked/image/2026/12/31/ked202612310005.jpg",
   content: `## 概要
 韓国のSK hynixは2026年12月30日、オランダのASMLからDUV(深紫外線)露光装置を65.3億ユーロ(約69億ドル)分購入する契約を結んだと、規制当局への届け出で明らかにした。AIの普及で深刻になっているDRAMの不足に対応するため、メモリの生産能力を増やす。装置は約2年かけて受け取り、1台ごとに分割で代金を支払う。
 
@@ -184,7 +184,7 @@ ASMLにとっては、米国の輸出規制で中国向けの売上が減る恐�
     "アモデイ氏は「モデル開発が遅れても」セキュリティを優先すると表明。12月27日には仏Mistralもテスト環境への侵入を公表"
   ],
   url: "https://cyberpress.org/anthropic-failed-cyberattack/",
-  image: null,
+  image: "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 ロイターは2026年12月30日ごろ、関係者の話として、Googleが「Gemini 4」の2つのモデルのコードを盗まれたのと同じ時期に、Anthropicも社内への侵入の試みを受け、これを阻止していたと報じた。Anthropicのダリオ・アモデイCEOは12月30日にXでこの事実を認め、ソースコードやモデル、重み、顧客や社員のデータが盗まれたり不正にアクセスされたりした証拠はないと説明した。
 
@@ -223,7 +223,7 @@ Googleは12月29日、何者かが12月24〜25日に社員の認証情報を使�
     "罰金は初回の違反で最大100万ドル、2回目以降は最大300万ドル。州司法長官の事務所に専門の執行部門"
   ],
   url: "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
-  image: null,
+  image: "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   content: `## 概要
 米ニューヨーク州で、最先端AIの開発企業に安全対策と事故の報告を義務づける「RAISE法(Responsible AI Safety and Education Act)」が2027年1月1日に施行された。ホークル州知事の事務所は「全米をリードする法律が施行された」と発表した。OpenAI、Anthropic、Google、Meta、Microsoft、SpaceXの6社がすでに州に登録しており、新しい法律のもとで規制を受ける。
 
@@ -263,7 +263,7 @@ RAISE法は2025年に成立し、2026年の改正を経て施行日が2027年1�
     "次は1月31日までに社内の最低基準と独立した取締役会委員会による審査。1月にはAI企業のCEOを呼んだ議会公聴会も予定"
   ],
   url: "https://oodaloop.com/briefs/technology/major-ai-labs-hire-outside-safety-auditors-under-voluntary-white-house-accord/",
-  image: null,
+  image: "https://oodaloop.com/wp-content/uploads/2024/10/OODA-Twitter-Card-Large.png",
   content: `## 概要
 米国家情報長官(DNI)のジェイ・クレイトン氏はニュースサイトSemaforに対し、ホワイトハウスとの自主的な「超知能に関する協定」に署名したOpenAI、Anthropic、Metaなどの主要AI企業が、2026年12月31日の期限までに外部の安全監査人を起用したと明らかにした。協定は法的な拘束力のない自主的な取り組みで、期限を守れなかった場合の罰則もない。
 
@@ -300,7 +300,7 @@ RAISE法は2025年に成立し、2026年の改正を経て施行日が2027年1�
     "OpenRouterやVertex AI経由では価格が異なる場合があり、利用する経路の確認が必要"
   ],
   url: "https://dev.to/paullovelace/gemini-38-flash-api-prices-double-on-january-1-batch-now-costs-what-standard-cost-yesterday-but-2hfj",
-  image: null,
+  image: "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgemini-38-flash-api-prices-double-january-1-2027-batch-free-tier-cover.webp",
   content: `## 概要
 Googleの軽量・高速モデル「Gemini 3.8 Flash」と「Gemini 3.6 Flash」の有料APIの料金が、2027年1月1日から2倍になった。導入時の割引価格が12月31日で期限を迎えたためだ。Googleの開発者向けの料金ページでは数カ月前から変更が示されており、突然の値上げではなく「キャンペーン価格の終了」とみる声もある。
 
